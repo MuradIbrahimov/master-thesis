@@ -1,0 +1,1 @@
+{"benchmark": "Brent", "draw": 0, "valid": true, "lr": 1.7357310613388108, "ll_m4": -7847.908831354132, "ll_m5": -7847.040965823463, "m4_converged": 2, "m5_converged": 2, "m4_warnings": [], "m5_warnings": [], "return_seed": "SeedSequence([14112026,14,3,1,0,31])", "optimizer_seed_base": 14212026}

@@ -1,0 +1,15 @@
+{
+  "threshold_basis_end": "2011-12-31",
+  "threshold_basis_n": 1478,
+  "threshold_pct2": 41.786949395263484,
+  "future_horizon_matched_observations": 5,
+  "source_rule": "gas/XLE squared percentage returns averaged equally",
+  "forecast_cutoff": "end of anchor matched date; target begins next matched date",
+  "gas_connectedness_lag": "last common observation at least seven calendar days before anchor",
+  "vix_ovx_lag": "last quote at least two calendar days before anchor, max age seven",
+  "sample_counts": {
+    "train": 2101,
+    "later": 1665,
+    "validation": 989
+  }
+}

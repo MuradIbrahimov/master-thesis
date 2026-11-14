@@ -1,0 +1,85 @@
+{
+  "seed": 1112026,
+  "C_grid": [
+    0.03,
+    0.3,
+    3.0
+  ],
+  "specifications": {
+    "B0": [
+      "last_return",
+      "last_abs_return",
+      "rolling5_sd",
+      "rolling20_sd",
+      "rolling20_abs_mean",
+      "rolling60_sd"
+    ],
+    "B1": [
+      "last_return",
+      "last_abs_return",
+      "rolling5_sd",
+      "rolling20_sd",
+      "rolling20_abs_mean",
+      "rolling60_sd",
+      "vix_lag",
+      "ovx_lag"
+    ],
+    "N1": [
+      "last_return",
+      "last_abs_return",
+      "rolling5_sd",
+      "rolling20_sd",
+      "rolling20_abs_mean",
+      "rolling60_sd",
+      "vix_lag",
+      "ovx_lag",
+      "conflict_count_sampled",
+      "threat_count_sampled",
+      "general_conflict_tone",
+      "conflict_per_1000_sampled_events",
+      "conflict_surprise"
+    ],
+    "N2": [
+      "last_return",
+      "last_abs_return",
+      "rolling5_sd",
+      "rolling20_sd",
+      "rolling20_abs_mean",
+      "rolling60_sd",
+      "vix_lag",
+      "ovx_lag",
+      "oil_supply_candidate_count_sampled",
+      "oil_supply_candidate_surprise"
+    ],
+    "N3": [
+      "last_return",
+      "last_abs_return",
+      "rolling5_sd",
+      "rolling20_sd",
+      "rolling20_abs_mean",
+      "rolling60_sd",
+      "vix_lag",
+      "ovx_lag",
+      "conflict_count_sampled",
+      "threat_count_sampled",
+      "general_conflict_tone",
+      "conflict_per_1000_sampled_events",
+      "conflict_surprise",
+      "oil_supply_candidate_count_sampled",
+      "oil_supply_candidate_surprise"
+    ]
+  },
+  "source_design": "four_fixed_15minute_windows_per_utc_day; 4/96 of GDELT 2.0 stream",
+  "count_interpretation": "sampled-window counts, not complete daily global totals",
+  "source_date": "DATEADDED and MentionTimeDate, never event occurrence Day",
+  "news_available": "source UTC day + 2 calendar days at 00:00 UTC",
+  "market_available": "quote UTC date + 2 calendar days at 00:00 UTC; maximum age 7 days",
+  "cutoff": "previous observed oil price reference date minus one calendar day at 00:00 UTC",
+  "label_maturity": "target window end strictly before each quarterly first forecast cutoff",
+  "threshold_basis_end": "2017-12-19",
+  "target_horizon_retained_observations": 5,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1"
+}

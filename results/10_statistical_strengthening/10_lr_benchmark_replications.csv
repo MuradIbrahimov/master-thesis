@@ -1,0 +1,4 @@
+attempt,seed_stream,valid,ll_m4,ll_m5,lr,exceeds_observed,runtime_seconds,warnings,errors
+0,"SeedSequence([10112026,0])",True,-8076.82656293,-8072.70968875,8.23374837806,False,11.4366119,,
+1,"SeedSequence([10112026,1])",True,-7998.05769853,-7994.81182772,6.49174160787,False,14.036416,,
+2,"SeedSequence([10112026,2])",True,-7923.21192819,-7922.21296657,1.99792322697,False,12.7912578,,

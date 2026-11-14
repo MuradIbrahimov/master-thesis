@@ -1,0 +1,37 @@
+{
+  "categories": [
+    "explicit_production_candidate",
+    "infrastructure_candidate",
+    "shipping_candidate",
+    "oil_sanctions_candidate",
+    "oil_region_threat_no_supply_claim",
+    "general_conflict_other"
+  ],
+  "threat_roots": [
+    "13",
+    "15",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "oil_region_fips": [
+    "AE",
+    "IR",
+    "IZ",
+    "KU",
+    "LY",
+    "NI",
+    "QA",
+    "RS",
+    "SA",
+    "VE"
+  ],
+  "action_regex": "(?:^|[-_/])(?:attack|attacks|bomb|bombing|strike|strikes|struck|sabotage|shutdown|shut|halt|halted|disrupt|disrupted|seize|seized|blockade|missile|drone|drones)(?:[-_/]|$)",
+  "production_regex": "(?:^|[-_/])(?:oilfield|oil-fields|oil-field|oil-well|oil-wells|oil-production|oil-output|gasfield)(?:[-_/]|$)",
+  "infrastructure_regex": "(?:^|[-_/])(?:oil-pipeline|gas-pipeline|pipeline|pipelines|refinery|refineries|oil-terminal|export-terminal|oil-depot|oil-platform)(?:[-_/]|$)",
+  "shipping_regex": "(?:^|[-_/])(?:oil-tanker|tanker|tankers|oil-shipping|strait-of-hormuz|red-sea-shipping)(?:[-_/]|$)",
+  "sanctions_regex": "(?:^|[-_/])(?:oil-sanction|oil-sanctions|oil-embargo|oil-export-ban|oil-exports-sanction)(?:[-_/]|$)",
+  "precision_recall_agreement": "unavailable_without_independent_human_ground_truth",
+  "model_use": "no oil-specific candidates in confirmatory N1 model"
+}

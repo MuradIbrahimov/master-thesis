@@ -1,0 +1,11 @@
+{
+  "status": "not_estimated_due_to_sparsity",
+  "fit_end": "2015-12-31",
+  "timing": "all probabilities filtered using strictly prior Brent returns",
+  "rule": "require at least 60 exact-date events and 20 in each component before fitting two interaction coefficients",
+  "observed_n": {
+    "brent": 37,
+    "wti": 36
+  },
+  "rationale": "37/36 post-2015 matched events versus eight interaction-model parameters; only 7/6 events have prior high-state probability above 0.8"
+}

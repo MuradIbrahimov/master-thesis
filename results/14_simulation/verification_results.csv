@@ -1,0 +1,257 @@
+check,status,observed,expected,tolerance
+training n,PASS,3699,3699,1e-08
+return unit percent,PASS,-4.010357368,-4.010357368,1e-08
+date monotonic,PASS,True,True,1e-08
+GPR train mean,PASS,105.60850418283617,105.60850418283616,1e-07
+VIX train mean,PASS,20.598053527980536,20.598053527980536,1e-07
+GPR train population SD,PASS,66.24826861407091,66.24826861407091,1e-07
+VIX train population SD,PASS,8.9824255701255,8.9824255701255,1e-07
+GPR lag date,PASS,3.0,3.0,1e-08
+VIX lag strictly earlier,PASS,True,True,1e-08
+M4 state variance order,PASS,True,True,1e-08
+M4 row normalization,PASS,0.0,0.0,1e-10
+M4 path minimum nonnegative,PASS,True,True,1e-08
+M4 origin-low to destination-low,PASS,0.9674601677008519,0.967460167700852,1e-10
+M5 state variance order,PASS,True,True,1e-08
+M5 row normalization,PASS,0.0,0.0,1e-10
+M5 path minimum nonnegative,PASS,True,True,1e-08
+M5 origin-low to destination-low,PASS,0.9774214050332601,0.97742140503326,1e-10
+observed LR,PASS,8.812967585638035,8.81296758564,1e-05
+M4 parameter count,PASS,8,8,1e-08
+M5 parameter count,PASS,10,10,1e-08
+original valid bootstrap,PASS,2000,2000,1e-08
+original exceedances,PASS,45,45,1e-08
+original add-one p,PASS,0.022988505747126436,0.0229885057471,1e-10
+original LR row arithmetic,PASS,1.938112337285247e-08,0.0,3e-08
+M4 nested in M5 likelihood,PASS,-8029.997106735822,-8029.997106735822,1e-06
+D true contrast manual logit,PASS,3.565992603812962,3.56599260381,1e-08
+D effect original-sized,PASS,True,True,1e-08
+GARCH alpha+beta stationary,PASS,True,True,1e-08
+GARCH omega positive,PASS,True,True,1e-08
+Student-t variance scaling,PASS,1.0,1.0,1e-12
+A seed reproducibility,PASS,True,True,1e-08
+A independently reconstructed state path,PASS,True,True,1e-08
+A independently reconstructed returns,PASS,0.0,0.0,1e-10
+A two states,PASS,True,True,1e-08
+A state 0 mean recovery,PASS,0.1428962097876403,0.105318244097491,0.65
+A state 0 variance recovery,PASS,2.6812834440812514,2.5905960595019053,0.7771788178505715
+A state 1 mean recovery,PASS,-0.21439191872446747,-0.2497854553600622,0.65
+A state 1 variance recovery,PASS,13.44727510628849,13.292243608564435,3.9876730825693305
+A transition recovery origin 0,PASS,102,91.87416112178246,37.66241130203309
+A state 0 mean duration recovery,PASS,25.931372549019606,28.789378511918695,4 SD in exit count
+A transition recovery origin 1,PASS,952,940.8425160405843,38.80213880980675
+A state 1 mean duration recovery,PASS,10.425742574257425,9.388584362154816,4 SD in exit count
+B seed reproducibility,PASS,True,True,1e-08
+B independently reconstructed state path,PASS,True,True,1e-08
+B independently reconstructed returns,PASS,0.0,0.0,1e-10
+B two states,PASS,True,True,1e-08
+B state 0 mean recovery,PASS,0.16319941294763887,0.105318244097491,0.65
+B state 0 variance recovery,PASS,2.415730863940859,2.5905960595019053,0.7771788178505715
+B state 1 mean recovery,PASS,-0.05619641174727131,-0.2497854553600622,0.65
+B state 1 variance recovery,PASS,13.579082206595064,13.292243608564435,3.9876730825693305
+B transition recovery origin 0,PASS,86,100.04506858432019,39.302024254365925
+B state 0 mean duration recovery,PASS,33.44186046511628,28.747044114183836,4 SD in exit count
+B transition recovery origin 1,PASS,735,738.5949056847178,33.41743397074502
+B state 1 mean duration recovery,PASS,9.448275862068966,9.855513104424208,4 SD in exit count
+C seed reproducibility,PASS,True,True,1e-08
+GARCH recursion maximum error,PASS,0.0,0.0,1e-09
+C has no states,PASS,True,True,1e-08
+C independent burn-in path,PASS,0.0,0.0,1e-10
+D seed reproducibility,PASS,True,True,1e-08
+D independently reconstructed state path,PASS,True,True,1e-08
+D independently reconstructed returns,PASS,0.0,0.0,1e-10
+D two states,PASS,True,True,1e-08
+D state 0 mean recovery,PASS,0.1266987309684663,0.109386217712636,0.65
+D state 0 variance recovery,PASS,2.6762087496265856,2.6650003088565866,0.799500092656976
+D state 1 mean recovery,PASS,-0.2746753856559915,-0.2756627325025002,0.65
+D state 1 variance recovery,PASS,13.415780103213459,13.496397932185513,4.048919379655653
+D transition recovery origin 0,PASS,82,89.48303490935052,36.37034756373007
+D state 0 mean duration recovery,PASS,34.69512195121951,31.793736129782427,4 SD in exit count
+D transition recovery origin 1,PASS,771,778.3926991059075,31.771870486571974
+D state 1 mean duration recovery,PASS,10.402439024390244,11.43319741871994,4 SD in exit count
+E seed reproducibility,PASS,True,True,1e-08
+E two states,PASS,True,True,1e-08
+outer keys unique,PASS,True,True,1e-08
+outer LR arithmetic,PASS,1.9019894548222283e-08,0.0,3e-08
+outer chi2 p,PASS,1.6089352072867769e-12,0.0,1e-08
+null true contrasts zero,PASS,0.0,0.0,1e-08
+A bias arithmetic,PASS,0.035098153780179636,0.0350981537802,1e-08
+A RMSE arithmetic,PASS,1.3573248720535327,1.35732487205,1e-08
+B bias arithmetic,PASS,-0.494724358555,-0.494724358555,1e-08
+B RMSE arithmetic,PASS,2.6657032134981056,2.6657032135,1e-08
+B8 bias arithmetic,PASS,0.34774768852484,0.347747688525,1e-08
+B8 RMSE arithmetic,PASS,2.083060472753684,2.08306047275,1e-08
+D bias arithmetic,PASS,0.2404775110673335,0.240477511067,1e-08
+D RMSE arithmetic,PASS,1.2173423236952488,1.2173423237,1e-08
+E bias arithmetic,PASS,-0.29625358807147334,-0.296253588071,1e-08
+E RMSE arithmetic,PASS,1.3397171822943823,1.33971718229,1e-08
+A attempted count,PASS,30,30,1e-08
+A valid count,PASS,30,30,1e-08
+A chi2 rejection arithmetic,PASS,2,2,1e-08
+A chi2 Wilson lower,PASS,0.018477023791270378,0.0184770237913,1e-08
+A chi2 Wilson upper,PASS,0.2132345836261692,0.213234583626,1e-08
+B attempted count,PASS,30,30,1e-08
+B valid count,PASS,30,30,1e-08
+B chi2 rejection arithmetic,PASS,5,5,1e-08
+B chi2 Wilson lower,PASS,0.0733654237184855,0.0733654237185,1e-08
+B chi2 Wilson upper,PASS,0.3356435050641603,0.335643505064,1e-08
+B8 attempted count,PASS,30,30,1e-08
+B8 valid count,PASS,30,30,1e-08
+B8 chi2 rejection arithmetic,PASS,4,4,1e-08
+B8 chi2 Wilson lower,PASS,0.053096554840547455,0.0530965548405,1e-08
+B8 chi2 Wilson upper,PASS,0.296813266820363,0.29681326682,1e-08
+C attempted count,PASS,30,30,1e-08
+C valid count,PASS,30,30,1e-08
+C chi2 rejection arithmetic,PASS,6,6,1e-08
+C chi2 Wilson lower,PASS,0.0950510717728987,0.0950510717729,1e-08
+C chi2 Wilson upper,PASS,0.3730569641314825,0.373056964131,1e-08
+D attempted count,PASS,30,30,1e-08
+D valid count,PASS,30,30,1e-08
+D chi2 rejection arithmetic,PASS,28,28,1e-08
+D chi2 Wilson lower,PASS,0.7867654163738308,0.786765416374,1e-08
+D chi2 Wilson upper,PASS,0.9815229762087295,0.981522976209,1e-08
+E attempted count,PASS,30,30,1e-08
+E valid count,PASS,30,30,1e-08
+E chi2 rejection arithmetic,PASS,3,3,1e-08
+E chi2 Wilson lower,PASS,0.03459988874733419,0.0345998887473,1e-08
+E chi2 Wilson upper,PASS,0.25621082579184085,0.256210825792,1e-08
+inner keys unique,PASS,True,True,1e-08
+inner return and optimizer seeds distinct,PASS,True,True,1e-08
+all inner indices contiguous from zero,PASS,True,True,1e-08
+all completed nested tests have 49 draws,PASS,True,True,1e-08
+Gaussian-null completed outer tests,PASS,30,30,1e-08
+Gaussian-null corrected inner draws,PASS,1470,1470,1e-08
+all corrected inner seed strings,PASS,True,True,1e-08
+inner LR arithmetic,PASS,1.9806756679230375e-08,0.0,3e-08
+A/0 add-one p,PASS,0.96,0.96,1e-10
+A/0 exceedances,PASS,47,47,1e-08
+A/1 add-one p,PASS,0.62,0.62,1e-10
+A/1 exceedances,PASS,30,30,1e-08
+A/2 add-one p,PASS,0.24,0.24,1e-10
+A/2 exceedances,PASS,11,11,1e-08
+A/3 add-one p,PASS,0.68,0.68,1e-10
+A/3 exceedances,PASS,33,33,1e-08
+A/4 add-one p,PASS,0.32,0.32,1e-10
+A/4 exceedances,PASS,15,15,1e-08
+A/5 add-one p,PASS,0.6,0.6,1e-10
+A/5 exceedances,PASS,29,29,1e-08
+A/6 add-one p,PASS,0.74,0.74,1e-10
+A/6 exceedances,PASS,36,36,1e-08
+A/7 add-one p,PASS,0.74,0.74,1e-10
+A/7 exceedances,PASS,36,36,1e-08
+A/8 add-one p,PASS,0.56,0.56,1e-10
+A/8 exceedances,PASS,27,27,1e-08
+A/9 add-one p,PASS,0.3,0.3,1e-10
+A/9 exceedances,PASS,14,14,1e-08
+A/10 add-one p,PASS,0.96,0.96,1e-10
+A/10 exceedances,PASS,47,47,1e-08
+A/11 add-one p,PASS,0.28,0.28,1e-10
+A/11 exceedances,PASS,13,13,1e-08
+A/12 add-one p,PASS,0.76,0.76,1e-10
+A/12 exceedances,PASS,37,37,1e-08
+A/13 add-one p,PASS,0.7,0.7,1e-10
+A/13 exceedances,PASS,34,34,1e-08
+A/14 add-one p,PASS,0.9,0.9,1e-10
+A/14 exceedances,PASS,44,44,1e-08
+A/15 add-one p,PASS,0.9,0.9,1e-10
+A/15 exceedances,PASS,44,44,1e-08
+A/16 add-one p,PASS,0.46,0.46,1e-10
+A/16 exceedances,PASS,22,22,1e-08
+A/17 add-one p,PASS,0.22,0.22,1e-10
+A/17 exceedances,PASS,10,10,1e-08
+A/18 add-one p,PASS,0.34,0.34,1e-10
+A/18 exceedances,PASS,16,16,1e-08
+A/19 add-one p,PASS,0.04,0.04,1e-10
+A/19 exceedances,PASS,1,1,1e-08
+A/20 add-one p,PASS,0.76,0.76,1e-10
+A/20 exceedances,PASS,37,37,1e-08
+A/21 add-one p,PASS,0.5,0.5,1e-10
+A/21 exceedances,PASS,24,24,1e-08
+A/22 add-one p,PASS,0.82,0.82,1e-10
+A/22 exceedances,PASS,40,40,1e-08
+A/23 add-one p,PASS,0.62,0.62,1e-10
+A/23 exceedances,PASS,30,30,1e-08
+A/24 add-one p,PASS,0.06,0.06,1e-10
+A/24 exceedances,PASS,2,2,1e-08
+A/25 add-one p,PASS,0.5,0.5,1e-10
+A/25 exceedances,PASS,24,24,1e-08
+A/26 add-one p,PASS,0.22,0.22,1e-10
+A/26 exceedances,PASS,10,10,1e-08
+A/27 add-one p,PASS,0.42,0.42,1e-10
+A/27 exceedances,PASS,20,20,1e-08
+A/28 add-one p,PASS,0.28,0.28,1e-10
+A/28 exceedances,PASS,13,13,1e-08
+A/29 add-one p,PASS,0.46,0.46,1e-10
+A/29 exceedances,PASS,22,22,1e-08
+B/0 add-one p,PASS,0.16,0.16,1e-10
+B/0 exceedances,PASS,7,7,1e-08
+B8/0 add-one p,PASS,0.02,0.02,1e-10
+B8/0 exceedances,PASS,0,0,1e-08
+C/0 add-one p,PASS,0.46,0.46,1e-10
+C/0 exceedances,PASS,22,22,1e-08
+D/0 add-one p,PASS,0.02,0.02,1e-10
+D/0 exceedances,PASS,0,0,1e-08
+E/0 add-one p,PASS,0.36,0.36,1e-10
+E/0 exceedances,PASS,17,17,1e-08
+A bootstrap completed count,PASS,30,30,1e-08
+A bootstrap rejection count,PASS,1,1,1e-08
+A bootstrap rejection rate,PASS,0.03333333333333333,0.0333333333333,1e-10
+A bootstrap Wilson lower,PASS,0.005908590381612455,0.00590859038161,1e-08
+A bootstrap Wilson upper,PASS,0.16670390991409173,0.166703909914,1e-08
+B bootstrap completed count,PASS,1,1,1e-08
+B bootstrap rejection count,PASS,0,0,1e-08
+B bootstrap rejection rate,PASS,0.0,0.0,1e-10
+B bootstrap Wilson lower,PASS,0.0,0.0,1e-08
+B bootstrap Wilson upper,PASS,0.7934506856227626,0.793450685623,1e-08
+B8 bootstrap completed count,PASS,1,1,1e-08
+B8 bootstrap rejection count,PASS,1,1,1e-08
+B8 bootstrap rejection rate,PASS,1.0,1.0,1e-10
+B8 bootstrap Wilson lower,PASS,0.20654931437723745,0.206549314377,1e-08
+B8 bootstrap Wilson upper,PASS,1.0,1.0,1e-08
+C bootstrap completed count,PASS,1,1,1e-08
+C bootstrap rejection count,PASS,0,0,1e-08
+C bootstrap rejection rate,PASS,0.0,0.0,1e-10
+C bootstrap Wilson lower,PASS,0.0,0.0,1e-08
+C bootstrap Wilson upper,PASS,0.7934506856227626,0.793450685623,1e-08
+D bootstrap completed count,PASS,1,1,1e-08
+D bootstrap rejection count,PASS,1,1,1e-08
+D bootstrap rejection rate,PASS,1.0,1.0,1e-10
+D bootstrap Wilson lower,PASS,0.20654931437723745,0.206549314377,1e-08
+D bootstrap Wilson upper,PASS,1.0,1.0,1e-08
+E bootstrap completed count,PASS,1,1,1e-08
+E bootstrap rejection count,PASS,0,0,1e-08
+E bootstrap rejection rate,PASS,0.0,0.0,1e-10
+E bootstrap Wilson lower,PASS,0.0,0.0,1e-08
+E bootstrap Wilson upper,PASS,0.7934506856227626,0.793450685623,1e-08
+seed ledger row count,PASS,1895,1895,1e-08
+seed streams nonidentical,PASS,True,True,1e-08
+replication token stream,PASS,2301927020,2301927020,1e-08
+discarded prototype not included in corrected ledger schema,PASS,True,True,1e-08
+prototype exclusion documented,PASS,188,188,1e-08
+interval keys unique,PASS,True,True,1e-08
+A interval valid count,PASS,30,30,1e-08
+A interval coverage,PASS,0.8666666666666667,0.866666666667,1e-10
+A interval mean width,PASS,4.910673157849629,4.91067315785,1e-08
+A interval covers arithmetic,PASS,True,True,1e-08
+B interval valid count,PASS,30,30,1e-08
+B interval coverage,PASS,0.8666666666666667,0.866666666667,1e-10
+B interval mean width,PASS,7.716296494113254,7.71629649411,1e-08
+B interval covers arithmetic,PASS,True,True,1e-08
+D interval valid count,PASS,30,30,1e-08
+D interval coverage,PASS,0.9333333333333333,0.933333333333,1e-10
+D interval mean width,PASS,4.9946564672713665,4.99465646727,1e-08
+D interval covers arithmetic,PASS,True,True,1e-08
+E interval valid count,PASS,30,30,1e-08
+E interval coverage,PASS,0.8333333333333334,0.833333333333,1e-10
+E interval mean width,PASS,3.504419491509959,3.50441949151,1e-08
+E interval covers arithmetic,PASS,True,True,1e-08
+effect bootstrap interval coverage,UNRESOLVED,not run,main experiment,
+400x199 main Monte Carlo,UNRESOLVED,computational pilot,full target,
+B 30x49 nested pilot,UNRESOLVED,1,30,
+C 30x49 nested pilot,UNRESOLVED,1,30,
+D 30x49 nested pilot,UNRESOLVED,1,30,
+E 30x49 nested pilot,UNRESOLVED,1,30,
+shorter-length sensitivity,UNRESOLVED,not run,limited sensitivity,
+weak-effect sensitivity,UNRESOLVED,not run,limited sensitivity,
+exhaustive-multistart sensitivity,UNRESOLVED,not run,limited sensitivity,
+alternative-contamination-magnitude sensitivity,UNRESOLVED,not run,limited sensitivity,

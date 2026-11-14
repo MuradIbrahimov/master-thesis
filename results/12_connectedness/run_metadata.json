@@ -1,0 +1,117 @@
+{
+  "status": "completed_with_documented_limitations",
+  "stage": "12_connectedness",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "seeds": {
+    "VAR_reordering": 120012,
+    "WTI_M1_multistart": [
+      1201,
+      1202,
+      1203
+    ],
+    "paired_block_bootstrap": 120512
+  },
+  "sample": {
+    "common_n": 5135,
+    "common_start": "2000-01-10",
+    "common_end": "2026-10-26",
+    "common_split_counts": {
+      "train": 2471,
+      "later": 1670,
+      "validation": 994
+    },
+    "eligible_split_counts": {
+      "train": 2101,
+      "later": 1665,
+      "validation": 989
+    },
+    "matched_forecast_events": [
+      {
+        "split": "later",
+        "n": 1665,
+        "events": 249
+      },
+      {
+        "split": "validation",
+        "n": 989,
+        "events": 28
+      }
+    ]
+  },
+  "model_design": {
+    "VAR": "rolling VAR(1), four proxies, stable estimates only",
+    "primary_window": 252,
+    "primary_gfevd_horizon": 10,
+    "primary_proxy": "absolute percentage log return",
+    "market_order": [
+      "brent",
+      "wti",
+      "gas",
+      "xle"
+    ],
+    "gfevd_orientation": "row affected/receiving, column transmitting/shock; row-normalized",
+    "future_stress": "next five matched observations mean of gas and XLE squared percentage returns; > 90th percentile of targets ending by 2011-12-31",
+    "ridge_C_selection": "B1-only training chronological folds 2013 and 2015; common C for all specifications",
+    "refits": "quarterly expanding with only matured target labels; validation train-only; later uses train+validation and matured later labels",
+    "predictor_timing": "rolling connectedness and market histories at least 7 calendar days old; VIX/OVX at least 2; oil filtered probability from strictly prior oil observation",
+    "filtering": "no smoothed probabilities; validation through-2015 M1; later through-2019 M1 throughout each fit matrix",
+    "scaling": "within each historical fit only",
+    "later_period_inference": "exploratory reuse of previously examined 2020 onward years"
+  },
+  "numerical": {
+    "primary_VAR_valid": 4884,
+    "VAR_failures": [
+      {
+        "window_n": 252,
+        "horizon": 10,
+        "proxy": "squared",
+        "n": 6
+      }
+    ],
+    "verification_pass": 305,
+    "verification_fail": 0
+  },
+  "caveats": [
+    "OVX availability limits matched model training to 2007 onward; the underlying common return series begins in 2000",
+    "EIA Henry Hub spot prices underlie FRED DHHNGSP; direct FRED CSV timed out",
+    "Seven-calendar-day gas/connectedness delay is a conservative timing proxy, not an independently verified point-in-time release archive",
+    "Historical XLE adjusted closes reflect later corporate-action adjustments; historical point-in-time adjusted vintages were not checked",
+    "Previously inspected 2020 onward data are exploratory rather than untouched confirmatory evidence",
+    "The 2010 training-start sensitivity reverses the small primary validation connectedness Brier gain",
+    "Six squared-proxy VAR windows failed stability or covariance checks; they were recorded, not filled",
+    "Generalized FEVD measures predictive variance attribution under a VAR, not causal transmission"
+  ],
+  "reproduction_order": [
+    "python code/stage12/acquire_data.py",
+    "python code/stage12/prepare_data.py",
+    "python code/stage12/preliminary.py",
+    "python code/stage12/connectedness.py",
+    "python code/stage12/regimes.py",
+    "python code/stage12/build_forecast_panel.py",
+    "python code/stage12/forecast.py",
+    "python code/stage12/evaluate.py",
+    "python code/stage12/regime_connectedness.py",
+    "python code/stage12/robustness.py",
+    "python code/stage12/verify.py",
+    "python code/stage12/finalize.py"
+  ],
+  "required_files": [
+    "data/stage12/common_market_returns.csv",
+    "data/stage12/stress_targets.csv",
+    "results/12_connectedness/data_coverage.csv",
+    "results/12_connectedness/rolling_connectedness.csv",
+    "results/12_connectedness/directional_connectedness.csv",
+    "results/12_connectedness/regime_connectedness.csv",
+    "results/12_connectedness/model_predictions.csv",
+    "results/12_connectedness/model_performance.csv",
+    "results/12_connectedness/paired_comparisons.csv",
+    "results/12_connectedness/robustness_results.csv",
+    "results/12_connectedness/verification_results.csv"
+  ]
+}

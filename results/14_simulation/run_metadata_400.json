@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "exploratory_after_stage14_pilot_inspection": true,
+  "pilot_preserved": "Stage 14 outer/interval/bootstrap ledgers unchanged; first 30 per DGP imported",
+  "random_stream_base": 14112026,
+  "replication_resamples": 5000,
+  "primary_target_per_dgp": 400,
+  "completed_counts": {
+    "A": 400,
+    "B": 400,
+    "B8": 400,
+    "D": 400,
+    "E": 400
+  },
+  "checkpoint_count": 1850,
+  "early_checkpoint_parameter_replays": 51,
+  "parameter_replay_rule": "diagnostic-only replay; saved M4/M5 likelihoods and contrast matched, original checkpoint unchanged",
+  "nested_bootstrap_400": "not run; Stage 14 pilot ledgers preserved",
+  "bootstrap_49_extension_B_C": "not completed",
+  "b8_interval_denominator": 370,
+  "detailed_pilot_covariance_boundary": "not retained in pilot; marked unavailable, no re-fit",
+  "boundary_threshold_probability": 0.001,
+  "extreme_delta_interval_width_threshold_pp": 20.0,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "input_sha256": {
+    "data/processed/01_brent_complete_case.csv": "a64a7a0fac6dba16d46f158804d365d6a585cdfe62c27b492d010bca5dabf3ae",
+    "results/14_simulation/simulation_design.json": "0f939ac92aa77b675b21780860caba0208f6859ad80ad725b2aadc61223a5c22",
+    "results/14_simulation/monte_carlo_replications.csv": "c22de0a618f5eacd1df48cb6a32546e86b6dbd786ead9ae6eddc6a5b40b1683e",
+    "results/14_simulation/interval_replications.csv": "c5bbb71cbea884d2ce1cde7693d6ccf1f87e994c3061936340feb944f7ff0800",
+    "code/stage10_statistical_strengthening.py": "c34963de77bfaf53db30b2a056559e2badd5ca0d7e6b720130e97e46fbfd73f8",
+    "code/stage14/simulate.py": "3bb918c9802103547c719210100d0eb847eabb2bd81e314bf168baeba1ee50cb",
+    "code/stage14/extend400.py": "47e1c63c505b7c183f115fe1f9663fc5c82a6703220eb499cfe3503d95803671"
+  }
+}

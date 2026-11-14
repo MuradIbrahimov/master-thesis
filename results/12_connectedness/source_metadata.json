@@ -1,0 +1,25 @@
+{
+  "gas_source": "EIA RNGWHHDd.xls, underlying source named by FRED DHHNGSP",
+  "fred_series": "https://fred.stlouisfed.org/series/DHHNGSP",
+  "fred_csv_attempt": "Direct FRED CSV and text endpoints timed out; official underlying EIA XLS used",
+  "gas_url": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls",
+  "xle_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?period1=946684800&period2=1793059200&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+  "xle_field": "indicators.adjclose[0].adjclose",
+  "xle_adjustment": "Yahoo Adj Close: split/dividend-adjusted according to its historical-price page",
+  "xle_exchange_timezone": "America/New_York",
+  "gas_sha256": "c8aa4eae3731fe80bc31a4c628e32d0012c343be35ed3c0e5c7829f900a95070",
+  "xle_sha256": "bbf4010981c3d32d572e7625654b80e7d87c5372045f64689d8c372a71e9782b",
+  "gas_rows": 5729,
+  "gas_start": "1997-01-07",
+  "gas_end": "2026-11-11",
+  "xle_rows": 6744,
+  "xle_start": "2000-01-03",
+  "xle_end": "2026-10-26",
+  "xle_split_event_count": 1,
+  "xle_dividend_event_count": 108,
+  "raw_snapshot_file_mtime_utc": {
+    "gas": "2026-11-14T01:02:16.088665+00:00",
+    "xle": "2026-11-14T01:03:23.456326+00:00"
+  },
+  "processed_utc": "2026-11-14T01:20:12.523495+00:00"
+}

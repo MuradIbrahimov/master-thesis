@@ -1,0 +1,6 @@
+estimator,requested,completed,valid,interval_valid,mean_bias_pp,bias_mcse_pp,rmse_pp,coverage,coverage_wilson95_low,coverage_wilson95_high,mean_ci_width_pp,median_ci_width_pp,covariance_failures,optimizer_failures,rmse_difference_pp,rmse_diff95_low,rmse_diff95_high,coverage_difference,coverage_diff95_low,coverage_diff95_high
+gaussian_m5,100,100,100,100,-0.203233921499,0.259244610431,2.58744527721,0.82,0.733326416137,0.882997745011,7.25212334356,6.83783237842,0,0,,,,,,
+t_estimated_df,100,100,100,100,0.109955066155,0.169362263447,1.68871672234,0.94,0.875231845541,0.972213876037,5.29880795609,4.79678534141,0,0,,,,,,
+t_fixed_true_df5,100,100,100,100,0.116021417019,0.167344350452,1.66909256795,0.95,0.888249530768,0.978456320846,5.20765458216,4.7108839485,0,0,,,,,,
+t_fixed_true_df5_minus_gaussian_paired,100,100,,,,,,,,,,,,,-0.918352709256,-1.34170479551,-0.501585382565,0.13,0.05,0.21
+t_estimated_df_minus_gaussian_paired,100,100,,,,,,,,,,,,,-0.898728554874,-1.30833845789,-0.485403738652,0.12,0.04,0.2

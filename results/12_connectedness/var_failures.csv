@@ -1,0 +1,7 @@
+date,window_n,horizon,proxy,error
+2014-02-05,252,10,squared,ValueError('unstable_or_singular_VAR spectral=2.59856 min_eig=0.548378 cond=5.04272')
+2018-01-02,252,10,squared,ValueError('unstable_or_singular_VAR spectral=4.85164 min_eig=0.198331 cond=7.0198')
+2020-03-09,252,10,squared,ValueError('unstable_or_singular_VAR spectral=3.47623 min_eig=0.0172926 cond=9.12161')
+2020-03-20,252,10,squared,ValueError('unstable_or_singular_VAR spectral=1.10389 min_eig=0.0269043 cond=8.16752')
+2021-02-18,252,10,squared,ValueError('unstable_or_singular_VAR spectral=1.35809 min_eig=0.184726 cond=3.23251')
+2025-04-04,252,10,squared,ValueError('unstable_or_singular_VAR spectral=1.07387 min_eig=0.203576 cond=2.8548')

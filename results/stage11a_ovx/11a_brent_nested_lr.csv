@@ -1,0 +1,7 @@
+oil,case,hypothesis,restricted,full,n,parameters_restricted,parameters_full,lr,nominal_chi2_p,inference_status
+brent,brent_validation,H6,M4_new,M6_new,2174,8,10,89.79491482,3.17162618948e-20,nominal reference only; parametric bootstrap required
+brent,brent_validation,H7,M6_new,M7_new,2174,10,12,0.8680344,0.64790111149,nominal reference only; parametric bootstrap required
+brent,brent_validation,OVX beyond VIX and GPR,M5_new,M7_new,2174,10,12,90.0682625,2.76646576899e-20,nominal reference only; parametric bootstrap required
+brent,brent_later,H6,M4_new,M6_new,3194,8,10,129.85368848,6.34789623748e-29,nominal reference only; parametric bootstrap required
+brent,brent_later,H7,M6_new,M7_new,3194,10,12,1.06000582,0.58860325684,nominal reference only; parametric bootstrap required
+brent,brent_later,OVX beyond VIX and GPR,M5_new,M7_new,3194,10,12,128.74593436,1.10452505029e-28,nominal reference only; parametric bootstrap required

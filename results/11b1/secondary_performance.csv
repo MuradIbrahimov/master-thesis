@@ -1,0 +1,17 @@
+oil,split,model,n,events,brier,log_loss,outcome
+brent,later,B0,936,66,0.0628065316929,0.233969384583,one_observation_large_abs_return
+brent,later,B1,936,66,0.0618182959277,0.228407828321,one_observation_large_abs_return
+brent,later,CF,936,66,0.0658596670048,0.257475954286,one_observation_large_abs_return
+brent,later,N1,936,66,0.0607278129092,0.225520873361,one_observation_large_abs_return
+brent,validation,B0,692,75,0.0775137586755,0.348919839372,one_observation_large_abs_return
+brent,validation,B1,692,75,0.0761661903867,0.295046642181,one_observation_large_abs_return
+brent,validation,CF,692,75,0.0995194929286,0.364240448702,one_observation_large_abs_return
+brent,validation,N1,692,75,0.0762476061795,0.294620636324,one_observation_large_abs_return
+wti,later,B0,923,35,0.0362395749077,0.155770113814,one_observation_large_abs_return
+wti,later,B1,923,35,0.0351001473368,0.146173211872,one_observation_large_abs_return
+wti,later,CF,923,35,0.0372992329664,0.169041955634,one_observation_large_abs_return
+wti,later,N1,923,35,0.0351478710415,0.145330673979,one_observation_large_abs_return
+wti,validation,B0,686,66,0.0731906383839,0.30093012959,one_observation_large_abs_return
+wti,validation,B1,686,66,0.0683533517093,0.280089785457,one_observation_large_abs_return
+wti,validation,CF,686,66,0.0891792221184,0.334247113242,one_observation_large_abs_return
+wti,validation,N1,686,66,0.0677653546945,0.276947231521,one_observation_large_abs_return

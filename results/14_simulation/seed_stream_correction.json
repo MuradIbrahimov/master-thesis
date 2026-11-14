@@ -1,0 +1,8 @@
+{
+  "issue": "Initial Stage 14 inner-bootstrap prototype drew optimizer jitter from the same generator used for synthetic return generation.",
+  "detected_before_final_summary": true,
+  "discarded_saved_draws": 188,
+  "discarded_file": "bootstrap_test_results_discarded_shared_rng.csv",
+  "replacement": "Independent SeedSequence streams 31 (inner synthetic returns) and 41 with inner index plus one (inner optimizer starts).",
+  "status": "The discarded draws are excluded from all reported Stage 14 bootstrap decisions and rejection rates. The corrected stream is rerun from inner index zero."
+}

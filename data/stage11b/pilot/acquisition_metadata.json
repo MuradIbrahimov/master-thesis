@@ -1,0 +1,10 @@
+{
+  "mode": "pilot",
+  "slots_utc": [
+    12
+  ],
+  "fraction_of_15_minute_windows": null,
+  "source": "https://data.gdeltproject.org/gdeltv2/",
+  "codebook": "https://data.gdeltproject.org/documentation/GDELT-Event_Codebook-V2.0.pdf",
+  "retrieved_utc": "2026-11-13T20:55:30.160379+00:00"
+}

@@ -1,0 +1,109 @@
+check,status,observed,expected,tolerance
+training n,PASS,3699,3699,1e-08
+return unit percent,PASS,-4.010357368,-4.010357368,1e-08
+date monotonic,PASS,True,True,1e-08
+GPR train mean,PASS,105.60850418283617,105.60850418283616,1e-07
+VIX train mean,PASS,20.598053527980536,20.598053527980536,1e-07
+GPR lag date,PASS,3.0,3.0,1e-08
+VIX lag strictly earlier,PASS,True,True,1e-08
+M4 state variance order,PASS,True,True,1e-08
+M4 row normalization,PASS,0.0,0.0,1e-10
+M4 path minimum nonnegative,PASS,True,True,1e-08
+M4 origin-low to destination-low,PASS,0.9674601677008519,0.967460167700852,1e-10
+M5 state variance order,PASS,True,True,1e-08
+M5 row normalization,PASS,0.0,0.0,1e-10
+M5 path minimum nonnegative,PASS,True,True,1e-08
+M5 origin-low to destination-low,PASS,0.9774214050332601,0.97742140503326,1e-10
+observed LR,PASS,8.812967585638035,8.81296758564,1e-05
+original valid bootstrap,PASS,2000,2000,1e-08
+original exceedances,PASS,45,45,1e-08
+original add-one p,PASS,0.022988505747126436,0.0229885057471,1e-10
+original LR row arithmetic,PASS,1.938112337285247e-08,0.0,3e-08
+M4 nested in M5 likelihood,PASS,-8029.997106735822,-8029.997106735822,1e-06
+D true contrast manual logit,PASS,3.565992603812962,3.56599260381,1e-08
+D effect original-sized,PASS,True,True,1e-08
+GARCH alpha+beta stationary,PASS,True,True,1e-08
+GARCH omega positive,PASS,True,True,1e-08
+Student-t variance scaling,PASS,1.0,1.0,1e-12
+A seed reproducibility,PASS,True,True,1e-08
+A two states,PASS,True,True,1e-08
+A state 0 mean recovery,PASS,0.1428962097876403,0.105318244097491,0.65
+A state 0 variance recovery,PASS,2.6812834440812514,2.5905960595019053,0.7771788178505715
+A state 1 mean recovery,PASS,-0.21439191872446747,-0.2497854553600622,0.65
+A state 1 variance recovery,PASS,13.44727510628849,13.292243608564435,3.9876730825693305
+A transition recovery origin 0,PASS,102,91.87416112178246,37.66241130203309
+A state 0 mean duration recovery,PASS,25.931372549019606,28.789378511918695,4 SD in exit count
+A transition recovery origin 1,PASS,952,940.8425160405843,38.80213880980675
+A state 1 mean duration recovery,PASS,10.425742574257425,9.388584362154816,4 SD in exit count
+B seed reproducibility,PASS,True,True,1e-08
+B two states,PASS,True,True,1e-08
+B state 0 mean recovery,PASS,0.16319941294763887,0.105318244097491,0.65
+B state 0 variance recovery,PASS,2.415730863940859,2.5905960595019053,0.7771788178505715
+B state 1 mean recovery,PASS,-0.05619641174727131,-0.2497854553600622,0.65
+B state 1 variance recovery,PASS,13.579082206595064,13.292243608564435,3.9876730825693305
+B transition recovery origin 0,PASS,86,100.04506858432019,39.302024254365925
+B state 0 mean duration recovery,PASS,33.44186046511628,28.747044114183836,4 SD in exit count
+B transition recovery origin 1,PASS,735,738.5949056847178,33.41743397074502
+B state 1 mean duration recovery,PASS,9.448275862068966,9.855513104424208,4 SD in exit count
+C seed reproducibility,PASS,True,True,1e-08
+GARCH recursion maximum error,PASS,0.0,0.0,1e-09
+C has no states,PASS,True,True,1e-08
+D seed reproducibility,PASS,True,True,1e-08
+D two states,PASS,True,True,1e-08
+D state 0 mean recovery,PASS,0.1266987309684663,0.109386217712636,0.65
+D state 0 variance recovery,PASS,2.6762087496265856,2.6650003088565866,0.799500092656976
+D state 1 mean recovery,PASS,-0.2746753856559915,-0.2756627325025002,0.65
+D state 1 variance recovery,PASS,13.415780103213459,13.496397932185513,4.048919379655653
+D transition recovery origin 0,PASS,82,89.48303490935052,36.37034756373007
+D state 0 mean duration recovery,PASS,34.69512195121951,31.793736129782427,4 SD in exit count
+D transition recovery origin 1,PASS,771,778.3926991059075,31.771870486571974
+D state 1 mean duration recovery,PASS,10.402439024390244,11.43319741871994,4 SD in exit count
+E seed reproducibility,PASS,True,True,1e-08
+E two states,PASS,True,True,1e-08
+outer keys unique,PASS,True,True,1e-08
+outer LR arithmetic,PASS,1.9019894548222283e-08,0.0,3e-08
+outer chi2 p,PASS,1.6089352072867769e-12,0.0,1e-08
+null true contrasts zero,PASS,0.0,0.0,1e-08
+A bias arithmetic,PASS,0.035098153780179636,0.0350981537802,1e-08
+A RMSE arithmetic,PASS,1.3573248720535327,1.35732487205,1e-08
+B bias arithmetic,PASS,-0.494724358555,-0.494724358555,1e-08
+B RMSE arithmetic,PASS,2.6657032134981056,2.6657032135,1e-08
+B8 bias arithmetic,PASS,0.34774768852484,0.347747688525,1e-08
+B8 RMSE arithmetic,PASS,2.083060472753684,2.08306047275,1e-08
+D bias arithmetic,PASS,0.2404775110673335,0.240477511067,1e-08
+D RMSE arithmetic,PASS,1.2173423236952488,1.2173423237,1e-08
+E bias arithmetic,PASS,-0.29625358807147334,-0.296253588071,1e-08
+E RMSE arithmetic,PASS,1.3397171822943823,1.33971718229,1e-08
+A attempted count,PASS,30,30,1e-08
+A valid count,PASS,30,30,1e-08
+B attempted count,PASS,30,30,1e-08
+B valid count,PASS,30,30,1e-08
+B8 attempted count,PASS,30,30,1e-08
+B8 valid count,PASS,30,30,1e-08
+C attempted count,PASS,30,30,1e-08
+C valid count,PASS,30,30,1e-08
+D attempted count,PASS,30,30,1e-08
+D valid count,PASS,30,30,1e-08
+E attempted count,PASS,30,30,1e-08
+E valid count,PASS,30,30,1e-08
+inner keys unique,PASS,True,True,1e-08
+inner LR arithmetic,PASS,1.7800616980423456e-08,0.0,3e-08
+A/0 add-one p,PASS,0.96,0.96,1e-10
+A/0 exceedances,PASS,47,47,1e-08
+A/1 add-one p,PASS,0.62,0.62,1e-10
+A/1 exceedances,PASS,30,30,1e-08
+interval keys unique,PASS,True,True,1e-08
+A interval valid count,PASS,30,30,1e-08
+A interval coverage,PASS,0.8666666666666667,0.866666666667,1e-10
+A interval mean width,PASS,4.910673157849629,4.91067315785,1e-08
+B interval valid count,PASS,30,30,1e-08
+B interval coverage,PASS,0.8666666666666667,0.866666666667,1e-10
+B interval mean width,PASS,7.716296494113254,7.71629649412,1e-08
+D interval valid count,PASS,30,30,1e-08
+D interval coverage,PASS,0.9333333333333333,0.933333333333,1e-10
+D interval mean width,PASS,4.9946564672713665,4.99465646727,1e-08
+E interval valid count,PASS,30,30,1e-08
+E interval coverage,PASS,0.8333333333333334,0.833333333333,1e-10
+E interval mean width,PASS,3.504419491509959,3.50441949151,1e-08
+effect bootstrap interval coverage,UNRESOLVED,not run,main experiment,
+400x199 main Monte Carlo,UNRESOLVED,computational pilot,full target,

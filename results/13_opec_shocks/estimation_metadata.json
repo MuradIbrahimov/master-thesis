@@ -1,0 +1,14 @@
+{
+  "model": "horizon-specific noncausal event-level OLS",
+  "response": "log(next-h observed mean squared percentage returns + 0.01)",
+  "primary_controls": [
+    "pre_20_vol_pct",
+    "prior_vix"
+  ],
+  "instruments": "native published PC units; zeros retained as opposite-component event assignments",
+  "standard_error": "HC3 with small-sample t reference; circular 3-event block bootstrap percentile 95% interval",
+  "bootstrap_reps": 1500,
+  "bootstrap_seed": 130013,
+  "regression_interpretation": "associations conditional on pre-event controls; not IV or causal impulse responses",
+  "benchmark_interpretation": "in-sample fit on matched events; no forecasting comparison"
+}

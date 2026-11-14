@@ -1,0 +1,28 @@
+source,model,parameter,value
+"results/tables/05_fitted_parameters.csv, validation",M4,p[0->0].tvtp0,3.34516426824
+"results/tables/05_fitted_parameters.csv, validation",M4,p[1->0].tvtp0,-2.15871593241
+"results/tables/05_fitted_parameters.csv, validation",M4,p[0->0].tvtp1,0.116994686959
+"results/tables/05_fitted_parameters.csv, validation",M4,p[1->0].tvtp1,-1.17561685312
+"results/tables/05_fitted_parameters.csv, validation",M4,const[0],0.105318244097
+"results/tables/05_fitted_parameters.csv, validation",M4,const[1],-0.24978545536
+"results/tables/05_fitted_parameters.csv, validation",M4,sigma2[0],2.5905960595
+"results/tables/05_fitted_parameters.csv, validation",M4,sigma2[1],13.2922436086
+"results/tables/05_fitted_parameters.csv, validation",M5,p[0->0].tvtp0,3.60488718007
+"results/tables/05_fitted_parameters.csv, validation",M5,p[1->0].tvtp0,-2.27860506208
+"results/tables/05_fitted_parameters.csv, validation",M5,p[0->0].tvtp1,-0.710917215875
+"results/tables/05_fitted_parameters.csv, validation",M5,p[1->0].tvtp1,0.283066332369
+"results/tables/05_fitted_parameters.csv, validation",M5,p[0->0].tvtp2,0.282939317373
+"results/tables/05_fitted_parameters.csv, validation",M5,p[1->0].tvtp2,-1.154588235
+"results/tables/05_fitted_parameters.csv, validation",M5,const[0],0.109386217713
+"results/tables/05_fitted_parameters.csv, validation",M5,const[1],-0.275662732503
+"results/tables/05_fitted_parameters.csv, validation",M5,sigma2[0],2.66500030886
+"results/tables/05_fitted_parameters.csv, validation",M5,sigma2[1],13.4963979322
+results/tables/03_correction_garch_t_parameters.csv; calibrated beta/omega,C,mu,0.0376754614294
+results/tables/03_correction_garch_t_parameters.csv; calibrated beta/omega,C,alpha,0.0382656237286
+results/tables/03_correction_garch_t_parameters.csv; calibrated beta/omega,C,beta,0.94
+results/tables/03_correction_garch_t_parameters.csv; calibrated beta/omega,C,omega,0.119613193473
+results/tables/03_correction_garch_t_parameters.csv; calibrated beta/omega,C,nu,6.2988838513
+results/tables/03_correction_garch_t_parameters.csv; calibrated beta/omega,C,unconditional_variance,5.50341044896
+results/tables/03_correction_garch_t_parameters.csv; calibrated beta/omega,C,burnin,2000
+"observed training GPR p10/p90, VIX median",D,true_gpr_entry_contrast_pp,3.56599260381
+Stage 10 saved M4/M5 fits,original,observed_lr,8.81296758564

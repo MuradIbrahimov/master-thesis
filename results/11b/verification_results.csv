@@ -1,0 +1,17 @@
+check,status,detail
+"Archive ordering, unique IDs and source timestamps",PASS,17072 selected 15-minute files; 324 missing; 31502073 sampled events; 8555990 conflict events
+Complete GDELT daily coverage,UNRESOLVED,Fixed four of 96 15-minute windows per UTC day; counts are sampled-window counts
+Past-only rolling news statistics,PASS,4268 daily rows independently recomputed
+Oil-supply URL classification precision,UNRESOLVED,Rule and validation examples saved; no article-level manual truth labels
+brent: stress targets and train-only threshold,PASS,2962 five-return windows checked
+brent: predictor and target chronology,PASS,2902 eligible dated rows
+"brent: model dates, probabilities and label embargo",PASS,"10044 predictions, six per evaluation date"
+"brent: train-only scaling, fit counts and probability paths",PASS,168 quarterly model fits and 10044 probabilities independently checked
+wti: stress targets and train-only threshold,PASS,2919 five-return windows checked
+wti: predictor and target chronology,PASS,2860 eligible dated rows
+"wti: model dates, probabilities and label embargo",PASS,"9918 predictions, six per evaluation date"
+"wti: train-only scaling, fit counts and probability paths",PASS,168 quarterly model fits and 9918 probabilities independently checked
+"Brier, log loss, sample and event counts",PASS,24 model-period rows
+Paired block-bootstrap arithmetic and fixed seeds,PASS,80 comparisons recalculated
+Previously tracked files unchanged,PASS,No tracked-file diff
+Exact GDELT publication delay,UNRESOLVED,"DATEADDED is a first-recorded timestamp; day+2 availability is a conservative assumption, not a historical publication log"

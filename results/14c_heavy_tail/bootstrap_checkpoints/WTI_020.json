@@ -1,0 +1,1 @@
+{"benchmark": "WTI", "draw": 20, "valid": true, "lr": 10.438844084570519, "ll_m4": -7940.094414573628, "ll_m5": -7934.874992531342, "m4_converged": 2, "m5_converged": 2, "m4_warnings": [], "m5_warnings": [], "return_seed": "SeedSequence([14112026,14,3,2,20,31])", "optimizer_seed_base": 14312066}

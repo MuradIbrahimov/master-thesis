@@ -1,0 +1,6 @@
+timestamp_utc,retry_status,retry_error,recovered_conflict_rows
+20150430000000,failed,"RuntimeError(""https://data.gdeltproject.org/gdeltv2/20150430000000.mentions.CSV.zip: <HTTPError 404: 'Not Found'>"")",0
+20221111000000,failed,"RuntimeError(""https://data.gdeltproject.org/gdeltv2/20221111000000.export.CSV.zip: <HTTPError 404: 'Not Found'>"")",0
+20221111060000,failed,"RuntimeError(""https://data.gdeltproject.org/gdeltv2/20221111060000.export.CSV.zip: <HTTPError 404: 'Not Found'>"")",0
+20221111120000,failed,"RuntimeError(""https://data.gdeltproject.org/gdeltv2/20221111120000.export.CSV.zip: <HTTPError 404: 'Not Found'>"")",0
+20221111180000,failed,"RuntimeError(""https://data.gdeltproject.org/gdeltv2/20221111180000.export.CSV.zip: <HTTPError 404: 'Not Found'>"")",0

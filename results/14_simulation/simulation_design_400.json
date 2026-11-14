@@ -1,0 +1,18 @@
+{
+  "status": "exploratory extension specified after the Stage 14 pilot was inspected",
+  "primary_dgps": ["A", "B", "D", "E"],
+  "optional_sensitivity": "B8, if feasible after primary completion",
+  "outer_target_per_primary_dgp": 400,
+  "reuse_rule": "Import original replication IDs 0 through 29 and their saved intervals without refitting; run only missing IDs 30 through 399",
+  "sample_length": 3699,
+  "predictors": "fixed original training GPR and VIX sequences with original timing and population-SD scaling",
+  "return_and_optimizer_seeds": "Stage 14 SeedSequence([14112026, DGP code, replication ID, 11 or 41, 0])",
+  "models": "Original Gaussian two-state M4 and M5, switching mean and variance, Stage 10 two-start validity and maxiter=140",
+  "interval": "Stage 09 approximate-Hessian covariance and central-difference gradient, estimate plus/minus 1.96 standard errors",
+  "primary_statistics": ["bias", "bias Monte Carlo SE", "RMSE", "replication-bootstrap RMSE interval", "coverage", "Wilson coverage interval", "interval width", "failure counts"],
+  "comparison": "Independent within-DGP resampling for B minus A and E minus A; 5000 replications, fixed SeedSequence [14112026, 400, DGP code]",
+  "near_boundary_probability_threshold": 0.001,
+  "extreme_interval_width_threshold_percentage_points": 20,
+  "nested_likelihood_ratio_bootstrap": "Not part of the primary coverage experiment",
+  "pilot_detail_limit": "The 30 saved pilot fits per DGP retain path-level boundary flags and interval endpoints, but not full fitted parameter or covariance matrices; detailed diagnostic cells are marked unavailable without re-optimizing those fits."
+}

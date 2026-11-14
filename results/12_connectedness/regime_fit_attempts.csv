@@ -1,0 +1,7 @@
+oil,period,seed,valid,llf,warnings,error
+wti,validation,1201,True,-8183.586015000997,,
+wti,validation,1202,True,-8183.586018593776,,
+wti,validation,1203,True,-8183.586014953212,,
+wti,later,1201,True,-10324.205565995428,,
+wti,later,1202,True,-10324.205566598866,,
+wti,later,1203,True,-10324.20556474065,,

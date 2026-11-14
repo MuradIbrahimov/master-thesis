@@ -1,0 +1,2 @@
+oil,pair,restricted,full,target_valid,attempted,valid,failed,observed_lr,exceedances,add_one_p,mc_se,binomial_ci95_low,binomial_ci95_high,nominal_chi2_p,lr_p50,lr_p95,runtime_sum_seconds
+brent,H6,M4_new,M6_new,1999,2000,2000,0,89.7949148074,0,0.000499750124938,0.000499625234238,0,0.00184273979341,3.17162620939e-20,1.45052231634,6.09835351442,27643.702694

@@ -1,0 +1,14 @@
+scope,n,supply_nonzero,information_nonzero,ambiguous_or_zero,oil,published_events,exact_matched_events,unmatched_events,matched_supply,matched_information,with_prior_vix,with_prior_ovx,with_prior_M1
+all_published,163,82,81,0.0,publisher_all,163,,,,,,,
+2000_onward,114,58,56,0.0,publisher_all,114,,,,,,,
+before_2016,113,54,59,0.0,publisher_all,113,,,,,,,
+2016_onward,50,28,22,0.0,publisher_all,50,,,,,,,
+2020_2025,40,22,18,0.0,publisher_all,40,,,,,,,
+2000_onward,86,43,43,,brent,114,86.0,28.0,43.0,43.0,86.0,58.0,37.0
+before_2016,49,22,27,,brent,64,49.0,15.0,22.0,27.0,49.0,21.0,0.0
+2016_onward,37,21,16,,brent,50,37.0,13.0,21.0,16.0,37.0,37.0,37.0
+2020_2025,29,16,13,,brent,40,29.0,11.0,16.0,13.0,29.0,29.0,29.0
+2000_onward,84,45,39,,wti,114,84.0,30.0,45.0,39.0,84.0,57.0,36.0
+before_2016,48,25,23,,wti,64,48.0,16.0,25.0,23.0,48.0,21.0,0.0
+2016_onward,36,20,16,,wti,50,36.0,14.0,20.0,16.0,36.0,36.0,36.0
+2020_2025,28,15,13,,wti,40,28.0,12.0,15.0,13.0,28.0,28.0,28.0

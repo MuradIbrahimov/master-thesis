@@ -1,0 +1,4 @@
+source_file,url,bytes,sha256
+OPECshocks_shared_Jun25.xlsx,https://raw.githubusercontent.com/riccardo-degasperi/OPEC-surprises/main/OPECshocks_shared_Jun25.xlsx,35000,36d1240c8ed1f1703df0e8435eb4dada4500d6b60d4cd19d0c3ed441bf903ca0
+OPECshocks_shared_Jun23.xlsx,https://raw.githubusercontent.com/riccardo-degasperi/OPEC-surprises/main/OPECshocks_shared_Jun23.xlsx,23837,0d98660f44e93f4af10f071a21affd018ee63944772526e85216cc56e7147208
+README.md,https://raw.githubusercontent.com/riccardo-degasperi/OPEC-surprises/main/README.md,448,a3c40edeae4fb8830759ec7edf5bceaa3635005f7fb9ab9078f6cc193a0136f8

@@ -1,0 +1,126 @@
+check,maximum_absolute_error,tolerance,status
+validation B0 mean path,4.2500725161431774e-16,3e-06,pass
+validation B0 variance path,1.5125678487493133e-12,3e-06,pass
+validation B0 second moment path,4.300559908188006e-12,3e-06,pass
+validation B0 density path,4.1803005501606094e-11,3e-06,pass
+validation B0 QLIKE path,4.4007464339301805e-11,3e-06,pass
+validation B0 squared loss path,2.1898813429288566e-08,0.0003,pass
+validation B1 mean path,2.2499363483419188e-14,3e-06,pass
+validation B1 variance path,4.949640697304858e-11,3e-06,pass
+validation B1 second moment path,4.906475226107432e-11,3e-06,pass
+validation B1 density path,7.691625114603085e-12,3e-06,pass
+validation B1 QLIKE path,4.1456615917923045e-11,3e-06,pass
+validation B1 squared loss path,2.039996616076678e-08,0.0003,pass
+validation B1-t mean path,4.4200754167889045e-14,3e-06,pass
+validation B1-t variance path,4.958522481501859e-11,3e-06,pass
+validation B1-t second moment path,4.9615422881288396e-11,3e-06,pass
+validation B1-t density path,4.991784763319629e-12,3e-06,pass
+validation B1-t QLIKE path,4.594369329424808e-11,3e-06,pass
+validation B1-t squared loss path,1.3234966900199652e-08,0.0003,pass
+validation M1 mean path,4.980182932712296e-13,3e-06,pass
+validation M1 variance path,4.9750426001082815e-11,3e-06,pass
+validation M1 second moment path,4.944666898154537e-11,3e-06,pass
+validation M1 density path,4.994227253973804e-12,3e-06,pass
+validation M1 QLIKE path,3.490896460789372e-11,3e-06,pass
+validation M1 squared loss path,3.2729076338000596e-08,0.0003,pass
+validation M3 mean path,4.99933427988708e-13,3e-06,pass
+validation M3 variance path,4.969535893906141e-11,3e-06,pass
+validation M3 second moment path,4.958522481501859e-11,3e-06,pass
+validation M3 density path,4.993561120159029e-12,3e-06,pass
+validation M3 QLIKE path,2.4558133304708463e-11,3e-06,pass
+validation M3 squared loss path,3.6136043490841985e-08,0.0003,pass
+validation M4 mean path,4.900801986451597e-13,3e-06,pass
+validation M4 variance path,4.949640697304858e-11,3e-06,pass
+validation M4 second moment path,4.950706511408498e-11,3e-06,pass
+validation M4 density path,4.993783164763954e-12,3e-06,pass
+validation M4 QLIKE path,4.5423220740303805e-11,3e-06,pass
+validation M4 squared loss path,3.8791768020018935e-08,0.0003,pass
+validation M5 mean path,4.965750033392169e-13,3e-06,pass
+validation M5 variance path,4.999911595859885e-11,3e-06,pass
+validation M5 second moment path,4.8343551384277816e-11,3e-06,pass
+validation M5 density path,4.993783164763954e-12,3e-06,pass
+validation M5 QLIKE path,4.746780746245349e-11,3e-06,pass
+validation M5 squared loss path,1.194530341308564e-08,0.0003,pass
+test B0 mean path,4.037395417988421e-14,3e-06,pass
+test B0 variance path,2.0676793610618915e-12,3e-06,pass
+test B0 second moment path,3.008260307524324e-12,3e-06,pass
+test B0 density path,3.1462832339457236e-10,3e-06,pass
+test B0 QLIKE path,3.886384547513444e-10,3e-06,pass
+test B0 squared loss path,4.48077917098999e-05,0.0003,pass
+test B1 mean path,3.339689635950549e-14,3e-06,pass
+test B1 variance path,4.993694346921984e-10,3e-06,pass
+test B1 second moment path,4.970672762283357e-10,3e-06,pass
+test B1 density path,4.781597340297594e-11,3e-06,pass
+test B1 QLIKE path,4.304290257550747e-11,3e-06,pass
+test B1 squared loss path,4.635751247406006e-05,0.0003,pass
+test B1-t mean path,3.1204205885870806e-14,3e-06,pass
+test B1-t variance path,4.937419362249784e-10,3e-06,pass
+test B1-t second moment path,4.868638825428206e-10,3e-06,pass
+test B1-t density path,4.226485827985016e-11,3e-06,pass
+test B1-t QLIKE path,4.9551474035069987e-11,3e-06,pass
+test B1-t squared loss path,1.50240957736969e-05,0.0003,pass
+test M1 mean path,4.995726055057048e-13,3e-06,pass
+test M1 variance path,4.948219611833338e-11,3e-06,pass
+test M1 second moment path,4.914113560516853e-11,3e-06,pass
+test M1 density path,4.822027221962344e-10,3e-06,pass
+test M1 QLIKE path,3.455511432548519e-10,3e-06,pass
+test M1 squared loss path,1.677870750427246e-05,0.0003,pass
+test M3 mean path,4.978517598175358e-13,3e-06,pass
+test M3 variance path,4.9968917892329046e-11,3e-06,pass
+test M3 second moment path,4.999556324492005e-11,3e-06,pass
+test M3 density path,3.2011371331464034e-10,3e-06,pass
+test M3 QLIKE path,4.69583483209135e-10,3e-06,pass
+test M3 squared loss path,4.998594522476196e-05,0.0003,pass
+test M4 mean path,4.995448499300892e-13,3e-06,pass
+test M4 variance path,4.977174228315562e-11,3e-06,pass
+test M4 second moment path,4.992450897134404e-11,3e-06,pass
+test M4 density path,2.8413182917574886e-10,3e-06,pass
+test M4 QLIKE path,2.745537130977027e-10,3e-06,pass
+test M4 squared loss path,2.4917535483837128e-06,0.0003,pass
+test M5 mean path,4.993783164763954e-13,3e-06,pass
+test M5 variance path,4.999911595859885e-11,3e-06,pass
+test M5 second moment path,4.9888981834556034e-11,3e-06,pass
+test M5 density path,2.637818852235796e-10,3e-06,pass
+test M5 QLIKE path,2.376339125476079e-10,3e-06,pass
+test M5 squared loss path,3.214925527572632e-05,0.0003,pass
+gpr_7day_proxy M5 predicted_high_probability path,1.2768675006213925e-12,3e-06,pass
+gpr_7day_proxy M5 predicted_second_moment_pct2 path,7.399592050205683e-11,3e-06,pass
+gpr_7day_proxy M5 qlike path,5.994493790240085e-11,3e-06,pass
+gpr_7day_proxy M5 log_predictive_density path,8.882672375420952e-12,3e-06,pass
+vix_lag_only M1 predicted_high_probability path,4.434397293806569e-12,3e-06,pass
+vix_lag_only M1 predicted_second_moment_pct2 path,9.420553226391348e-11,3e-06,pass
+vix_lag_only M1 qlike path,6.985345635257545e-11,3e-06,pass
+vix_lag_only M1 log_predictive_density path,2.1241675085548195e-11,3e-06,pass
+vix_lag_only M4 predicted_high_probability path,2.0045631821119514e-12,3e-06,pass
+vix_lag_only M4 predicted_second_moment_pct2 path,8.021139308311831e-11,3e-06,pass
+vix_lag_only M4 qlike path,4.836486766635062e-11,3e-06,pass
+vix_lag_only M4 log_predictive_density path,1.1299405855424993e-11,3e-06,pass
+vix_lag_only M5 predicted_high_probability path,3.80379061581948e-12,3e-06,pass
+vix_lag_only M5 predicted_second_moment_pct2 path,6.273381814025925e-11,3e-06,pass
+vix_lag_only M5 qlike path,7.255707146214263e-11,3e-06,pass
+vix_lag_only M5 log_predictive_density path,1.0745182521532115e-11,3e-06,pass
+gap_exposure B1 predicted_mean_pct path,9.999986949615902e-14,3e-06,pass
+gap_exposure B1 predicted_variance_pct2 path,2.0121149191254517e-10,3e-06,pass
+gap_exposure B1 predicted_second_moment_pct2 path,2.8338931201687956e-10,3e-06,pass
+gap_exposure B1 log_predictive_density path,1.0300205133262352e-10,3e-06,pass
+gap_exposure B1 qlike path,1.8209078689324087e-10,3e-06,pass
+gap_exposure B1-t predicted_mean_pct path,5.696831895107834e-14,3e-06,pass
+gap_exposure B1-t predicted_variance_pct2 path,2.0628831975955109e-10,3e-06,pass
+gap_exposure B1-t predicted_second_moment_pct2 path,2.4095214712360757e-10,3e-06,pass
+gap_exposure B1-t log_predictive_density path,3.1319835613885516e-11,3e-06,pass
+gap_exposure B1-t qlike path,1.4996004438216914e-10,3e-06,pass
+gap_exposure M1 predicted_mean_pct path,9.121592370320286e-13,3e-06,pass
+gap_exposure M1 predicted_variance_pct2 path,9.944756129698362e-11,3e-06,pass
+gap_exposure M1 predicted_second_moment_pct2 path,8.888534352990973e-11,3e-06,pass
+gap_exposure M1 log_predictive_density path,1.517630465741604e-11,3e-06,pass
+gap_exposure M1 qlike path,7.116263134321343e-11,3e-06,pass
+gap_exposure M4 predicted_mean_pct path,1.3821166433558574e-12,3e-06,pass
+gap_exposure M4 predicted_variance_pct2 path,5.162448246665008e-11,3e-06,pass
+gap_exposure M4 predicted_second_moment_pct2 path,4.835953859583242e-11,3e-06,pass
+gap_exposure M4 log_predictive_density path,8.973266574230365e-12,3e-06,pass
+gap_exposure M4 qlike path,6.301092980720568e-11,3e-06,pass
+gap_exposure M5 predicted_mean_pct path,1.0052236820712324e-12,3e-06,pass
+gap_exposure M5 predicted_variance_pct2 path,7.937828172543959e-11,3e-06,pass
+gap_exposure M5 predicted_second_moment_pct2 path,6.893685622344492e-11,3e-06,pass
+gap_exposure M5 log_predictive_density path,7.892353437455313e-12,3e-06,pass
+gap_exposure M5 qlike path,3.9038994259499304e-11,3e-06,pass

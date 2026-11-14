@@ -1,0 +1,5 @@
+experiment,replication,model,start,converged,llf,warnings,error
+legacy_replay,0,M4,0,True,-8059.43771283,,
+legacy_replay,0,M4,1,True,-8059.43772463,,
+legacy_replay,0,M5,0,True,-8058.72034795,,
+legacy_replay,0,M5,1,True,-8058.72036789,,

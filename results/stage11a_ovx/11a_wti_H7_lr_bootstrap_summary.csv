@@ -1,0 +1,2 @@
+oil,pair,restricted,full,target_valid,attempted,valid,failed,observed_lr,exceedances,add_one_p,mc_se,binomial_ci95_low,binomial_ci95_high,nominal_chi2_p,lr_p50,lr_p95,runtime_sum_seconds
+wti,H7,M6_new,M7_new,1999,2020,2020,0,0.390328505964,1715,0.849084611578,0.00796267685153,0.832643592038,0.864355946679,0.822699516109,1.58514256337,6.51729285533,49000.7441797

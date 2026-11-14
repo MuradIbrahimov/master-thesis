@@ -1,0 +1,193 @@
+event_id,date_added_utc,event_code,event_root,action_country,actor1_name,actor2_name,source_url,oil_supply_candidate,manual_truth_status
+424668543,20150412000000,190,19,IZ,,IRAQI,https://uk.news.yahoo.com/jihadists-attack-iraqs-largest-oil-refinery-222455560.html,True,not independently labelled
+411254983,20150222000000,138,13,US,LOUISIANA,,http://www.1470wmbd.com/U-S-Refinery-Strike-Widens/20986772,True,not independently labelled
+460931659,20150826000000,190,19,IZ,BAGHDAD,INTELLIGENCE,http://lethbridgeherald.com/news/world-news/2015/08/25/iraqs-pm-stresses-defence-of-refinery-town-as-suicide-attack-kills-13-soldiers-militiamen/,True,not independently labelled
+425441312,20150415000000,190,19,IZ,BAGHDAD,CIVILIAN,http://www.thenational.scot/world/iraq-is-slaughter-20-civilians-after-oil-refinery-attack-foiled.2019,True,not independently labelled
+468415713,20150919180000,190,19,NI,NIGERIA,,http://www.premiumtimesng.com/news/more-news/190323-nigeria-civil-defence-gets-drone-to-fight-oil-pipeline-vandalism.html,True,not independently labelled
+414662787,20150306000000,130,13,LY,LIBYAN,CORPORATION,http://eaglefordtexas.com/news/id/147789/libya-says-11-oil-fields-non-operational-after-is-attacks/,True,not independently labelled
+446368948,20150706000000,195,19,SY,THE US,SYRIA,http://www.thenational.scot/world/iraq-daesh-attack-key-oil-refinery-town.4848,True,not independently labelled
+414879914,20150306180000,190,19,LY,EGYPTIAN,CHRISTIAN,http://www.digitaljournal.com/news/world/islamic-state-fighters-attack-oil-field-in-libya/article/427668,True,not independently labelled
+456243371,20150809000000,193,19,NI,MILITARY OFFICER,,http://sunnewsonline.com/new/our-torture-story-madonna-varsity-students-narrate-ordeal-in-hands-of-institutions-officials/,False,not independently labelled
+441816436,20150618000000,190,19,US,POLICE,UNITED STATES,http://www.newser.com/story/208477/moms-murder-may-have-turned-on-faked-disability.html,False,not independently labelled
+445345417,20150701180000,173,17,FR,POLICE,,"http://www.people.com/people/article/0,,20934660,00.html",False,not independently labelled
+437029501,20150529120000,193,19,CO,NEIGHBORHOOD,COLOMBIA,http://www.cruxnow.com/church/2015/05/29/in-search-of-a-patron-saint-for-colombias-martyred-church/,False,not independently labelled
+485537714,20151117000000,134,13,US,INTELLIGENCE,ALABAMA,http://www.wokv.com/ap/ap/us/some-governors-halt-question-plan-to-accept-syrian/npN32/,False,not independently labelled
+484047919,20151112000000,180,18,SW,,REFUGEE,http://m.firstpost.com/world/refugee-haven-sweden-imposes-temporary-border-controls-in-eu-migration-crisis-reuters-2503808.html,False,not independently labelled
+469712665,20150924000000,172,17,CU,CUBAN,,http://www.onemk.co.uk/community/food-drink/revolucion-de-cuba/articles/cuban-kindness-hits-mk-230920150055.html,False,not independently labelled
+494551640,20151216000000,190,19,US,,UNITED STATES,http://www.kxxv.com/story/28761189/craigslist-killers-86-murders-linked-to-popular-classifieds-website,False,not independently labelled
+542982903,20160523060000,1712,17,NI,GANG,,http://independentnig.com/militants-again-attack-agip-oil-pipeline-in-bayelsa/,True,not independently labelled
+601344250,20161122060000,193,19,US,POLICE,MEDIA,https://shadowproof.com/2016/11/21/police-launch-hours-long-attack-on-dakota-access-pipeline-resistance-injure-dozens/,True,not independently labelled
+513238392,20160219000000,190,19,NI,GOVERNMENT,NIGER DELTA,http://nationalmirroronline.net/new/army-surveillance-contractors-partner-to-end-pipeline-attacks/,True,not independently labelled
+589108834,20161015000000,130,13,NI,,NIGER DELTA,http://www.wetinhappen.com.ng/militants-claim-pipeline-attack-in-niger-delta/,True,not independently labelled
+576811721,20160907180000,180,18,US,,UNITED STATES,http://www.peoplesworld.org/mercenary-thugs-attack-dakota-pipeline-protesters-with-dogs/,True,not independently labelled
+556532163,20160704120000,193,19,IR,IRANIAN,PIRATE,http://www.arabiansupplychain.com/article-12553-iranian-navy-prevents-pirate-attack-on-oil-tanker/,True,not independently labelled
+565134144,20160731120000,190,19,IZ,SECURITY FORCE,,http://www.wcti12.com/news/national-news/iraq-isis-claims-oil-field-attack/40967200,True,not independently labelled
+545558386,20160531000000,190,19,NI,NIGERIA,MILITANT,http://www.mynewswatchtimesng.com/troops-avert-attacks-oil-pipelines-bayelsa-army/,True,not independently labelled
+593498786,20161028060000,133,13,JA,STUDENT,,http://www.thecrimson.com/article/2016/10/28/criticism-sharpened-against-mikado/,False,not independently labelled
+584923517,20161002180000,173,17,SA,TURKISH,SAUDI ARABIA,http://www.bhatkallys.com/world/erdogan-slams-us-congress-jasta-law/,False,not independently labelled
+532954723,20160422000000,173,17,US,SUPERIOR COURT,MURRAY,http://wfin.com/missing-priest-allegedly-slain-by-troubled-man-he-was-just-trying-to-help/,False,not independently labelled
+592646709,20161026000000,193,19,US,WASHINGTON,SCHOOL,http://projects.registerguard.com/apf/wash/wa-bus-crash-kids-injured/,False,not independently labelled
+505573661,20160126000000,172,17,US,WASHINGTON,COMPANY,http://abcnews4.com/news/entertainment/report-simpsons-creators-estate-unable-to-sell-emmy-awards,False,not independently labelled
+584867907,20161002120000,190,19,SY,UNITED STATES,SYRIA,http://www.irishsun.com/index.php/sid/248183411,False,not independently labelled
+604471094,20161202000000,190,19,RP,CRUISER,GUNMEN,http://m.philstar.com/nation/show/f66b2d12cc989d44d1e4654d55f4dbdd?t=1ik4bgt8ed6mo3ihr8odukk722,False,not independently labelled
+502676750,20160116000000,190,19,ID,INDONESIAN,MILITANT,http://www.themalaysianinsider.com/malaysia/article/jakarta-attack-evidence-of-isis-franchises-in-southeast-asia1,False,not independently labelled
+667267144,20170622180000,194,19,EC,COLOMBIA,REBEL,http://timesofindia.indiatimes.com/business/international-business/rebel-bomb-attack-halts-colombias-cano-limon-crude-pipeline/articleshow/59274839.cms,True,not independently labelled
+706573820,20171114000000,130,13,YM,,YEMEN,https://maritime-executive.com/article/yemens-houthi-rebels-threaten-to-attack-saudi-tankers,True,not independently labelled
+615008704,20170107180000,180,18,SY,BRITAIN,REBEL,https://in.newshub.org/massive-tanker-bomb-kills-48-syria-border-town-24966004.html,True,not independently labelled
+615008610,20170107180000,190,19,SY,CIVILIAN,REBEL,http://www.news24.com/World/News/tanker-truck-bomb-kills-at-least-43-in-syria-20170107,True,not independently labelled
+702453130,20171031000000,172,17,SO,MOGADISHU,TANKER,http://www.updatesnews.com/mogadishu-restricts-movement-of-trucks-tankers-after-attacks/,True,not independently labelled
+680688799,20170812120000,173,17,US,TROOPER,IOWA,http://occupyilluminati.com/fbi-raids-catholic-worker-house-in-des-moines-in-search-of-pipeline-sabotage-evidence/,True,not independently labelled
+706578371,20171114000000,194,19,US,AMERICAN,UNITED STATES,https://maritime-executive.com/article/yemens-houthi-rebels-threaten-to-attack-saudi-tankers,True,not independently labelled
+680689658,20170812120000,190,19,US,UNITED STATES,CATHOLIC,http://occupyilluminati.com/fbi-raids-catholic-worker-house-in-des-moines-in-search-of-pipeline-sabotage-evidence/,True,not independently labelled
+694316321,20171002000000,173,17,US,UNITED STATES,UNITED STATES,http://gwdtoday.com/main.asp?SectionID=2&SubSectionID=41&TM=71112.47,False,not independently labelled
+678263656,20170803060000,193,19,US,DEPUTIES,UNITED STATES,https://www.wsws.org/en/articles/2017/08/03/chea-a03.html,False,not independently labelled
+657313858,20170520000000,190,19,PK,STUDENT,PAKISTAN,http://kashmirreader.com/2017/05/20/kani-jung-rages-troops-pelted-stones-4-youths-arrested/,False,not independently labelled
+713454423,20171208060000,193,19,US,,LAWRENCE,http://www.wsaz.com/content/news/Two-men-arrested-after-alleged-shooting-threat-at-a-McDonalds-462680243.html,False,not independently labelled
+656611385,20170518000000,190,19,LY,LIBYA,UNITED STATES,http://www.pentictonherald.ca/news/world_news/article_54480258-4017-531d-8d93-4ba56cf53d2e.html,False,not independently labelled
+641354286,20170329000000,190,19,US,,UNITED STATES,http://www.gloucestertimes.com/cnhi_network/jury-awards-m-to-female-prison-guards-in-kentucky-sexual/article_2a832be6-84dc-52ee-80d8-a0c0dd04da72.html,False,not independently labelled
+626488165,20170211120000,172,17,NZ,MUSLIM,,http://www.bradenton.com/news/nation-world/national/article132136379.html,False,not independently labelled
+659026104,20170525180000,190,19,BE,PRESIDENT,MILITANT,https://www.aol.com/article/news/2017/05/25/president-trump-scolds-nato-allies-warns-unending-fight-militants/22109514/,False,not independently labelled
+744300935,20180403180000,190,19,SA,SAUDI,HODEIDA,http://www.digitaljournal.com/news/world/yemeni-rebels-attack-saudi-oil-tanker-coalition/article/518939,True,not independently labelled
+780976577,20180821180000,190,19,IR,SPOKESMAN,IRAN,https://www.terrorism-info.org.il/en/unusual-admission-senior-iranian-revolutionary-guards-corps-officer-iran-involved-houthi-missile-attack-saudi-oil-tankers/,True,not independently labelled
+801928685,20181112120000,130,13,IR,IRANIAN,IRAN,https://www.presstv.com/Detail/2018/11/12/579804/Iran-oil-tankers-protection-threats-Hook-sanctions-Trump-Mousavi,True,not independently labelled
+744625316,20180404180000,190,19,SA,SAUDI,OIL TANKER,https://in.reuters.com/article/yemen-security-oil/update-2-saudi-arabia-expects-no-oil-supply-impact-from-houthi-tanker-attack-idINL5N1RH136,True,not independently labelled
+777994805,20180808180000,194,19,SA,KINGDOM,SAUDI ARABIA,https://www.thenational.ae/world/gcc/iran-denies-news-report-about-complicity-in-saudi-oil-tanker-attack-1.758191,True,not independently labelled
+780975982,20180821180000,138,13,SA,NASSER,IRANIAN,https://www.terrorism-info.org.il/en/unusual-admission-senior-iranian-revolutionary-guards-corps-officer-iran-involved-houthi-missile-attack-saudi-oil-tankers/,True,not independently labelled
+742600028,20180328060000,190,19,CO,WORKER,COLOMBIA,http://todaycolombia.com/13-wounded-in-guerrilla-attack-on-pipeline-workers-camp-in-northeast-colombia/,True,not independently labelled
+770540241,20180709120000,190,19,IZ,MILITANT,GOVERNMENT,https://www.reuters.com/article/us-mideast-crisis-iraq-attacks/militants-kill-three-militia-fighters-near-iraqs-baiji-refinery-police-idUSKBN1JZ1A8,True,not independently labelled
+798912086,20181031120000,190,19,IZ,,JOURNALIST,https://www.albawaba.com/editorchoice/middle-east-%E2%80%94-one-deadliest-regions-journalists-1207096,False,not independently labelled
+720012946,20180105120000,172,17,,LIVERPOOL,LIVERPOOL,https://www.zoopla.co.uk/new-homes/details/46133184,False,not independently labelled
+794807410,20181016000000,190,19,US,SAUDI ARABIA,UNITED STATES,https://www.couriermail.com.au/news/turkey-conducts-joint-inspection-of-saudi-consulate-in-instanbul-over-jamal-khashoggi-disappearance/news-story/6a08f450f808da4cf510a09b637b54d0?nk=ee201b02df84a008b489e2e577a869d0-1539647227,False,not independently labelled
+754218307,20180509000000,130,13,,,ATTORNEY GENERAL,http://www.lifenews.com/2018/05/08/msnbc-host-claims-defunding-planned-parenthood-hurts-children/,False,not independently labelled
+778905574,20180813000000,192,19,BK,VILLAGE,SERBIA,https://ifex.org/bosnia_and_herzegovina/2018/08/12/pakistani-journalist-refugee/,False,not independently labelled
+766437866,20180622180000,190,19,TU,ANKARA,IRAQ,https://www.channelnewsasia.com/news/world/turkish-air-strikes-kill-15-kurdish-militants-in-northern-iraq-10461382,False,not independently labelled
+794659585,20181015120000,190,19,GM,FRANKFURT,FRENCH,https://www.yahoo.com/news/german-prosecutors-raid-opel-over-diesel-allegations-112001213.html,False,not independently labelled
+747772506,20180415120000,190,19,IT,CATHOLIC PRIEST,ITALY,https://www.caribbeanlifenews.com/stories/2018/4/2018-04-20-kw-kams-kapsules-cl.html,False,not independently labelled
+852218806,20190614000000,190,19,NO,NORWEGIAN,TANKER,https://www.business-standard.com/article/pti-stories/us-warns-un-of-clear-threat-from-iran-after-tanker-attacks-119061400097_1.html,True,not independently labelled
+873619672,20190918180000,190,19,US,IRAN,SAUDI ARABIA,https://townhall.com/tipsheet/katiepavlich/2019/09/18/pompeo-confirms-the-attack-on-saudi-oil-fields-was-an-act-of-war-from-iran-n2553325,True,not independently labelled
+879138778,20191012060000,138,13,IR,UNITED STATES,IRAN,https://www.firstpost.com/business/iranian-oil-tanker-hit-off-saudi-coast-may-have-been-missiles-iranian-media-reports-7486701.html,True,not independently labelled
+852345397,20190614120000,190,19,IR,OMAN,JAPAN,https://www.yenisafak.com/en/news/no-problem-with-supplies-after-tanker-attacks-japan-3483264,True,not independently labelled
+852476387,20190615000000,190,19,JA,TANKER,THAILAND,https://www.kiiitv.com/article/news/nation-world/trump-on-oil-tanker-attack-iran-did-do-it-iran-denies-involvement/503-e9a1f607-5693-4647-9f29-4b223652c522,True,not independently labelled
+860410313,20190720000000,173,17,UK,TANKER,BRITISH,https://www.unionleader.com/news/world/iran-says-it-seized-british-tanker-denies-u-s-brought/article_99af3717-3b2b-5756-9e1a-eb1c4f1997b6.html,True,not independently labelled
+855707294,20190628180000,190,19,SA,IRAN,YEMEN,http://www.nydailynews.com/news/politics/ny-iran-senate-war-trump-udall-schumer-tanker-attacks-20190628-bzauc2haozgbzpfpn6rqwzaoua-story.html,True,not independently labelled
+855149342,20190626180000,190,19,SA,SAUDI,SAUDI ARABIA,https://www.zerohedge.com/news/2019-06-26/not-enough-uae-rejects-us-proof-irans-role-prior-tanker-attacks,True,not independently labelled
+829435312,20190309000000,173,17,US,MICHIGAN,POLICE,https://www.ourmidland.com/news/crime/article/Michigan-man-shot-by-police-found-competent-to-13674655.php,False,not independently labelled
+876422014,20191001000000,152,15,CH,GOVERNMENT,,https://www.newsherald.com/zz/news/20190930/activists-slam-hong-kong-police-warning-of-holiday-violence,False,not independently labelled
+856922988,20190704060000,190,19,TW,STUDENT,TAIPEI,http://www.taipeitimes.com/News/taiwan/photo/2019/07/04/2008176677,False,not independently labelled
+878315868,20191009060000,190,19,US,FLORIDA,POLICE,https://www.actionnewsjax.com/news/florida/police-baby-found-alive-at-scene-of-florida-murdersuicide/995323841,False,not independently labelled
+868430666,20190826180000,190,19,,DEPUTIES,POLE,https://www.nbc15.com/content/news/Waupun-man-dies-after-car-crashes-into-a-utility-pole-558310861.html,False,not independently labelled
+883572974,20191031180000,190,19,US,BRITISH,GERMAN,https://www.wmky.org/post/reader-s-notebook-franz-m-ller,False,not independently labelled
+894698507,20191223120000,190,19,US,FIREFIGHTER,HOSPITAL,https://ktar.com/story/2894873/santa-makes-special-visit-to-peoria-firefighter-and-his-family/,False,not independently labelled
+828092374,20190304000000,173,17,SA,PRISONER,RIYADH,https://www.wftv.com/news/national-news/ap-top-news/family-claims-dual-saudius-citizen-detained-and-tortured/927047623,False,not independently labelled
+946336666,20200913180000,151,15,VE,WORKER,,https://morningstaronline.co.uk/article/w/former-us-marine-and-cia-operative-detained-after-foiled-oil-refinery-attack,True,not independently labelled
+939850705,20200810060000,173,17,NI,LAGOS,,https://www.vanguardngr.com/2020/08/panic-buying-as-tanker-drivers-begin-strike/,True,not independently labelled
+956991167,20201129180000,194,19,IZ,IRAQ,,https://uk.reuters.com/article/uk-iraq-securty-oil/iraq-halts-operations-at-small-oil-refinery-after-rocket-attack-idUKKBN2890RW,True,not independently labelled
+946337046,20200913180000,173,17,CO,VENEZUELAN,UNITED STATES,https://morningstaronline.co.uk/article/w/former-us-marine-and-cia-operative-detained-after-foiled-oil-refinery-attack,True,not independently labelled
+925737753,20200527060000,130,13,CH,GERMANY,RUSSIA,https://www.express.co.uk/news/world/1287507/us-eu-russia-sanctions-nord-stream-pipeline,True,not independently labelled
+929681251,20200616120000,172,17,US,RUSSIAN,,https://www.tasnimnews.com/en/news/2020/06/16/2287221/iran-condemns-us-sanctions-bill-on-russia-s-nord-stream-2-gas-pipeline,True,not independently labelled
+959869838,20201216060000,1712,17,SA,SAUDI,OIL TANKER,https://www.straitstimes.com/singapore/singapore-registered-oil-tanker-damaged-in-alleged-attack,True,not independently labelled
+896115905,20200101120000,181,18,CM,GREEK,,https://www.wral.com/gunmen-attack-greek-tanker-off-west-africa-abduct-8-crewmen/18860896/,True,not independently labelled
+958997972,20201211000000,130,13,US,INDUSTRY,UTAH,https://www.msn.com/en-us/news/us/restaurant-industry-in-utah-weighing-options-after-health-order-extended/ar-BB1bNc3Y,False,not independently labelled
+903460036,20200203180000,173,17,UP,,UKRAINE,https://www.unian.info/society/10857899-rfe-rl-osce-hopes-crimean-journalist-semena-s-work-will-now-be-unhindered.html,False,not independently labelled
+911815049,20200312000000,173,17,EG,,EGYPT,https://www.rt.com/usa/482887-manning-suicide-jail-testimony-wikileaks/,False,not independently labelled
+948108188,20200923000000,173,17,CA,JUDGE,CANADA,https://www.nbcdfw.com/news/national-international/court-papers-woman-wrote-give-up-in-ricin-note-to-trump/2448254/,False,not independently labelled
+943671129,20200830120000,130,13,UK,BRITAIN,GOVERNMENT,https://www.thetimes.co.uk/edition/news/coronavirus-universities-could-become-the-care-homes-of-any-second-wave-union-warns-g2nqz20vz,False,not independently labelled
+925896972,20200528000000,190,19,PM,GOVERNMENT,TERRORIST,http://www.dailymirror.lk/opinion/Muhudu-Maha-Viharaya-Political-shadows-among-diminishing-artifacts/172-189050,False,not independently labelled
+907502717,20200221120000,193,19,GM,LOCAL MEDIA,,https://www.modernghana.com/news/985689/tb-joshua-predicted-german-terror-attack-on-facebo.html,False,not independently labelled
+947019656,20200917000000,173,17,US,NASHVILLE,PRISON,https://www.fairfieldcitizenonline.com/entertainment/article/Texas-man-sentenced-to-prison-for-stalking-Taylor-15573118.php,False,not independently labelled
+997746309,20210802180000,138,13,IS,IRAN,TANKER,https://www.thehindu.com/news/international/iran-warns-against-any-action-over-tanker-attack/article35689609.ece,True,not independently labelled
+1009080827,20211013180000,181,18,MX,TANKER,MEXICO,https://mexiconewsdaily.com/news/tabasco-refinery-work-stoppage-among-strikes-in-5-states/,True,not independently labelled
+984270101,20210511060000,130,13,CA,,INDUSTRY,https://calgaryherald.com/commodities/energy/how-to-hack-a-pipeline-colonial-attack-puts-energy-cybersecurity-in-spotlight/wcm/26ea8fb9-0bf8-4488-8b71-58af74e98d03,True,not independently labelled
+1001414595,20210828120000,138,13,SA,SAUDI,,https://menafn.com/1102695762/The-Attack-on-Saudi-Arabias-Abqaiq-Refinery-and-the-Realpolitik-of-Oil-Syndication-Bureau&source=24,True,not independently labelled
+975503812,20210320000000,190,19,SA,SAUDI,REBEL,https://www.eagletribune.com/region/saudi-arabia-drones-attack-riyadh-oil-facility-no-damage/article_0ce7885e-3a58-580b-b873-f8b65dfa7187.html,True,not independently labelled
+997601065,20210801120000,190,19,IR,ISRAEL,IRAN,https://www.oann.com/iran-denies-involvement-in-attack-on-israeli-managed-tanker-off-oman/,True,not independently labelled
+1005985121,20210925180000,190,19,SY,REUTERS,SYRIA,https://www.reuters.com/world/middle-east/islamic-state-claims-responsibility-attack-syrian-gas-pipeline-2021-09-18/,True,not independently labelled
+998366763,20210806180000,195,19,IR,THE US,TANKER,https://www.msn.com/en-us/news/world/new-us-military-photos-show-the-damage-an-iranian-made-kamikaze-drone-packed-with-explosives-did-in-a-deadly-tanker-attack/ar-AAN1DFd,True,not independently labelled
+1018270108,20211209060000,190,19,RP,PHILIPPINE,,https://mb.com.ph/2021/12/09/womens-organization-raises-concern-in-iloilos-unsolved-murder/,False,not independently labelled
+982861986,20210502120000,194,19,US,CHAMBER,,https://www.nbcmiami.com/news/business/money-report/take-a-look-inside-astras-rocket-factory-as-the-company-prepares-to-go-public/2441788/,False,not independently labelled
+981090206,20210422000000,192,19,UK,CHEROKEE,,https://www.thetelegraphandargus.co.uk/news/19249866.boy-7-takes-first-flying-lesson---even-flying-plane-seconds/,False,not independently labelled
+985853327,20210520000000,130,13,UK,LONDON,CANADA,https://www.the-sun.com/news/2918937/childrens-author-42-dies-sepsis-bitten-strangers-dog/,False,not independently labelled
+1013460709,20211109180000,180,18,US,NAVY,UNITED STATES,https://www.theepochtimes.com/america-needs-an-emergency-plan-right-away_4094825.html,False,not independently labelled
+967838468,20210204000000,173,17,US,UNITED STATES,,https://z1077.iheart.com/content/2021-02-03-harry-styles-lookalike-facing-serious-charges-in-pennsylvania/,False,not independently labelled
+962856181,20210106000000,190,19,US,,BUFFALO,https://www.washingtontimes.com/news/2021/jan/5/driver-charged-in-fatal-crash-into-buffalo-monumen/,False,not independently labelled
+988962475,20210607180000,139,13,US,SENATE,,https://www.newsweek.com/jamaal-bowman-calls-joe-manchin-new-mitch-mcconnell-over-opposition-voting-rights-bill-ending-1598259,False,not independently labelled
+1068685463,20221022000000,190,19,SA,YEMENI,OIL TANKER,https://kelo.com/2022/10/21/yemeni-government-forces-intercept-houthi-drones-attacking-southern-oil-terminal/,True,not independently labelled
+1022652909,20220111000000,1384,13,UP,ADMINISTRATION,RUSSIA,https://keyt.com/news/2022/01/10/democrats-scramble-to-sink-cruzs-plan-to-impose-sanctions-over-nord-stream-pipeline/,True,not independently labelled
+1072238961,20221116120000,190,19,US,UNITED STATES,IRAN,https://www.clevelandjewishnews.com/jns/armed-drone-hits-oil-tanker-operated-by-israeli-owned-firm-near-oman/article_8540f3f7-ea14-5cc2-b947-c094d4504a6f.html,True,not independently labelled
+1033194952,20220311060000,180,18,YM,SAUDI,,https://www.thehindubusinessline.com/news/world/saudi-oil-refinery-attacked-by-drone-sparking-small-fire/article65213720.ece,True,not independently labelled
+1045446479,20220521000000,173,17,US,UNITED STATES,CHEVRON CORP,https://wsau.com/2022/05/20/union-files-nlrb-charges-against-chevron-in-california-refinery-strike/,True,not independently labelled
+1072238960,20221116120000,190,19,IR,UNITED STATES,IRAN,https://www.clevelandjewishnews.com/jns/armed-drone-hits-oil-tanker-operated-by-israeli-owned-firm-near-oman/article_8540f3f7-ea14-5cc2-b947-c094d4504a6f.html,True,not independently labelled
+1065074143,20220928060000,130,13,RS,GOVERNMENT,,http://www.msn.com/en-us/news/world/the-us-is-supporting-efforts-to-investigate-the-apparent-sabotage-of-the-nord-stream-pipelines-says-security-advisor-jake-sullivan/ar-AA12kD5g,True,not independently labelled
+1038301342,20220408000000,180,18,IZ,IRAQ,,http://www.hydrocarbonprocessing.com/news/2022/04/three-missiles-fall-near-refinery-in-iraqs-erbil-no-casualties,True,not independently labelled
+1022946056,20220112180000,130,13,NI,NIGERIA,NIGERIA,https://punchng.com/zulum-cautions-ndume-on-inciting-comments-against-repentant-terrorists/,False,not independently labelled
+1027248815,20220208180000,173,17,PK,MULTAN,MUSLIM,http://www.theasian.asia/archives/112144,False,not independently labelled
+1074510256,20221202120000,190,19,US,COMPANIES,,https://www.newyorktelegraph.com/news/273139032/contact-lenses-market-to-exceed-valuation-of-us-145-bn-by-2031,False,not independently labelled
+1047200694,20220601000000,190,19,US,DANE,NEW MEXICO,https://gazette.com/news/courts/trial-date-set-for-colorado-springs-man-who-allegedly-told-ex-wife-about-murder-of/article_7dff49b0-e127-11ec-8bc8-afbcdafc40f2.html,False,not independently labelled
+1046635417,20220528000000,190,19,US,UNITED STATES,,https://www.sheltonherald.com/opinion/article/Anthony-Pavia-opinion-Every-name-on-17202250.php,False,not independently labelled
+1060827434,20220830180000,190,19,US,OKLAHOMA,NETFLIX,https://www.koco.com/article/oklahoma-netflix-ada-innocent-man-tommy-ward-murder-appeal/41024122,False,not independently labelled
+1030234765,20220225000000,190,19,US,SAN DIEGO,STUDENT,https://www.lajollalight.com/news/story/2022-02-24/torrey-pines-elementary-school-parents-and-students-rally-in-support-of-covid-19-safety-measures,False,not independently labelled
+1022114792,20220106180000,172,17,CA,UNITED KINGDOM,CHINA,https://www.theepochtimes.com/the-shifting-goalposts-of-pandemic-policies_4195619.html,False,not independently labelled
+1148070451,20231224060000,173,17,YM,DJIBOUTI,CARRIER,https://thesun.my/world/drone-hit-chemical-tanker-sailing-to-mumbai-under-escort-EJ11902565,True,not independently labelled
+1105996192,20230601000000,190,19,US,RUSSIA,,https://www.maitlandmercury.com.au/story/8217532/russia-reports-attacks-on-two-oil-refineries-and-town/?cs=7607,True,not independently labelled
+1098665128,20230427180000,190,19,NO,EUROPE,NORWAY,https://newcoldwar.org/facebook-censors-journalist-seymour-hershs-report-on-nord-stream-pipeline-attack/,True,not independently labelled
+1109509181,20230617180000,190,19,RS,UKRAINE,RUSSIA,https://www.presstv.ir/Detail/2023/06/17/705440/Russia-destroyed-Ukraine-s-drones-targeting-oil-refinery--Moscow-,True,not independently labelled
+1148070926,20231224060000,190,19,IS,YEMEN,OIL TANKER,https://www.telegraphindia.com/feeds/world/indian-flagged-oil-tanker-hit-by-houthi-attack-drone-in-red-sea-us-military/cid/1989046,True,not independently labelled
+1098665417,20230427180000,172,17,UP,THE EUROPEAN UNION,,https://newcoldwar.org/facebook-censors-journalist-seymour-hershs-report-on-nord-stream-pipeline-attack/,True,not independently labelled
+1108606213,20230613180000,130,13,NL,,UKRAINE,https://www.aa.com.tr/en/russia-ukraine-war/cia-warned-ukraine-not-to-attack-nord-stream-pipelines-report/2921598,True,not independently labelled
+1119259831,20230806000000,138,13,RS,RUSSIA,UKRAINIAN,https://omaha.com/news/nation-world/russia-promises-retaliation-after-ukrainian-drones-hit-a-russian-tanker-in-2nd-sea-attack-in/article_259dacd6-d5db-5eaf-a5dc-b4d23a762a0b.html,True,not independently labelled
+1136440241,20231027180000,190,19,US,UNITED STATES,ATTORNEY GENERAL,https://www.stltoday.com/news/local/government-politics/missouri-lawsuit-targets-ballot-wording-for-possible-2024-abortion-referendum/article_86c61368-74d7-11ee-adac-1faccaa01903.html,False,not independently labelled
+1109152562,20230616000000,154,15,RS,DEPUTY,,https://www.msn.com/en-us/news/world/ukraine-war-latest-ukrainian-forces-slowly-advance-east-south-as-counteroffensive-ongoing/ar-AA1cBYPt,False,not independently labelled
+1081469146,20230123180000,182,18,IR,IRAN,FARS NEWS,https://chennaionline.com/news/6-3-magnitude-quake-jolts-iraq-iran-border/,False,not independently labelled
+1088035261,20230307000000,172,17,PK,PAKISTAN,MEDIA,https://www.southeastasiapost.com/news/273598669/imran-khan-moves-lhc-against-pak-media-regulatory-authority-ban-on-his-speeches,False,not independently labelled
+1124798005,20230905000000,193,19,US,OTTAWA,,https://thewolf.ca/news/9937870/ottawa-wedding-shooting-what-we-know/,False,not independently labelled
+1147090430,20231219000000,173,17,IS,GAZA,ISRAEL,https://www.washtimesherald.com/news/national_news/live-updates-un-delays-vote-on-cease-fire-resolution-as-us-israel-and-qatar-hold/article_d2fa67b4-b5f0-5e07-9e7c-9a3e252fcf80.html,False,not independently labelled
+1092932591,20230402120000,139,13,US,UNITED STATES,,https://religionunplugged.com/news/2023/3/31/bob-jones-university-president-resigns-after-months-of-contention-with-board-chair,False,not independently labelled
+1141529610,20231121060000,192,19,KS,TOURIST,NORTH KOREA,https://www.usnews.com/news/world/articles/2023-11-20/south-korea-says-some-dmz-tours-to-resume-after-us-soldier-crossing,False,not independently labelled
+1174852943,20240510000000,195,19,RS,UKRAINE,BASHKORTOSTAN,https://menafn.com/1108194102/SBU-Behind-Drone-Attack-On-Bashkortostan-Refinery-Source,True,not independently labelled
+1157926095,20240215120000,190,19,UP,UKRAINE,RUSSIAN,https://news.yahoo.com/uav-attack-oil-depot-near-104000035.html,True,not independently labelled
+1152582235,20240119120000,195,19,UP,,UKRAINIAN,https://www.themoscowtimes.com/2024/01/19/kyiv-claims-new-attack-on-oil-depot-in-russia-a83774,True,not independently labelled
+1174852945,20240510000000,195,19,RS,UKRAINE,RUSSIA,https://menafn.com/1108194102/SBU-Behind-Drone-Attack-On-Bashkortostan-Refinery-Source,True,not independently labelled
+1176636807,20240519120000,190,19,RS,UKRAINIAN,RUSSIAN,https://www.themoscowtimes.com/2024/05/19/russian-refinery-halts-operation-after-drone-strike-a85164,True,not independently labelled
+1198311739,20240914120000,173,17,US,MINNESOTA,PROTESTER,https://freebeacon.com/energy/with-eco-terrorism-on-the-rise-senate-republicans-propose-stiffer-penalties-for-pipeline-sabotage/,True,not independently labelled
+1187866548,20240718120000,190,19,US,CHIOS,TANKER,https://www.defenceweb.co.za/sea/sea-sea/tanker-struck-as-houthis-resume-their-missile-and-drone-attacks-in-red-sea-region/,True,not independently labelled
+1167500487,20240403060000,190,19,UP,UKRAINE,AUTHORITIES,https://www.marshallindependent.com/news/international-news-apwire/2024/04/ukraine-aims-drones-at-an-oil-refinery/,True,not independently labelled
+1199312532,20240920000000,193,19,US,UNITED STATES,JUDGE,https://www.ctvnews.ca/world/kentucky-judge-shot-at-courthouse-governor-says-1.7045083,False,not independently labelled
+1211540387,20241123000000,173,17,ZI,ACTIVIST,ZIMBABWE,https://nehandaradio.com/2024/11/23/timba-and-34-ccc-activists-found-guilty-after-166-days-of-pre-trial-detention/,False,not independently labelled
+1155610990,20240203180000,154,15,IR,JORDAN,UNITED STATES,https://www.politico.com/news/magazine/2024/02/03/us-iran-proxy-war-00139445,False,not independently labelled
+1200674278,20240927000000,173,17,US,UNITED STATES,PRISON,https://www.nbcwashington.com/entertainment/entertainment-news/monsters-actor-met-erik-menendez-i-got-to-tell-him-i-believe-him/3726997/,False,not independently labelled
+1163600922,20240314000000,190,19,UK,WALES,,https://www.couriermail.com.au/entertainment/celebrity-life/royals/prince-harry-and-meghan-markle-break-silence-on-kates-edited-photo-scandal/news-story/6dc510f548df1edd22e6c097bf0603cf?nk=14fc7e0baf652c26921e1c88de1d08e9-1710373623,False,not independently labelled
+1191604332,20240808120000,173,17,,LIMERICK,,https://www.derrynow.com/news/crime---courts/1574154/man-convicted-over-killing-of-derry-psni-officer-consents-to-extradition-to-northern-ireland.html,False,not independently labelled
+1202414062,20241006000000,130,13,ID,BOEING,,https://www.chicagotribune.com/2024/10/05/senators-boeing-safety-issues/,False,not independently labelled
+1161760653,20240305060000,180,18,RS,VILLAGE,RUSSIAN,https://freerepublic.com/tag/*/index?more=4221949,False,not independently labelled
+1278864450,20251212000000,173,17,VE,JOE BIDEN,PRISON,https://ktvo.com/news/nation-world/donald-trump-administration-treasury-sanctions-venezuelan-president-maduros-relatives-venezuela-drug-boats-oil-tanker,True,not independently labelled
+1279411215,20251215180000,138,13,UK,WORKER,,https://www.upstreamonline.com/people/strike-action-extended-at-uk-oil-terminal/2-1-1916975,True,not independently labelled
+1271973100,20251102000000,180,18,UP,UKRAINIAN,UKRAINE,https://www.yahoo.com/news/articles/ukraine-reportedly-strikes-oil-terminal-230047561.html,True,not independently labelled
+1257399375,20250814000000,138,13,UP,HUNGARY,UKRAINE,http://www.batonrougepost.com/news/278507783/eu-state-blasts-ukraine-over-key-pipeline-attack,True,not independently labelled
+1233324410,20250320180000,190,19,IR,MERCHANT,,https://www.maritime-executive.com/article/trump-sanctions-first-chinese-refinery-and-tankers-in-iranian-oil-trade,True,not independently labelled
+1274691066,20251118000000,194,19,UP,KHARKIV,,https://www.9news.com.au/world/drone-hits-turkish-tanker-off-ukraine/f2ab4fd2-f158-480f-82e9-dc1a36c62f02,True,not independently labelled
+1278666526,20251211000000,173,17,VE,UNITED STATES,UNITED STATES,https://www.ktsa.com/trump-says-the-us-has-seized-an-oil-tanker-off-the-coast-of-venezuela/,True,not independently labelled
+1260028045,20250828120000,190,19,RS,RUSSIA,,https://news.az/news/hungary-bans-entry-of-ukrainian-commander-over-druzhba-pipeline-attack,True,not independently labelled
+1274307553,20251115060000,190,19,CO,COLOMBIA,GUERRILLA,https://www.firstpost.com/world/colombia-bombing-near-venezuela-border-kills-9-guerrilla-fighters-defence-source-13950878.html,False,not independently labelled
+1246042674,20250526060000,190,19,RS,RUSSIAN,UKRAINIAN,http://www.rightspeak.net/2025/05/135-c-clashes-in-f-line-40-in-pokrovsk.html,False,not independently labelled
+1235702345,20250402120000,172,17,US,JUDGE,EMPLOYEE,https://www.inquisitr.com/experts-warn-doges-access-to-276000-federal-employees-payrolls-could-give-elon-musks-team-unprecedented-power-over-americans,False,not independently labelled
+1259929258,20250828000000,190,19,US,CATHOLIC,THE ASSOCIATED PRESS,https://www.ky3.com/2025/08/27/president-trump-orders-flags-be-flown-half-staff-honor-minnesota-shooting-victims/,False,not independently labelled
+1274581875,20251117120000,190,19,GH,GHANA,,https://www.newsghana.com.gh/ghanas-health-sector-on-life-support-stakeholders-demand-structural-reform/,False,not independently labelled
+1279169131,20251214000000,180,18,US,SYRIA,,https://www.lebanondemocrat.com/maconcounty/news/national/trump-vows-revenge-after-troops-in-syria-killed-in-alleged-is-ambush/article_23477329-51b9-5d86-8b71-5c8bd6952f3e.html,False,not independently labelled
+1239992951,20250425000000,194,19,RS,VLADIMIR,,https://nypost.com/2025/04/24/opinion/trumps-stop-is-like-bidens-dont-empty-threats-to-a-dictator/,False,not independently labelled
+1223597543,20250130060000,193,19,IZ,UNITED STATES,,https://www.yahoo.com/news/american-fighters-dying-ukraine-growing-050047933.html,False,not independently labelled
+1322194520,20260909120000,138,13,IR,WASHINGTON,WARSHIP,https://www.channelnewsasia.com/world/iran-us-tankers-attacks-shipping-hormuz-war-6372881,True,not independently labelled
+1294576564,20260317000000,190,19,IR,IRAQI KURDISTAN,IRANIAN,https://www.longwarjournal.org/archives/2026/03/iranian-drones-and-missiles-hit-regional-oil-fields-airports-military-bases-and-ports-march-13-16-updates.php,True,not independently labelled
+1329395853,20261023000000,190,19,RP,PAKISTANI,FILIPINO,http://www.myanmarnews.net/news/279393166/nepal-condemns-attacks-on-civilians-after-citizen-killed-by-drone-debris-at-saudi-oil-field,True,not independently labelled
+1305656291,20260524060000,182,18,RS,RUSSIA,AUTHORITIES,https://www.asiaone.com:443/world/ukrainian-drone-attack-triggers-fire-russian-oil-terminal,True,not independently labelled
+1322103531,20260909000000,138,13,BA,OIL TANKER,KUWAIT,http://www.heraldglobe.com/news/279294987/iran-strikes-us-base-in-jordan-in-retaliation-for-attacks-on-oil-tankers-near-kharg-island-and-jask,True,not independently labelled
+1301688813,20260430000000,190,19,UP,RUSSIA,UKRAINIAN,https://www.theyeshivaworld.com/news/general/2542337/another-russian-oil-facility-burns-after-zelensky-touts-ukraines-drone-reach.html,True,not independently labelled
+1317081836,20260806120000,191,19,SA,YEMEN,NAVAL,https://www.omanobserver.om/article/1194062/business/energy/gulf-shipping-traffic-down-after-saudi-tanker-attack,True,not independently labelled
+1311211606,20260629060000,1313,13,UP,UNITED STATES,EUROPEAN,https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-trump-zelensky-oil-refinery-strikes-b3004701.html,True,not independently labelled
+1311977192,20260703180000,173,17,IN,MINIST,,https://www.prokerala.com/news/articles/a1783512.html,False,not independently labelled
+1289098941,20260214000000,180,18,US,SENATOR,,https://www.kimt.com/news/rochester-area-lawmakers-prepare-for-upcoming-minnesota-legislative-session/article_d47bc272-841f-499a-aecc-8e662acc613a.html,False,not independently labelled
+1298766846,20260412000000,1823,18,AS,,AUSTRALIA,https://www.dailymail.co.uk/news/article-15725323/Southport-inquiry-criticise-public-bodies-killer.html,False,not independently labelled
+1317248352,20260807120000,138,13,CG,WORKER,,http://www.africaleader.com/news/279226198/unpaid-health-workers-desert-ebola-facilities-in-dr-congo,False,not independently labelled
+1325530977,20260930000000,190,19,GM,MILITANT,,https://newpol.org/the-battle-for-the-soul-of-the-uaw-union-democracy-and-the-seductions-of-power/,False,not independently labelled
+1289768916,20260218120000,181,18,NI,TRAVELLER,,https://punchng.com/morning-recap-nass-okays-e-transmission-with-manual-backup-efcc-extends-el-rufai-detention-plateau-indigenes-killed-other-top-stories/,False,not independently labelled
+1326105026,20261003060000,180,18,US,HAMAS,ISRAEL,https://www.middleeasteye.net/live-blog/live-blog-update/us-sanctions-three-persons-two-charities-over-alleged-hamas-funding,False,not independently labelled
+1286765955,20260131000000,190,19,US,,UNITED STATES,https://www.westernmassnews.com/2026/01/30/what-are-your-rights-when-ice-comes-your-door-experts-weigh-after-recent-deaths/,False,not independently labelled

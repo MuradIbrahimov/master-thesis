@@ -1,0 +1,22 @@
+{
+  "observation": "two-state Gaussian, switching mean and variance, constant origin-row transitions",
+  "forecasting_state": "previous oil return's filtered posterior only; no smoothed probabilities",
+  "validation_fit_end": "2015-12-31",
+  "later_fit_end": "2019-12-31",
+  "brent_source": "saved Stage05 M1 fit",
+  "wti_source": "new same-specification multistart fits",
+  "brent_parameter_fit_counts": {
+    "validation": 3699,
+    "later": 4698
+  },
+  "brent_filter_source_counts": {
+    "validation": 3750,
+    "later": 4770
+  },
+  "wti_parameter_fit_counts": {
+    "validation": 3640,
+    "later": 4641
+  },
+  "fit_path_consistency": "each later forecast refit uses the through-2019 filtered probability path for all historical feature rows",
+  "train_feature_caveat": "training probabilities use full training-fit M1 parameters; held-out validation/test do not estimate on their outcomes"
+}

@@ -1,0 +1,12 @@
+{
+  "brent": {
+    "oil_volatility_q75": 2.6181169523424996,
+    "ovx_q75": 44.185,
+    "ovx_median": 36.4
+  },
+  "wti": {
+    "oil_volatility_q75": 2.84762411565,
+    "ovx_q75": 44.2,
+    "ovx_median": 36.43
+  }
+}

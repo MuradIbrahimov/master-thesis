@@ -1,0 +1,20 @@
+{
+  "sample_end": "2026-10-26",
+  "market_order": [
+    "brent",
+    "wti",
+    "gas",
+    "xle"
+  ],
+  "return_unit": "100 log(P_t/P_previous_observed)",
+  "price_policy": "immediately previous observed price, strict positive endpoints; no filling",
+  "xle_basis": "Yahoo adjusted close, split/dividend adjusted",
+  "gas_basis": "EIA Henry Hub spot price, underlying FRED DHHNGSP",
+  "common_counts": {
+    "train": 2471,
+    "later": 1670,
+    "validation": 994
+  },
+  "common_start": "2000-01-10",
+  "common_end": "2026-10-26"
+}

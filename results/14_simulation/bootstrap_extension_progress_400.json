@@ -1,0 +1,28 @@
+{
+  "status": "incomplete; job stopped at user request; no new jobs launched",
+  "intended_new_draws": 2842,
+  "saved_new_draws": 1408,
+  "saved_outer_parameter_files": 58,
+  "original_pilot_draws": 98,
+  "progress": {
+    "B": {
+      "new_draws": 1408,
+      "complete_new_outer": 28,
+      "incomplete_new_outer": 1,
+      "unstarted_new_outer": 0,
+      "valid_draws": 1408,
+      "pilot_complete_outer": 1
+    },
+    "C": {
+      "new_draws": 0,
+      "complete_new_outer": 0,
+      "incomplete_new_outer": 0,
+      "unstarted_new_outer": 29,
+      "valid_draws": 0,
+      "pilot_complete_outer": 1
+    }
+  },
+  "partial_tests_excluded_from_rejection_rates": true,
+  "checkpoint_verification": "PASS",
+  "problems": []
+}

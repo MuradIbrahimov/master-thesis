@@ -1,0 +1,5 @@
+day,windows_retrieved,windows_listed,mention_rows,unique_event_document_pairs,duplicate_event_document_pairs,unique_event_document_timestamp_triples,duplicate_exact_triples,unique_documents,repeated_document_references
+20180115,88,88,479875,471585,8290,471585,8290,84192,395683
+20200420,96,96,403491,395110,8381,395110,8381,75164,328327
+20220224,96,96,558662,550620,8042,550620,8042,63653,495009
+20240115,96,96,343497,338813,4684,338813,4684,52676,290821

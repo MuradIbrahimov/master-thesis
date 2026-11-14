@@ -1,0 +1,279 @@
+check,status,observed,expected,tolerance
+standardized t variance nu=5.0,PASS,1.0,1,1e-08
+standardized t variance nu=7.0,PASS,1.0,1,1e-08
+standardized t variance nu=100.0,PASS,1.0000000000000306,1,1e-08
+Brent M4 independent training LL,PASS,-8029.997106735822,-8029.99710674,1e-05
+Brent M4 forward implementation,PASS,-8029.9971067358165,-8029.997106735822,1e-05
+Brent M4 ordered variances,PASS,"[2.590596059500873, 13.29224360849993]",low < high,
+Brent M4 transition bounds,PASS,0.01582727515368253,"(0,1)",
+Brent M4 independent validation path and scores,PASS,999,999,1e-08
+Brent M4 no target-return leakage,PASS,0.3114916658680105,0.3114916658680105,1e-12
+Brent M4-t independent training LL,PASS,-7947.19854392666,-7947.19854393,1e-05
+Brent M4-t forward implementation,PASS,-7947.198543926666,-7947.19854392666,1e-05
+Brent M4-t ordered variances,PASS,"[1.4750902320280208, 6.595740643055249]",low < high,
+Brent M4-t transition bounds,PASS,2.694188915735176e-05,"(0,1)",
+Brent M4-t df constraint,PASS,5.07894773967,2 < nu <= 202,
+Brent M4-t independent validation path and scores,PASS,999,999,1e-08
+Brent M4-t no target-return leakage,PASS,0.9934351811552701,0.9934351811552701,1e-12
+Brent M4-t Hessian positive,PASS,0.09122188791489672,>0,
+Brent M4-t vix_persistence analytic delta,PASS,"-0.18686016623037371,0.3326800914025685","-0.18686016623,0.332632691329",SE 0.05 pp
+Brent M5 independent training LL,PASS,-8025.590622943004,-8025.59062294,1e-05
+Brent M5 forward implementation,PASS,-8025.590622942999,-8025.590622943004,1e-05
+Brent M5 ordered variances,PASS,"[2.665000308855375, 13.496397932151405]",low < high,
+Brent M5 transition bounds,PASS,0.002456304264139177,"(0,1)",
+Brent M5 independent validation path and scores,PASS,999,999,1e-08
+Brent M5 no target-return leakage,PASS,0.3010737020869805,0.3010737020869805,1e-12
+Brent M5-t independent training LL,PASS,-7946.197642020549,-7946.19764202,1e-05
+Brent M5-t forward implementation,PASS,-7946.197642020544,-7946.197642020549,1e-05
+Brent M5-t ordered variances,PASS,"[1.4838975559386658, 6.594664023491788]",low < high,
+Brent M5-t transition bounds,PASS,9.528877843734517e-07,"(0,1)",
+Brent M5-t df constraint,PASS,5.0638530708,2 < nu <= 202,
+Brent M5-t independent validation path and scores,PASS,999,999,1e-08
+Brent M5-t no target-return leakage,PASS,0.9967387330268765,0.9967387330268765,1e-12
+Brent M5-t Hessian positive,PASS,0.034066128106747764,>0,
+Brent M5-t vix_persistence analytic delta,PASS,"-0.034578533805784684,0.3072004086868306","-0.0345785338059,0.307459163398",SE 0.05 pp
+Brent M5-t gpr_entry analytic delta,PASS,"-0.711486221223695,2.022531969732071","-0.711486221223,2.05841886834",SE 0.05 pp
+WTI M4 independent training LL,PASS,-8158.0217553464345,-8158.02175535,1e-05
+WTI M4 forward implementation,PASS,-8158.021755346442,-8158.0217553464345,1e-05
+WTI M4 ordered variances,PASS,"[3.4056470190537094, 23.81726372683708]",low < high,
+WTI M4 transition bounds,PASS,0.017617451155698214,"(0,1)",
+WTI M4 independent validation path and scores,PASS,1000,1000,1e-08
+WTI M4 no target-return leakage,PASS,0.14090185772386343,0.14090185772386343,1e-12
+WTI M4-t independent training LL,PASS,-8122.62851558252,-8122.62851558,1e-05
+WTI M4-t forward implementation,PASS,-8122.6285155825135,-8122.62851558252,1e-05
+WTI M4-t ordered variances,PASS,"[2.9688522977897285, 12.217518274923622]",low < high,
+WTI M4-t transition bounds,PASS,0.010276256236123896,"(0,1)",
+WTI M4-t df constraint,PASS,6.90430842256,2 < nu <= 202,
+WTI M4-t independent validation path and scores,PASS,1000,1000,1e-08
+WTI M4-t no target-return leakage,PASS,0.9072937082319532,0.9072937082319532,1e-12
+WTI M4-t Hessian positive,PASS,3.251428336597805,>0,
+WTI M4-t vix_persistence analytic delta,PASS,"2.7280021077268124,1.6304342275814883","2.72800210773,1.63051601644",SE 0.05 pp
+WTI M5 independent training LL,PASS,-8156.542759457387,-8156.54275946,1e-05
+WTI M5 forward implementation,PASS,-8156.542759457389,-8156.542759457387,1e-05
+WTI M5 ordered variances,PASS,"[3.377496049468173, 23.298812440177382]",low < high,
+WTI M5 transition bounds,PASS,0.014223041520856293,"(0,1)",
+WTI M5 independent validation path and scores,PASS,1000,1000,1e-08
+WTI M5 no target-return leakage,PASS,0.1633582927660876,0.1633582927660876,1e-12
+WTI M5-t independent training LL,PASS,-8121.561254800899,-8121.5612548,1e-05
+WTI M5-t forward implementation,PASS,-8121.561254800897,-8121.561254800899,1e-05
+WTI M5-t ordered variances,PASS,"[3.000825177761255, 12.581460171964922]",low < high,
+WTI M5-t transition bounds,PASS,0.006467901578909309,"(0,1)",
+WTI M5-t df constraint,PASS,7.04302033732,2 < nu <= 202,
+WTI M5-t independent validation path and scores,PASS,1000,1000,1e-08
+WTI M5-t no target-return leakage,PASS,0.906407443178653,0.906407443178653,1e-12
+WTI M5-t Hessian positive,PASS,3.167034540708168,>0,
+WTI M5-t vix_persistence analytic delta,PASS,"2.9611746813805517,1.8082373280680113","2.96117468137,1.80832498684",SE 0.05 pp
+WTI M5-t gpr_entry analytic delta,PASS,"0.8839417377880447,0.7291079325901414","0.883941737789,0.729256986561",SE 0.05 pp
+Brent Student-t Gaussian limit,PASS,2.4677402849236006e-08,0,1e-06
+WTI Student-t Gaussian limit,PASS,1.4470786198090783e-08,0,1e-06
+simulation B/0/t_fixed_true_df5,PASS,-0.9205052569354916,-0.920505256935,1e-8 effect
+simulation B/0/t_estimated_df,PASS,-0.9704262058768228,-0.970426205877,1e-8 effect
+simulation B/1/t_fixed_true_df5,PASS,1.7020715023638004,1.70207150236,1e-8 effect
+simulation B/1/t_estimated_df,PASS,1.951436629273777,1.95143662927,1e-8 effect
+simulation B/2/t_fixed_true_df5,PASS,0.9579637951405164,0.957963795141,1e-8 effect
+simulation B/2/t_estimated_df,PASS,0.8804601269018879,0.880460126902,1e-8 effect
+simulation B/3/t_fixed_true_df5,PASS,-0.45260061407590146,-0.452600614076,1e-8 effect
+simulation B/3/t_estimated_df,PASS,-0.49063430662595675,-0.490634306626,1e-8 effect
+simulation B/4/t_fixed_true_df5,PASS,-4.138538836873516,-4.13853883687,1e-8 effect
+simulation B/4/t_estimated_df,PASS,-4.3574575217116305,-4.35745752171,1e-8 effect
+simulation B/5/t_fixed_true_df5,PASS,1.1787214863039817,1.1787214863,1e-8 effect
+simulation B/5/t_estimated_df,PASS,1.1065696225059434,1.10656962251,1e-8 effect
+simulation B/6/t_fixed_true_df5,PASS,-5.138409507970793,-5.13840950797,1e-8 effect
+simulation B/6/t_estimated_df,PASS,-4.797437462418523,-4.79743746242,1e-8 effect
+simulation B/7/t_fixed_true_df5,PASS,1.4409209622984496,1.4409209623,1e-8 effect
+simulation B/7/t_estimated_df,PASS,1.6159559098840794,1.61595590988,1e-8 effect
+simulation B/8/t_fixed_true_df5,PASS,1.1366193594136955,1.13661935941,1e-8 effect
+simulation B/8/t_estimated_df,PASS,1.2770603255731268,1.27706032557,1e-8 effect
+simulation B/9/t_fixed_true_df5,PASS,-0.8336876566400069,-0.83368765664,1e-8 effect
+simulation B/9/t_estimated_df,PASS,-0.8556095047450234,-0.855609504745,1e-8 effect
+simulation B/10/t_fixed_true_df5,PASS,-2.8136803768617593,-2.81368037686,1e-8 effect
+simulation B/10/t_estimated_df,PASS,-2.881335299424463,-2.88133529942,1e-8 effect
+simulation B/11/t_fixed_true_df5,PASS,-1.9277830175079287,-1.92778301751,1e-8 effect
+simulation B/11/t_estimated_df,PASS,-1.970519424680019,-1.97051942468,1e-8 effect
+simulation B/12/t_fixed_true_df5,PASS,2.531187331374993,2.53118733137,1e-8 effect
+simulation B/12/t_estimated_df,PASS,2.5439638100520057,2.54396381005,1e-8 effect
+simulation B/13/t_fixed_true_df5,PASS,-2.627859402186819,-2.62785940219,1e-8 effect
+simulation B/13/t_estimated_df,PASS,-2.8043512459919597,-2.80435124599,1e-8 effect
+simulation B/14/t_fixed_true_df5,PASS,1.146140865578093,1.14614086558,1e-8 effect
+simulation B/14/t_estimated_df,PASS,1.148958166602499,1.1489581666,1e-8 effect
+simulation B/15/t_fixed_true_df5,PASS,4.9673519491574165,4.96735194916,1e-8 effect
+simulation B/15/t_estimated_df,PASS,5.092913755446497,5.09291375545,1e-8 effect
+simulation B/16/t_fixed_true_df5,PASS,0.9978141057433155,0.997814105743,1e-8 effect
+simulation B/16/t_estimated_df,PASS,1.0476468568574298,1.04764685686,1e-8 effect
+simulation B/17/t_fixed_true_df5,PASS,0.08744287918293903,0.0874428791829,1e-8 effect
+simulation B/17/t_estimated_df,PASS,0.10243552313232811,0.102435523132,1e-8 effect
+simulation B/18/t_fixed_true_df5,PASS,-1.0473974806113475,-1.04739748061,1e-8 effect
+simulation B/18/t_estimated_df,PASS,-0.882049072072498,-0.882049072072,1e-8 effect
+simulation B/19/t_fixed_true_df5,PASS,1.6747403869804272,1.67474038698,1e-8 effect
+simulation B/19/t_estimated_df,PASS,1.5141440801815982,1.51414408018,1e-8 effect
+simulation B/20/t_fixed_true_df5,PASS,1.8100575505756455,1.81005755058,1e-8 effect
+simulation B/20/t_estimated_df,PASS,1.94708888410531,1.94708888411,1e-8 effect
+simulation B/21/t_fixed_true_df5,PASS,-3.309952122036991,-3.30995212204,1e-8 effect
+simulation B/21/t_estimated_df,PASS,-3.782311598832962,-3.78231159883,1e-8 effect
+simulation B/22/t_fixed_true_df5,PASS,0.1323321826015418,0.132332182602,1e-8 effect
+simulation B/22/t_estimated_df,PASS,0.06772118474024647,0.0677211847402,1e-8 effect
+simulation B/23/t_fixed_true_df5,PASS,0.2446198811618075,0.244619881162,1e-8 effect
+simulation B/23/t_estimated_df,PASS,0.24248495675610396,0.242484956756,1e-8 effect
+simulation B/24/t_fixed_true_df5,PASS,2.0474436275182284,2.04744362752,1e-8 effect
+simulation B/24/t_estimated_df,PASS,2.1849675333564296,2.18496753336,1e-8 effect
+simulation B/25/t_fixed_true_df5,PASS,1.6513877066315388,1.65138770663,1e-8 effect
+simulation B/25/t_estimated_df,PASS,1.674403242665668,1.67440324267,1e-8 effect
+simulation B/26/t_fixed_true_df5,PASS,-0.8699951628473961,-0.869995162847,1e-8 effect
+simulation B/26/t_estimated_df,PASS,-0.830427135026415,-0.830427135026,1e-8 effect
+simulation B/27/t_fixed_true_df5,PASS,0.4566094811080563,0.456609481108,1e-8 effect
+simulation B/27/t_estimated_df,PASS,0.447703500470259,0.44770350047,1e-8 effect
+simulation B/28/t_fixed_true_df5,PASS,-1.4266109645111744,-1.42661096451,1e-8 effect
+simulation B/28/t_estimated_df,PASS,-1.430946202338099,-1.43094620234,1e-8 effect
+simulation B/29/t_fixed_true_df5,PASS,-3.6651905989445974,-3.66519059894,1e-8 effect
+simulation B/29/t_estimated_df,PASS,-3.7124581101576197,-3.71245811016,1e-8 effect
+simulation B/30/t_fixed_true_df5,PASS,2.5347110970062356,2.53471109701,1e-8 effect
+simulation B/30/t_estimated_df,PASS,2.477263660591895,2.47726366059,1e-8 effect
+simulation B/31/t_fixed_true_df5,PASS,1.5213738895825106,1.52137388958,1e-8 effect
+simulation B/31/t_estimated_df,PASS,1.6611128134057191,1.66111281341,1e-8 effect
+simulation B/32/t_fixed_true_df5,PASS,-1.8489071248392899,-1.84890712484,1e-8 effect
+simulation B/32/t_estimated_df,PASS,-1.8182737832135352,-1.81827378321,1e-8 effect
+simulation B/33/t_fixed_true_df5,PASS,1.8534474575886806,1.85344745759,1e-8 effect
+simulation B/33/t_estimated_df,PASS,1.9713588211025237,1.9713588211,1e-8 effect
+simulation B/34/t_fixed_true_df5,PASS,-1.159596477736443,-1.15959647774,1e-8 effect
+simulation B/34/t_estimated_df,PASS,-1.1834852796299544,-1.18348527963,1e-8 effect
+simulation B/35/t_fixed_true_df5,PASS,0.1409915132827448,0.140991513283,1e-8 effect
+simulation B/35/t_estimated_df,PASS,0.1291117278986731,0.129111727899,1e-8 effect
+simulation B/36/t_fixed_true_df5,PASS,1.424381646919843,1.42438164692,1e-8 effect
+simulation B/36/t_estimated_df,PASS,-0.11624857127366939,-0.116248571274,1e-8 effect
+simulation B/37/t_fixed_true_df5,PASS,-0.22632928161010896,-0.22632928161,1e-8 effect
+simulation B/37/t_estimated_df,PASS,-0.17546638295836103,-0.175466382958,1e-8 effect
+simulation B/38/t_fixed_true_df5,PASS,0.6949927911473052,0.694992791147,1e-8 effect
+simulation B/38/t_estimated_df,PASS,0.45771816875601856,0.457718168756,1e-8 effect
+simulation B/39/t_fixed_true_df5,PASS,-0.26970407713837047,-0.269704077138,1e-8 effect
+simulation B/39/t_estimated_df,PASS,-0.2512880093315767,-0.251288009332,1e-8 effect
+simulation B/40/t_fixed_true_df5,PASS,2.299465335647376,2.29946533565,1e-8 effect
+simulation B/40/t_estimated_df,PASS,2.3163419130916822,2.31634191309,1e-8 effect
+simulation B/41/t_fixed_true_df5,PASS,0.510950320911091,0.510950320911,1e-8 effect
+simulation B/41/t_estimated_df,PASS,0.576299710640215,0.57629971064,1e-8 effect
+simulation B/42/t_fixed_true_df5,PASS,1.9896715860399588,1.98967158604,1e-8 effect
+simulation B/42/t_estimated_df,PASS,2.2365989363671517,2.23659893637,1e-8 effect
+simulation B/43/t_fixed_true_df5,PASS,-2.6806865938302256,-2.68068659383,1e-8 effect
+simulation B/43/t_estimated_df,PASS,-2.505196594511698,-2.50519659451,1e-8 effect
+simulation B/44/t_fixed_true_df5,PASS,2.8287548240981986,2.8287548241,1e-8 effect
+simulation B/44/t_estimated_df,PASS,2.821268160611113,2.82126816061,1e-8 effect
+simulation B/45/t_fixed_true_df5,PASS,-2.6659391694366317,-2.66593916944,1e-8 effect
+simulation B/45/t_estimated_df,PASS,-2.649531587555857,-2.64953158756,1e-8 effect
+simulation B/46/t_fixed_true_df5,PASS,2.2502260863424075,2.25022608634,1e-8 effect
+simulation B/46/t_estimated_df,PASS,2.291448465638105,2.29144846564,1e-8 effect
+simulation B/47/t_fixed_true_df5,PASS,-0.28470338734741873,-0.284703387347,1e-8 effect
+simulation B/47/t_estimated_df,PASS,-0.2941538506023661,-0.294153850602,1e-8 effect
+simulation B/48/t_fixed_true_df5,PASS,0.38451960977605415,0.384519609776,1e-8 effect
+simulation B/48/t_estimated_df,PASS,0.39528365646521074,0.395283656465,1e-8 effect
+simulation B/49/t_fixed_true_df5,PASS,2.485446511215771,2.48544651122,1e-8 effect
+simulation B/49/t_estimated_df,PASS,2.4712974555446916,2.47129745554,1e-8 effect
+simulation B/50/t_fixed_true_df5,PASS,0.5768230652188406,0.576823065219,1e-8 effect
+simulation B/50/t_estimated_df,PASS,0.5884236823535484,0.588423682354,1e-8 effect
+simulation B/51/t_fixed_true_df5,PASS,-1.5676372870824142,-1.56763728708,1e-8 effect
+simulation B/51/t_estimated_df,PASS,-1.5606913951449832,-1.56069139514,1e-8 effect
+simulation B/52/t_fixed_true_df5,PASS,0.43726315616662953,0.437263156167,1e-8 effect
+simulation B/52/t_estimated_df,PASS,0.40610665793563844,0.406106657936,1e-8 effect
+simulation B/53/t_fixed_true_df5,PASS,1.6812795640838276,1.68127956408,1e-8 effect
+simulation B/53/t_estimated_df,PASS,1.559183693757315,1.55918369376,1e-8 effect
+simulation B/54/t_fixed_true_df5,PASS,1.7288934406877712,1.72889344069,1e-8 effect
+simulation B/54/t_estimated_df,PASS,1.5970333950308637,1.59703339503,1e-8 effect
+simulation B/55/t_fixed_true_df5,PASS,-0.547545863685444,-0.547545863685,1e-8 effect
+simulation B/55/t_estimated_df,PASS,-0.4908394501983486,-0.490839450198,1e-8 effect
+simulation B/56/t_fixed_true_df5,PASS,-0.5475194031379242,-0.547519403138,1e-8 effect
+simulation B/56/t_estimated_df,PASS,-0.5176692839716237,-0.517669283972,1e-8 effect
+simulation B/57/t_fixed_true_df5,PASS,0.029517912216143333,0.0295179122161,1e-8 effect
+simulation B/57/t_estimated_df,PASS,0.034598355140174133,0.0345983551402,1e-8 effect
+simulation B/58/t_fixed_true_df5,PASS,-0.9875379069617676,-0.987537906962,1e-8 effect
+simulation B/58/t_estimated_df,PASS,-1.0656958000481727,-1.06569580005,1e-8 effect
+simulation B/59/t_fixed_true_df5,PASS,-0.07132420304700252,-0.071324203047,1e-8 effect
+simulation B/59/t_estimated_df,PASS,-0.050466475330746,-0.0504664753307,1e-8 effect
+simulation B/60/t_fixed_true_df5,PASS,0.358769879798717,0.358769879799,1e-8 effect
+simulation B/60/t_estimated_df,PASS,0.39783690845320296,0.397836908453,1e-8 effect
+simulation B/61/t_fixed_true_df5,PASS,1.9286150266322726,1.92861502663,1e-8 effect
+simulation B/61/t_estimated_df,PASS,1.8433191899414094,1.84331918994,1e-8 effect
+simulation B/62/t_fixed_true_df5,PASS,1.245470702702986,1.2454707027,1e-8 effect
+simulation B/62/t_estimated_df,PASS,1.3212046906434585,1.32120469064,1e-8 effect
+simulation B/63/t_fixed_true_df5,PASS,0.09340467461481997,0.0934046746148,1e-8 effect
+simulation B/63/t_estimated_df,PASS,0.11025677519620816,0.110256775196,1e-8 effect
+simulation B/64/t_fixed_true_df5,PASS,0.17009104607416947,0.170091046074,1e-8 effect
+simulation B/64/t_estimated_df,PASS,0.15964140196935914,0.159641401969,1e-8 effect
+simulation B/65/t_fixed_true_df5,PASS,1.3293856136729842,1.32938561367,1e-8 effect
+simulation B/65/t_estimated_df,PASS,1.2921973917930663,1.29219739179,1e-8 effect
+simulation B/66/t_fixed_true_df5,PASS,0.19735463409127144,0.197354634091,1e-8 effect
+simulation B/66/t_estimated_df,PASS,0.2850588881571102,0.285058888157,1e-8 effect
+simulation B/67/t_fixed_true_df5,PASS,-0.04063765370686881,-0.0406376537069,1e-8 effect
+simulation B/67/t_estimated_df,PASS,0.38800498193095856,0.388004981931,1e-8 effect
+simulation B/68/t_fixed_true_df5,PASS,1.354910583974713,1.35491058397,1e-8 effect
+simulation B/68/t_estimated_df,PASS,1.1995130880481548,1.19951308805,1e-8 effect
+simulation B/69/t_fixed_true_df5,PASS,1.5267763486550943,1.52677634866,1e-8 effect
+simulation B/69/t_estimated_df,PASS,1.4706681707254878,1.47066817073,1e-8 effect
+simulation B/70/t_fixed_true_df5,PASS,-1.0306188265702634,-1.03061882657,1e-8 effect
+simulation B/70/t_estimated_df,PASS,-1.178000302471585,-1.17800030247,1e-8 effect
+simulation B/71/t_fixed_true_df5,PASS,-1.0204229792829453,-1.02042297928,1e-8 effect
+simulation B/71/t_estimated_df,PASS,-0.9831677765063767,-0.983167776506,1e-8 effect
+simulation B/72/t_fixed_true_df5,PASS,0.33757870344431684,0.337578703444,1e-8 effect
+simulation B/72/t_estimated_df,PASS,0.3360078871113486,0.336007887111,1e-8 effect
+simulation B/73/t_fixed_true_df5,PASS,1.7298169560581806,1.72981695606,1e-8 effect
+simulation B/73/t_estimated_df,PASS,1.5147944678688228,1.51479446787,1e-8 effect
+simulation B/74/t_fixed_true_df5,PASS,0.2755387461638989,0.275538746164,1e-8 effect
+simulation B/74/t_estimated_df,PASS,0.2746604791329238,0.274660479133,1e-8 effect
+simulation B/75/t_fixed_true_df5,PASS,-1.0473178735334523,-1.04731787353,1e-8 effect
+simulation B/75/t_estimated_df,PASS,-1.0469113152266778,-1.04691131523,1e-8 effect
+simulation B/76/t_fixed_true_df5,PASS,-0.0288585726319502,-0.028858572632,1e-8 effect
+simulation B/76/t_estimated_df,PASS,-0.23340598970689913,-0.233405989707,1e-8 effect
+simulation B/77/t_fixed_true_df5,PASS,-0.32472042636841614,-0.324720426368,1e-8 effect
+simulation B/77/t_estimated_df,PASS,-0.3283489074983471,-0.328348907498,1e-8 effect
+simulation B/78/t_fixed_true_df5,PASS,0.05379662294640736,0.0537966229464,1e-8 effect
+simulation B/78/t_estimated_df,PASS,0.10887848354837332,0.108878483548,1e-8 effect
+simulation B/79/t_fixed_true_df5,PASS,1.1477125388879426,1.14771253889,1e-8 effect
+simulation B/79/t_estimated_df,PASS,1.4087825333870625,1.40878253339,1e-8 effect
+simulation B/80/t_fixed_true_df5,PASS,1.320174150452589,1.32017415045,1e-8 effect
+simulation B/80/t_estimated_df,PASS,1.3403782516573204,1.34037825166,1e-8 effect
+simulation B/81/t_fixed_true_df5,PASS,-1.2359300715765367,-1.23593007158,1e-8 effect
+simulation B/81/t_estimated_df,PASS,-1.2248209237933911,-1.22482092379,1e-8 effect
+simulation B/82/t_fixed_true_df5,PASS,-1.1214025740090312,-1.12140257401,1e-8 effect
+simulation B/82/t_estimated_df,PASS,-1.0618973769105804,-1.06189737691,1e-8 effect
+simulation B/83/t_fixed_true_df5,PASS,0.4381502691827896,0.438150269183,1e-8 effect
+simulation B/83/t_estimated_df,PASS,0.5597115719950613,0.559711571995,1e-8 effect
+simulation B/84/t_fixed_true_df5,PASS,-2.6682583101467254,-2.66825831015,1e-8 effect
+simulation B/84/t_estimated_df,PASS,-2.8920568372928765,-2.89205683729,1e-8 effect
+simulation B/85/t_fixed_true_df5,PASS,2.1314217054160456,2.13142170542,1e-8 effect
+simulation B/85/t_estimated_df,PASS,2.515239940187699,2.51523994019,1e-8 effect
+simulation B/86/t_fixed_true_df5,PASS,0.23500351465590985,0.235003514656,1e-8 effect
+simulation B/86/t_estimated_df,PASS,0.45928941960112213,0.459289419601,1e-8 effect
+simulation B/87/t_fixed_true_df5,PASS,-2.072567832586372,-2.07256783259,1e-8 effect
+simulation B/87/t_estimated_df,PASS,-2.064198902485302,-2.06419890249,1e-8 effect
+simulation B/88/t_fixed_true_df5,PASS,0.6629645435501655,0.66296454355,1e-8 effect
+simulation B/88/t_estimated_df,PASS,0.6896129805666892,0.689612980567,1e-8 effect
+simulation B/89/t_fixed_true_df5,PASS,1.3837355668831623,1.38373556688,1e-8 effect
+simulation B/89/t_estimated_df,PASS,1.2170223303605974,1.21702233036,1e-8 effect
+simulation B/90/t_fixed_true_df5,PASS,1.1442805882642169,1.14428058826,1e-8 effect
+simulation B/90/t_estimated_df,PASS,1.0684601326186032,1.06846013262,1e-8 effect
+simulation B/91/t_fixed_true_df5,PASS,-0.33702887299063256,-0.337028872991,1e-8 effect
+simulation B/91/t_estimated_df,PASS,-0.3887604904411347,-0.388760490441,1e-8 effect
+simulation B/92/t_fixed_true_df5,PASS,0.9345506075404075,0.93455060754,1e-8 effect
+simulation B/92/t_estimated_df,PASS,0.9711542898983017,0.971154289898,1e-8 effect
+simulation B/93/t_fixed_true_df5,PASS,-1.541447691982388,-1.54144769198,1e-8 effect
+simulation B/93/t_estimated_df,PASS,-1.571554770338738,-1.57155477034,1e-8 effect
+simulation B/94/t_fixed_true_df5,PASS,-0.20998083653643237,-0.209980836536,1e-8 effect
+simulation B/94/t_estimated_df,PASS,-0.21930662943082657,-0.219306629431,1e-8 effect
+simulation B/95/t_fixed_true_df5,PASS,-2.514192656432983,-2.51419265643,1e-8 effect
+simulation B/95/t_estimated_df,PASS,-2.487617906491444,-2.48761790649,1e-8 effect
+simulation B/96/t_fixed_true_df5,PASS,-1.0579338320158436,-1.05793383202,1e-8 effect
+simulation B/96/t_estimated_df,PASS,-1.0165876733684611,-1.01658767337,1e-8 effect
+simulation B/97/t_fixed_true_df5,PASS,1.323791615886262,1.32379161589,1e-8 effect
+simulation B/97/t_estimated_df,PASS,1.2262567945780665,1.22625679458,1e-8 effect
+simulation B/98/t_fixed_true_df5,PASS,0.3171415659329671,0.317141565933,1e-8 effect
+simulation B/98/t_estimated_df,PASS,0.3457586026981582,0.345758602698,1e-8 effect
+simulation B/99/t_fixed_true_df5,PASS,-1.2934685804382162,-1.29346858044,1e-8 effect
+simulation B/99/t_estimated_df,PASS,-1.202961063777751,-1.20296106378,1e-8 effect
+gaussian_m5 100-simulation RMSE/coverage,PASS,"2.5874452772093335,0.82","2.58744527721,0.82",1e-08
+t_fixed_true_df5 100-simulation RMSE/coverage,PASS,"1.6690925679532242,0.95","1.66909256795,0.95",1e-08
+t_estimated_df 100-simulation RMSE/coverage,PASS,"1.688716722335408,0.94","1.68871672234,0.94",1e-08
+A 30-test bootstrap rejections,PASS,1,1,
+B 30-test bootstrap rejections,PASS,4,4,
+A same_30_outer chi-square count,PASS,2,2,
+A extended_400_outer chi-square count,PASS,30,30,
+B same_30_outer chi-square count,PASS,5,5,
+B extended_400_outer chi-square count,PASS,69,69,
+Brent Student-t-null bootstrap arithmetic,PASS,"99,46,0.47","99,46,0.47",
+WTI Student-t-null bootstrap arithmetic,PASS,"99,37,0.38","99,37,0.38",

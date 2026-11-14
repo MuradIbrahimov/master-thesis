@@ -1,0 +1,19 @@
+{
+  "market_order": [
+    "brent",
+    "wti",
+    "gas",
+    "xle"
+  ],
+  "primary_window": 252,
+  "VAR_lags": 1,
+  "FEVD_horizon": 10,
+  "proxy": "absolute percentage log returns",
+  "FEVD_orientation": "row affected/receiving, column shock/transmitting",
+  "row_normalization": "each generalized FEVD row divided by its unnormalized row sum",
+  "directional_scale": "100/n_markets times each row-normalized FEVD contribution",
+  "stability": "spectral_radius<1, positive residual covariance, condition<1e10",
+  "primary_valid": 4884,
+  "primary_failed": 0,
+  "reordering_checks": "three selected dates"
+}

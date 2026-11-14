@@ -1,0 +1,6 @@
+dgp,total_replications,detailed_replications,pilot_detail_unavailable,full_path_near,representative_near,observed_path_near,coefficient_abs_gt10,minimum_observed_probability
+A,400,370,30,392,0,363,0,3.60281436424e-10
+B,400,370,30,286,0,263,0,4.47033827488e-09
+B8,400,370,30,365,0,341,0,3.29632397085e-10
+D,400,370,30,392,0,363,0,4.27399447278e-09
+E,400,370,30,127,1,117,0,0

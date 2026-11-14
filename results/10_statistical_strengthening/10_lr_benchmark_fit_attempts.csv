@@ -1,0 +1,13 @@
+experiment,replication,model,start,converged,llf,warnings,error,attempt,seed_stream,runtime_seconds_replication
+stage10_lr_under_m4,0,M4,0,True,-8076.82656293,,,0,"SeedSequence([10112026,0])",11.4366119
+stage10_lr_under_m4,0,M4,1,True,-8076.82659757,,,0,"SeedSequence([10112026,0])",11.4366119
+stage10_lr_under_m4,0,M5,0,True,-8072.70968875,,,0,"SeedSequence([10112026,0])",11.4366119
+stage10_lr_under_m4,0,M5,1,True,-8072.70970199,,,0,"SeedSequence([10112026,0])",11.4366119
+stage10_lr_under_m4,1,M4,0,True,-7998.05769853,,,1,"SeedSequence([10112026,1])",14.036416
+stage10_lr_under_m4,1,M4,1,True,-7998.05772459,,,1,"SeedSequence([10112026,1])",14.036416
+stage10_lr_under_m4,1,M5,0,True,-7994.81186348,,,1,"SeedSequence([10112026,1])",14.036416
+stage10_lr_under_m4,1,M5,1,True,-7994.81182772,,,1,"SeedSequence([10112026,1])",14.036416
+stage10_lr_under_m4,2,M4,0,True,-7923.21192819,,,2,"SeedSequence([10112026,2])",12.7912578
+stage10_lr_under_m4,2,M4,1,True,-7923.21195859,,,2,"SeedSequence([10112026,2])",12.7912578
+stage10_lr_under_m4,2,M5,0,True,-7922.21296657,,,2,"SeedSequence([10112026,2])",12.7912578
+stage10_lr_under_m4,2,M5,1,True,-7922.21298551,,,2,"SeedSequence([10112026,2])",12.7912578

@@ -1,0 +1,5 @@
+dgp,scope,n,chi_square_rejections,rejection_rate,wilson95_low,wilson95_high,convention
+A,same_30_outer,30,2,0.0666666666667,0.0184770237913,0.213234583626,asymptotic chi-square df=2; not bootstrap inference
+A,extended_400_outer,400,30,0.075,0.0530377439228,0.105047706261,asymptotic chi-square df=2; not bootstrap inference
+B,same_30_outer,30,5,0.166666666667,0.0733654237185,0.335643505064,asymptotic chi-square df=2; not bootstrap inference
+B,extended_400_outer,400,69,0.1725,0.138635207284,0.212595345505,asymptotic chi-square df=2; not bootstrap inference

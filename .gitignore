@@ -6,3 +6,19 @@ __pycache__/
 .env
 Thumbs.db
 .DS_Store
+
+# Local process artifacts; completed result ledgers are retained.
+*.tmp
+*.log
+results/stage11a_ovx/*_resume_stdout.txt
+results/stage11a_ovx/*_resume_stderr.txt
+
+# Review packages duplicate the source data, code, and result files.
+reports/stage11a_ovx/review_bundle/
+reports/stage11a_ovx/*_review_bundle.zip
+results/**/*review_bundle.zip
+results/**/stage*_review.zip
+results/**/stage*_review_bundle.zip
+results/**/12_stage12_review.zip
+results/**/13_stage13_review.zip
+results/**/14*_review.zip

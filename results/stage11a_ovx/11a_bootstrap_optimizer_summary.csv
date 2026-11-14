@@ -1,0 +1,5 @@
+oil,pair,replications,attempted_starts,valid_starts,failed_starts,warning_starts,error_starts,maximum_successful_ll_spread,median_successful_ll_spread,summed_fit_runtime_seconds,optimizer_iteration_count_status
+brent,H6,2000,8000,8000,0,0,0,0.19584575,6.32999990557e-06,27515.7444171,not exposed by saved statsmodels mle_retvals
+brent,H7,2052,8208,8208,0,0,0,0.000354000000698,2.51850001405e-05,43195.4007843,not exposed by saved statsmodels mle_retvals
+wti,H6,2060,8240,8240,0,0,0,0.55121559,1.02300000435e-05,26183.7070968,not exposed by saved statsmodels mle_retvals
+wti,H7,2020,8080,8080,0,0,0,0.81191338,1.8369999907e-05,48870.5106743,not exposed by saved statsmodels mle_retvals

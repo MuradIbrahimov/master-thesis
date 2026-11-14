@@ -1,0 +1,5 @@
+benchmark,predictor,source,training_mean,training_sd,n
+Brent,gpr,gpr_lag1_calendar_day,105.608504183,66.2482686141,3699
+Brent,vix,vix_lag1_observation,20.598053528,8.98242557013,3699
+WTI,gpr,gpr_lag1_calendar_day,104.014456697,65.5240815245,3633
+WTI,vix,vix_lag1_observation,20.8538700798,9.09908407877,3633

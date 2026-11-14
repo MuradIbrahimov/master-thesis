@@ -1,0 +1,25 @@
+{
+  "status": "computational pilot only; no final 400x199 design completed",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "outer_attempted": 180,
+  "outer_valid": 180,
+  "outer_failed_starts": 0,
+  "outer_total_starts": 720,
+  "inner_attempted": 1715,
+  "inner_valid": 1715,
+  "inner_failed_starts": 0,
+  "inner_total_starts": 6860,
+  "bootstrap_complete_outer": 35,
+  "original_stage10_lr": 8.81296758564,
+  "original_stage10_valid": 2000,
+  "original_stage10_exceedances": 45,
+  "original_stage10_add_one_p": 0.022988505747126436,
+  "stage09_effect_bootstrap": "separate archived experiment; not used for the Stage 14 LR test",
+  "confidence_interval_coverage": "pilot delta-method intervals only"
+}

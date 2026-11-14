@@ -1,0 +1,3 @@
+comparison,simulation_structure,n_a,n_target,rmse_difference_pp,rmse_difference_bootstrap95_low,rmse_difference_bootstrap95_high,coverage_difference,coverage_difference_bootstrap95_low,coverage_difference_bootstrap95_high,resamples
+B-A,independent resampling within each DGP,400,400,1.36547987821,1.10335494374,1.63338670185,-0.0525,-0.1,-0.0075,5000
+E-A,independent resampling within each DGP,400,400,-0.177442289552,-0.334713427965,-0.0155156332942,-0.095,-0.1425,-0.0475,5000

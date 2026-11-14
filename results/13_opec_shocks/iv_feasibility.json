@@ -1,0 +1,8 @@
+{
+  "question": "Can the two external instruments separately identify structural volatility effects via this workbook?",
+  "raw_futures_PC_available": true,
+  "endogenous_candidate": "PC_Kaenzig, an event-day futures-surprise principal component",
+  "exact_additive_first_stage_max_error": 0.0,
+  "reason": "The combined futures PC is algebraically the sum of the two disjoint instruments. Regressing PC on both gives a tautological perfect first stage, not independent instrument-strength evidence. The workbook does not supply separate structural shock realizations or the paper's VAR residual system. A one-endogenous-variable IV regression cannot identify two structural volatility effects.",
+  "status": "No defensible distinct-shock IV local projection estimated; reduced-form event regressions retained"
+}

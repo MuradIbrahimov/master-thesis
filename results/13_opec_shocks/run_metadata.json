@@ -1,0 +1,190 @@
+{
+  "status": "completed_reduced_form; structural_IV_and_interactions_gated",
+  "source": {
+    "repo": "https://github.com/riccardo-degasperi/OPEC-surprises",
+    "paper": "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1516/index.html?com.dotmarketing.htmlpage.language=1",
+    "primary_release": "Jun25",
+    "comparison_release": "Jun23",
+    "daily_events": 163,
+    "monthly_rows": 504,
+    "monthly_zero_rows": 351,
+    "overlap_classification_flips": 1
+  },
+  "sample": {
+    "published_2000_onward": 114,
+    "exact_matched": {
+      "brent": 86,
+      "wti": 84
+    },
+    "primary_horizon_counts": [
+      {
+        "oil": "brent",
+        "horizon": 1,
+        "n": 86,
+        "supply_events": 43,
+        "information_events": 43
+      },
+      {
+        "oil": "brent",
+        "horizon": 5,
+        "n": 86,
+        "supply_events": 43,
+        "information_events": 43
+      },
+      {
+        "oil": "brent",
+        "horizon": 10,
+        "n": 86,
+        "supply_events": 43,
+        "information_events": 43
+      },
+      {
+        "oil": "wti",
+        "horizon": 1,
+        "n": 84,
+        "supply_events": 45,
+        "information_events": 39
+      },
+      {
+        "oil": "wti",
+        "horizon": 5,
+        "n": 84,
+        "supply_events": 45,
+        "information_events": 39
+      },
+      {
+        "oil": "wti",
+        "horizon": 10,
+        "n": 84,
+        "supply_events": 45,
+        "information_events": 39
+      }
+    ],
+    "post2015_exact_counts": [
+      {
+        "oil": "brent",
+        "horizon": 1,
+        "n": 37
+      },
+      {
+        "oil": "brent",
+        "horizon": 5,
+        "n": 37
+      },
+      {
+        "oil": "brent",
+        "horizon": 10,
+        "n": 37
+      },
+      {
+        "oil": "wti",
+        "horizon": 1,
+        "n": 36
+      },
+      {
+        "oil": "wti",
+        "horizon": 5,
+        "n": 36
+      },
+      {
+        "oil": "wti",
+        "horizon": 10,
+        "n": 36
+      }
+    ]
+  },
+  "design": {
+    "mapping": "exact positive-return date, no silent shift; first-later-session sensitivity separately labelled",
+    "outcome": "mean squared percentage log returns across next 1,5,10 observed oil-return dates",
+    "log_epsilon_squared_pct_points": 0.01,
+    "primary_regression": "event-level reduced-form OLS of log RV on two published instruments, pre-20 realized volatility and prior VIX",
+    "control_timing": "pre-event oil returns; VIX/OVX last quote at least two calendar days old, maximum age seven",
+    "instrument_scaling": "publisher native PC units; component-specific nonzero SD effects supplementary",
+    "hc3": "small-sample t confidence intervals; circular three-event block bootstrap 1500 draws",
+    "benchmarks": "A controls, B combined PC, C two components; D adds prior filtered state on post2015 exact-date subset; all in-sample",
+    "regime": "Brent M1 filtered path with parameters fitted through 2015; only post2015 event use; interaction gate requires >=60 events and >=20 each component",
+    "regime_interactions_estimated": false,
+    "iv_estimated": false,
+    "interpretation": "OLS coefficients are conditional associations, not structural impulse responses or forecasts"
+  },
+  "limitations": [
+    "The published daily sheet contains only announcement events; zeros in one instrument are opposite-component assignments, not non-events",
+    "One event was reclassified across Jun23/Jun25 releases; overlapping numerical values also differ",
+    "Announcement timestamps unavailable; exact same-date market close order not verified; contemporaneous return is descriptive only",
+    "28 Brent and 30 WTI post-2000 events lack exact valid-return dates; first-later-session mapping is a separate sensitivity",
+    "Only 37 Brent and 36 WTI exact-date post2015 events are eligible for prior-state interactions, so the two-interaction model was not estimated",
+    "Combined futures PC equals the sum of the two disjoint instruments; an IV first stage using it and both instruments would be tautological and cannot identify two structural volatility effects",
+    "Only one pair of exact-date announcement outcomes overlaps at horizons five and ten; sparse-event HC3 and event-block bootstrap both retained",
+    "Early Brent observation gaps and WTI April 2020 negative price handling follow the existing processed returns",
+    "Post-2007 OVX, 2020 exclusion, next-session mapping and Jun23 comparisons are labelled sensitivity results"
+  ],
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "random": {
+    "bootstrap_seed": 130013,
+    "bootstrap_reps": 1500,
+    "bootstrap_block_events": 3
+  },
+  "verification": {
+    "passed": 45,
+    "failed": 0
+  },
+  "reproduction_order": [
+    "python code/stage13/acquire.py",
+    "python code/stage13/inspect_source.py",
+    "python code/stage13/build_panel.py",
+    "python code/stage13/feasibility.py",
+    "python code/stage13/estimate.py",
+    "python code/stage13/regime.py",
+    "python code/stage13/robustness.py",
+    "python code/stage13/plot.py",
+    "python code/stage13/verify.py",
+    "python code/stage13/finalize.py"
+  ],
+  "files": {
+    "data": [
+      "data/stage13/OPECshocks_shared_Jun23.xlsx",
+      "data/stage13/OPECshocks_shared_Jun25.xlsx",
+      "data/stage13/README.md",
+      "data/stage13/forward_volatility.csv",
+      "data/stage13/matched_event_panel.csv",
+      "data/stage13/published_daily_events.csv"
+    ],
+    "results": [
+      "results/13_opec_shocks/13_primary_coefficients.svg",
+      "results/13_opec_shocks/benchmark_comparisons.csv",
+      "results/13_opec_shocks/bootstrap_replications.csv",
+      "results/13_opec_shocks/coefficient_contrasts.csv",
+      "results/13_opec_shocks/estimation_metadata.json",
+      "results/13_opec_shocks/event_coverage.csv",
+      "results/13_opec_shocks/event_market_coverage.csv",
+      "results/13_opec_shocks/influence_diagnostics.csv",
+      "results/13_opec_shocks/iv_feasibility.json",
+      "results/13_opec_shocks/local_projection_estimates.csv",
+      "results/13_opec_shocks/next_session_mapping_sensitivity.csv",
+      "results/13_opec_shocks/panel_metadata.json",
+      "results/13_opec_shocks/pre_event_regime_probabilities.csv",
+      "results/13_opec_shocks/precision_assessment.csv",
+      "results/13_opec_shocks/regime_interaction_feasibility.csv",
+      "results/13_opec_shocks/regime_interaction_status.json",
+      "results/13_opec_shocks/release_overlap.csv",
+      "results/13_opec_shocks/residual_diagnostics.csv",
+      "results/13_opec_shocks/robustness_results.csv",
+      "results/13_opec_shocks/run_metadata.json",
+      "results/13_opec_shocks/sample_feasibility.csv",
+      "results/13_opec_shocks/shock_data_dictionary.csv",
+      "results/13_opec_shocks/shock_summary_statistics.csv",
+      "results/13_opec_shocks/source_event_coverage.csv",
+      "results/13_opec_shocks/source_inventory.csv",
+      "results/13_opec_shocks/source_semantics.json",
+      "results/13_opec_shocks/verification_results.csv",
+      "results/13_opec_shocks/workbook_raw_columns.csv",
+      "results/13_opec_shocks/workbook_sheets.csv"
+    ]
+  }
+}

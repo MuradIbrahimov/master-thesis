@@ -1,0 +1,31 @@
+check,status,value
+M4 transition stochastic,PASS,4.336652661302728e-05
+M5 transition stochastic,PASS,3.628635895292148e-05
+M4 no direct GPR,PASS,"('vix',)"
+M5 true GPR entry contrast near original,PASS,3.565992603812951
+low/high state variances,PASS,"[[2.5905960595019053, 13.292243608564435], [2.6650003088565866, 13.496397932185513]]"
+Student-t unit-variance formula,PASS,1.0
+GARCH stationarity,PASS,0.9782656237286369
+A reproducible,PASS,3699
+A finite,PASS,3699
+A states present,PASS,"[2645, 1054]"
+A state innovation variances,PASS,"[2.6812834440812514, 13.44727510628849]"
+B reproducible,PASS,3699
+B finite,PASS,3699
+B states present,PASS,"[2877, 822]"
+B state innovation variances,PASS,"[2.415730863940859, 13.579082206595064]"
+C reproducible,PASS,3699
+C finite,PASS,3699
+C has no latent states,PASS,none
+C GARCH recursion,PASS,2.897476859096559
+D reproducible,PASS,3699
+D finite,PASS,3699
+D states present,PASS,"[2846, 853]"
+D state innovation variances,PASS,"[2.6762087496265856, 13.415780103213459]"
+E reproducible,PASS,3699
+E finite,PASS,3699
+E states present,PASS,"[2748, 951]"
+B8 reproducible,PASS,3699
+B8 finite,PASS,3699
+B8 states present,PASS,"[2788, 911]"
+B8 state innovation variances,PASS,"[2.610259283093408, 13.8415309988218]"

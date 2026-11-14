@@ -1,0 +1,26 @@
+{
+  "git_commit": "b2addcd63fa353052ceaac71f93e6fd983ffbbdf",
+  "stage10_reps": 2000,
+  "stage10_exceedances": 45,
+  "stage10_add_one_p": 0.022988505747126436,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "statsmodels": "0.15.0",
+  "arch": "8.0.0",
+  "xlrd": "2.0.2",
+  "seeds": {
+    "fitting": [
+      41,
+      67,
+      103
+    ],
+    "base": 1112026
+  },
+  "method": {
+    "market_lag_calendar_days": 2,
+    "market_max_age_days": 7,
+    "gpr_lag_calendar_days": 7
+  }
+}

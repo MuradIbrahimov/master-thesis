@@ -1,0 +1,19 @@
+check,status,detail
+Official manifest and full-month source ledger,PASS,11294/11520 full-month windows retrieved
+Archived 404 classification and retries,PASS,319 absent; five correctly requested but still 404 on retry
+Historical eight-window inventory,PASS,33531/34144 windows retrieved
+Full-month event and sampled-day Mention duplication,PASS,120 calendar days and 4 audited Mention days
+Eight-window coverage and past-only 1/3/7-day features,PASS,4268 dates
+Unlabeled stratified classification sample,PASS,"300 records, zero generated ground truths"
+Oil-specific precision and recall,UNRESOLVED,Independent human labels not yet available; N2/N3 excluded
+Complete historical 96-window coverage,UNRESOLVED,Corrected historical sample uses eight fixed windows/day
+brent: original target and timestamp ordering,PASS,2518 eligible dates
+"brent: matched dates, mature labels and fitted probability paths",PASS,112 fits; 6512 probabilities
+wti: original target and timestamp ordering,PASS,2483 eligible dates
+"wti: matched dates, mature labels and fitted probability paths",PASS,112 fits; 6436 probabilities
+Independent Brier/log-loss arithmetic and counts,PASS,16 rows
+Independent paired block-bootstrap intervals,PASS,16 intervals
+Archived-baseline comparison on shared dates,PASS,12 rows
+Separate one-observation target and score arithmetic,PASS,16 rows
+Past-only conditional thresholds,PASS,28 subgroup rows
+Exact historical news publication time,UNRESOLVED,DATEADDED is first recorded; source-day+2 availability is a stated proxy

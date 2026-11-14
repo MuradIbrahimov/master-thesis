@@ -1,0 +1,11 @@
+{
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS",
+  "downloaded_utc": "2026-11-12T22:30:52.575729+00:00",
+  "sha256": "1eb108e4a9191603649d5e21edf5324a82bff880cf8a2634167b3ffa448b5ded",
+  "first_date": "2007-05-10",
+  "last_date": "2026-11-11",
+  "rows": 5090,
+  "nonmissing": 4911,
+  "source": "FRED / CBOE, daily close, index units",
+  "version": "Stage 11A pinned local CSV"
+}

@@ -1,0 +1,65 @@
+{
+  "seed": 1112026,
+  "C_grid": [
+    0.03,
+    0.3,
+    3.0
+  ],
+  "specs": {
+    "B0": [
+      "last_return",
+      "last_abs_return",
+      "rolling5_sd",
+      "rolling20_sd",
+      "rolling20_abs_mean",
+      "rolling60_sd"
+    ],
+    "B1": [
+      "last_return",
+      "last_abs_return",
+      "rolling5_sd",
+      "rolling20_sd",
+      "rolling20_abs_mean",
+      "rolling60_sd",
+      "vix_lag",
+      "ovx_lag"
+    ],
+    "N1": [
+      "last_return",
+      "last_abs_return",
+      "rolling5_sd",
+      "rolling20_sd",
+      "rolling20_abs_mean",
+      "rolling60_sd",
+      "vix_lag",
+      "ovx_lag",
+      "conflict_rate_1d",
+      "conflict_rate_change_3d",
+      "threat_rate_7d"
+    ]
+  },
+  "source_design": "eight fixed 15-minute windows/day; 8/96 GDELT stream",
+  "news_availability": "DATEADDED UTC date + 2 calendar days at 00 UTC",
+  "target": "unchanged Stage 11B five-retained-return stress target",
+  "period_counts": {
+    "brent": {
+      "later": 936,
+      "train": 890,
+      "validation": 692
+    },
+    "wti": {
+      "later": 923,
+      "train": 874,
+      "validation": 686
+    }
+  },
+  "N2_N3": "not fitted without independent oil-event labels",
+  "observed_eight_window_zip_bytes": 9260014376,
+  "projected_full_96_window_transfer_gib": 103.49,
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1"
+  }
+}

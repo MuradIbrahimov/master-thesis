@@ -1,0 +1,31 @@
+{
+  "design_fixed_before_results": true,
+  "primary_n": 3699,
+  "covariates": "Observed Stage 05 Brent training GPR/VIX paths, fixed and in original order",
+  "models": "Gaussian two-state M4 VIX and M5 GPR+VIX; switching means and variances",
+  "dgp": {
+    "A": "M4 Gaussian, true GPR coefficient zero",
+    "B": "M4 standardized Student-t, df=5, true GPR coefficient zero",
+    "C": "stationary Student-t GARCH(1,1), df=6.2988838513, no states or GPR",
+    "D": "M5 Gaussian, original-sized true GPR effect",
+    "E": "M4 Gaussian plus 0.5% independent contamination, signed 8 times high-state SD",
+    "B8": "prespecified sensitivity: M4 standardized Student-t, df=8"
+  },
+  "garch": "Original B1-t alpha=0.0382656; beta capped at 0.94; omega calibrated to training variance; burnin=2000",
+  "contamination_probability": 0.005,
+  "contamination_magnitude": "independent signed 8*sqrt(M4 high-state variance)",
+  "outer_pilot_target_per_dgp": 30,
+  "inner_pipeline_target": 49,
+  "main_target_outer": 400,
+  "main_target_inner_valid": 199,
+  "optimizer": "Stage10 _refit_sim, 2 starts/model, maxiter=140, cov_type=none",
+  "lr_validity": "both fits valid, LR finite and >= -0.02 (Stage 10)",
+  "rejection": "add-one M4-null conditional parametric bootstrap p <= 0.05",
+  "seed_base": 14112026,
+  "seed_streams": {
+    "return": 11,
+    "outer": 21,
+    "inner": 31,
+    "optimizer": 41
+  }
+}

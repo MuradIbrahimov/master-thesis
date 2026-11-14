@@ -1,0 +1,5 @@
+dgp,attempted,valid,failed,coverage,coverage_wilson95_low,coverage_wilson95_high,mean_width_pp,method
+A,30,30,0,0.866666666667,0.70318673318,0.946903445159,4.91067315785,"Stage 09 approximate-Hessian delta, unadjusted 95%"
+B,30,30,0,0.866666666667,0.70318673318,0.946903445159,7.71629649411,"Stage 09 approximate-Hessian delta, unadjusted 95%"
+D,30,30,0,0.933333333333,0.786765416374,0.981522976209,4.99465646727,"Stage 09 approximate-Hessian delta, unadjusted 95%"
+E,30,30,0,0.833333333333,0.664356494936,0.926634576282,3.50441949151,"Stage 09 approximate-Hessian delta, unadjusted 95%"

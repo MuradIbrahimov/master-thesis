@@ -1,0 +1,9 @@
+oil,period,published_events,exact_matched_events,unmatched_events,matched_supply,matched_information,with_prior_vix,with_prior_ovx,with_prior_M1
+brent,2000_onward,114,86,28,43,43,86,58,37
+brent,before_2016,64,49,15,22,27,49,21,0
+brent,2016_onward,50,37,13,21,16,37,37,37
+brent,2020_2025,40,29,11,16,13,29,29,29
+wti,2000_onward,114,84,30,45,39,84,57,36
+wti,before_2016,64,48,16,25,23,48,21,0
+wti,2016_onward,50,36,14,20,16,36,36,36
+wti,2020_2025,40,28,12,15,13,28,28,28

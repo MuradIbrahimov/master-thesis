@@ -1,0 +1,3 @@
+dgp,replication,outer_lr,inner_attempted,inner_valid,inner_invalid,exceedances,bootstrap_p,reject_bootstrap
+A,0,0.115395875444,49,49,0,47,0.96,False
+A,1,1.50615485126,49,49,0,30,0.62,False

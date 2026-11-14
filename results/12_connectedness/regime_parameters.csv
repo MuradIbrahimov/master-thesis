@@ -1,0 +1,25 @@
+oil,period,fit_end,parameter,estimate,source
+brent,validation,2015-12-31,p[0->0],0.9734184380041144,saved Stage05 M1 parameters
+brent,validation,2015-12-31,p[1->0],0.0563879820608355,saved Stage05 M1 parameters
+brent,validation,2015-12-31,const[0],0.1223917009557118,saved Stage05 M1 parameters
+brent,validation,2015-12-31,const[1],-0.2325273910815825,saved Stage05 M1 parameters
+brent,validation,2015-12-31,sigma2[0],2.4794689028414205,saved Stage05 M1 parameters
+brent,validation,2015-12-31,sigma2[1],11.899550575855876,saved Stage05 M1 parameters
+brent,later,2019-12-31,p[0->0],0.972534979232166,saved Stage05 M1 parameters
+brent,later,2019-12-31,p[1->0],0.0531858155477206,saved Stage05 M1 parameters
+brent,later,2019-12-31,const[0],0.1181102731578919,saved Stage05 M1 parameters
+brent,later,2019-12-31,const[1],-0.1708790325990667,saved Stage05 M1 parameters
+brent,later,2019-12-31,sigma2[0],2.3809227707512366,saved Stage05 M1 parameters
+brent,later,2019-12-31,sigma2[1],11.018700208300638,saved Stage05 M1 parameters
+wti,validation,2015-12-31,p[0->0],0.9801682972466951,Stage12 WTI M1 multistart fit
+wti,validation,2015-12-31,p[1->0],0.07364718318340757,Stage12 WTI M1 multistart fit
+wti,validation,2015-12-31,const[0],0.09852131463816646,Stage12 WTI M1 multistart fit
+wti,validation,2015-12-31,const[1],-0.3201547635145036,Stage12 WTI M1 multistart fit
+wti,validation,2015-12-31,sigma2[0],3.224662225077053,Stage12 WTI M1 multistart fit
+wti,validation,2015-12-31,sigma2[1],19.638218452213827,Stage12 WTI M1 multistart fit
+wti,later,2019-12-31,p[0->0],0.9811324294252738,Stage12 WTI M1 multistart fit
+wti,later,2019-12-31,p[1->0],0.058598024525726045,Stage12 WTI M1 multistart fit
+wti,later,2019-12-31,const[0],0.08919584518996017,Stage12 WTI M1 multistart fit
+wti,later,2019-12-31,const[1],-0.2001033630049297,Stage12 WTI M1 multistart fit
+wti,later,2019-12-31,sigma2[0],2.957776504288866,Stage12 WTI M1 multistart fit
+wti,later,2019-12-31,sigma2[1],16.91138905484019,Stage12 WTI M1 multistart fit

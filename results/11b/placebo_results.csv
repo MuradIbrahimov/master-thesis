@@ -1,0 +1,13 @@
+case,oil,split,model,n,events,brier,log_loss
+news_lag_250_placebo,brent,later,B1,951,133,0.0916431665653,0.306510382365
+news_lag_250_placebo,brent,later,CF,951,133,0.121895693227,0.412923893874
+news_lag_250_placebo,brent,later,N1_placebo,951,133,0.0914598572651,0.305832864939
+news_lag_250_placebo,brent,validation,B1,723,143,0.114183528164,0.408601088295
+news_lag_250_placebo,brent,validation,CF,723,143,0.175172944285,0.589321778657
+news_lag_250_placebo,brent,validation,N1_placebo,723,143,0.115060332462,0.410733102162
+news_lag_250_placebo,wti,later,B1,938,87,0.0637709184664,0.230997641925
+news_lag_250_placebo,wti,later,CF,938,87,0.0849144452923,0.313529474296
+news_lag_250_placebo,wti,later,N1_placebo,938,87,0.0648910955529,0.234728643435
+news_lag_250_placebo,wti,validation,B1,715,132,0.115501594655,0.392199862822
+news_lag_250_placebo,wti,validation,CF,715,132,0.164736979759,0.561746446188
+news_lag_250_placebo,wti,validation,N1_placebo,715,132,0.11585691714,0.392491879147

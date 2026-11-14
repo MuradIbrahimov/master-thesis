@@ -1,0 +1,13 @@
+{
+  "mode": "four_fixed_windows_per_utc_day",
+  "slots_utc": [
+    0,
+    6,
+    12,
+    18
+  ],
+  "fraction_of_15_minute_windows": 0.041666666666666664,
+  "source": "https://data.gdeltproject.org/gdeltv2/",
+  "codebook": "https://data.gdeltproject.org/documentation/GDELT-Event_Codebook-V2.0.pdf",
+  "retrieved_utc": "2026-11-13T21:10:13.419397+00:00"
+}

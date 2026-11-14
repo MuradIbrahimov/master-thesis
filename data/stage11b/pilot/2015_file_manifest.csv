@@ -1,0 +1,2 @@
+file_timestamp_utc,event_url,mention_url,event_zip_bytes,mention_zip_bytes,event_sha256,mention_sha256,all_event_rows,conflict_event_rows,mention_rows,unique_mention_documents,unique_mention_domains,status,error,retrieved_utc
+20150219120000,https://data.gdeltproject.org/gdeltv2/20150219120000.export.CSV.zip,https://data.gdeltproject.org/gdeltv2/20150219120000.mentions.CSV.zip,119836,204620,e25a4ba94108f662133827339dc04334e2e664f117c60581dcf7e344bcf87dc0,f3d162fbfc1b0a15efc339a718ecc98f7544a5806f96ebd9e87e4b5231259a7a,1924,451,5744,958,507,ok,,2026-11-13T20:55:25.412754+00:00

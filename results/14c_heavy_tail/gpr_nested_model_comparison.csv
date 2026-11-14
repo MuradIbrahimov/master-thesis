@@ -1,0 +1,5 @@
+benchmark,family,training_n,lr,degrees_added,student_t_null_bootstrap_status,chi2_p_descriptive_only,student_t_null_bootstrap_p,student_t_null_bootstrap_valid_draws
+Brent,Gaussian,3699,8.81296758564,2,Stage10 separate,,,
+Brent,Student-t,3699,2.00180381219,2,complete_conditional_pilot,,0.47,99
+WTI,Gaussian,3633,2.95799177809,2,Stage10 separate,,,
+WTI,Student-t,3633,2.13452156321,2,complete_conditional_pilot,,0.38,99

@@ -1,0 +1,7 @@
+column,definition,units,source
+AnnouncementDate,Daily OPEC conference closing/announcement date; one row per published event,date,Jun25 daily sheet
+PC_Kaenzig,First principal component of daily WTI futures-price surprises; combined announcement surprise,publisher native PC units; not identified percentage units,Jun25 daily and monthly sheets; paper section 3.1.1
+dSP500,S&P 500 announcement-day surprise used for sign classification,publisher native units; scale not documented in workbook,Jun25 daily and monthly sheets
+sp500_neg,Oil-supply-news external instrument: oil futures surprise when oil/stock surprises move in opposite directions; zero otherwise,publisher native PC units,Jun25/Jun23; paper section 3.1.2
+sp500_pos,Information-component external instrument: oil futures surprise when oil/stock surprises move in same direction; zero otherwise,publisher native PC units,Jun25/Jun23; paper section 3.1.2
+monthly zeros,"Monthly rows without a qualifying announcement component are zero; daily rows are events, so opposite-component zeros are not non-events",not applicable,paper section 3.1.1-3.1.2

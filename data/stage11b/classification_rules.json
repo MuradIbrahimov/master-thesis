@@ -1,0 +1,18 @@
+{
+  "conflict": "CAMEO QuadClass 3 or 4",
+  "threat_roots": [
+    "13",
+    "15",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "cameo_lookup": "https://gdeltproject.org/data/lookups/CAMEO.eventcodes.txt",
+  "oil_url_path_regex": "(?:^|[-_/])(?:refinery|refineries|oilfield|oil-field|oil-fields|oil-depot|oil-terminal|oil-facility|oil-platform|tanker|tankers|pipeline|pipelines|gas-pipeline|gasfield|lng-terminal)(?:[-_/]|$)",
+  "disruption_url_path_regex": "(?:^|[-_/])(?:attack|attacks|struck|strike|strikes|sabotage|blockade|bomb|bombing|missile|missiles|drone|drones|seize|seized|sanction|sanctions|embargo)(?:[-_/]|$)",
+  "oil_candidate": "threat root AND infrastructure path term AND hostile-action path term; proxy, not verified disruption",
+  "sample": "Four fixed 15-minute windows per UTC day: 00, 06, 12, 18; 4/96 of the stream",
+  "source_timing": "DATEADDED or MentionTimeDate, not event occurrence Day",
+  "publication_delay": "Full source day plus one additional calendar day; availability at day+2 midnight UTC"
+}

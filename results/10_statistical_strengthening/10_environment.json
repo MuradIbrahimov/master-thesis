@@ -1,0 +1,21 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "statsmodels": "0.15.0",
+  "lr_seed_stream_base": 10112026,
+  "block_seed_stream_base": 10112027,
+  "robustness_paired_seed_base": 10112029,
+  "effect_endpoint_seed": 10112028,
+  "block_replications": 3000,
+  "block_lengths": [
+    5,
+    10,
+    20
+  ],
+  "original_stage09_seed": 9092026,
+  "original_stage09_refit_maxiter": 140,
+  "stage10_refit_maxiter": 140,
+  "stage10_script_sha256": "c34963de77bfaf53db30b2a056559e2badd5ca0d7e6b720130e97e46fbfd73f8"
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "oil": "brent",
+    "threshold_basis_n": 722,
+    "threshold_basis_last_date": "2017-12-19",
+    "stress_threshold_pct2": 11.925495227671465,
+    "large_abs_threshold_pct": 4.831920086999999,
+    "split_counts": {
+      "train": 1230,
+      "later": 961,
+      "validation": 756,
+      "embargo": 15
+    }
+  },
+  {
+    "oil": "wti",
+    "threshold_basis_n": 710,
+    "threshold_basis_last_date": "2017-12-19",
+    "stress_threshold_pct2": 14.061333804701555,
+    "large_abs_threshold_pct": 5.3905786577,
+    "split_counts": {
+      "train": 1209,
+      "later": 947,
+      "validation": 748,
+      "embargo": 15
+    }
+  }
+]

@@ -1,0 +1,17 @@
+case,model,predictor,transition,p10_raw,p90_raw,probability_p10,probability_p90,contrast_pp,delta_se_pp,ci95_low_pp,ci95_high_pp,uncertainty
+brent_validation,M4_new,vix,low_to_high,13.02,33.288,0.0348014431272,0.449999555398,41.5198112271,14.7738356475,12.563093358,70.4765290962,delta normal approximation; model conditional
+brent_validation,M4_new,vix,high_to_high,13.02,33.288,0.693409717964,0.817946444486,12.4536726522,12.3203531489,-11.6942195195,36.601564824,delta normal approximation; model conditional
+brent_validation,M5_new,vix,low_to_high,13.02,33.288,0.030024961635,0.434247092151,40.4222130516,15.0560518365,10.9123514522,69.9320746511,delta normal approximation; model conditional
+brent_validation,M5_new,vix,high_to_high,13.02,33.288,0.75971948709,0.847180453198,8.74609661088,7.80991521544,-6.56133721139,24.0535304331,delta normal approximation; model conditional
+brent_validation,M5_new,gpr,low_to_high,59.5074539185,140.737788391,0.0743211527972,0.0613393142471,-1.29818385501,4.07360304281,-9.28244581891,6.68607810889,delta normal approximation; model conditional
+brent_validation,M5_new,gpr,high_to_high,59.5074539185,140.737788391,0.734446858475,0.855178909751,12.0732051276,13.0492839928,-13.5033914984,37.6498017536,delta normal approximation; model conditional
+brent_validation,M6_new,vix,low_to_high,13.02,33.288,0.179588103367,0.350458833704,17.0870730337,22.35703993,-26.7327252291,60.9068712965,delta normal approximation; model conditional
+brent_validation,M6_new,vix,high_to_high,13.02,33.288,0.252621875161,0.446578643455,19.3956768294,16.6824085514,-13.3018439313,52.0931975902,delta normal approximation; model conditional
+brent_validation,M6_new,ovx,low_to_high,20.17,53.692,0.0124835623054,0.962580692453,95.0097130148,5.0251789174,85.1603623367,104.859063693,delta normal approximation; model conditional
+brent_validation,M6_new,ovx,high_to_high,20.17,53.692,0.160556753613,0.581694665384,42.1137911771,18.3882366527,6.07284733781,78.1547350165,delta normal approximation; model conditional
+brent_validation,M7_new,vix,low_to_high,13.02,33.288,0.179555022524,0.334852883247,15.5297860724,21.8500092758,-27.2962321083,58.355804253,delta normal approximation; model conditional
+brent_validation,M7_new,vix,high_to_high,13.02,33.288,0.267098053447,0.444952144239,17.7854090792,16.779693982,-15.1027911255,50.6736092838,delta normal approximation; model conditional
+brent_validation,M7_new,ovx,low_to_high,20.17,53.692,0.0131282681227,0.957957797027,94.4829528904,5.48764473397,83.7271692118,105.238736569,delta normal approximation; model conditional
+brent_validation,M7_new,ovx,high_to_high,20.17,53.692,0.163034267449,0.606670091681,44.3635824232,18.3054138071,8.48497136131,80.2421934851,delta normal approximation; model conditional
+brent_validation,M7_new,gpr,low_to_high,59.5074539185,140.737788391,0.223855800968,0.202179548036,-2.16762529322,8.27868156495,-18.3938411605,14.0585905741,delta normal approximation; model conditional
+brent_validation,M7_new,gpr,high_to_high,59.5074539185,140.737788391,0.347513406374,0.256368130396,-9.11452759783,13.6789213722,-35.9252134873,17.6961582916,delta normal approximation; model conditional

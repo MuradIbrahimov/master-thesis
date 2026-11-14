@@ -1,0 +1,20 @@
+{
+  "daily_rows": 163,
+  "monthly_rows": 504,
+  "daily_unique_dates": 163,
+  "monthly_zero_rows": 351,
+  "daily_component_partition_counts": {
+    "supply": 82,
+    "information": 81
+  },
+  "max_additive_error": 0.0,
+  "sign_classification_error_count": 0,
+  "release_overlap_counts": {
+    "both": 151,
+    "right_only": 12,
+    "left_only": 0
+  },
+  "overlap_nonzero_differences": 151,
+  "overlap_component_classification_flips": 1,
+  "source_paper": "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1516/index.html?com.dotmarketing.htmlpage.language=1"
+}

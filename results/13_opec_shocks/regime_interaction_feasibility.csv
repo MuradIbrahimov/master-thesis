@@ -1,0 +1,13 @@
+oil,horizon,interaction,n,design_parameters,residual_df_if_fitted,supply_events,information_events,high_probability_events,low_probability_events,high_probability_supply,high_probability_information,design_rank,approximate_se_native_units,mde_80pct_power_native_units,gate_passed,result
+brent,1,supply_instrument_x_prior_high_probability,37,8,29,21,16,7,19,4,3,8,0.579977843483,1.62393796175,False,not_estimated_due_to_sparsity
+brent,1,information_instrument_x_prior_high_probability,37,8,29,21,16,7,19,4,3,8,0.502745929747,1.40768860329,False,not_estimated_due_to_sparsity
+brent,5,supply_instrument_x_prior_high_probability,37,8,29,21,16,7,19,4,3,8,0.245193232753,0.68654105171,False,not_estimated_due_to_sparsity
+brent,5,information_instrument_x_prior_high_probability,37,8,29,21,16,7,19,4,3,8,0.212542429256,0.595118801915,False,not_estimated_due_to_sparsity
+brent,10,supply_instrument_x_prior_high_probability,37,8,29,21,16,7,19,4,3,8,0.216750476878,0.60690133526,False,not_estimated_due_to_sparsity
+brent,10,information_instrument_x_prior_high_probability,37,8,29,21,16,7,19,4,3,8,0.187887211978,0.52608419354,False,not_estimated_due_to_sparsity
+wti,1,supply_instrument_x_prior_high_probability,36,8,28,20,16,6,19,3,3,8,0.508858722782,1.42480442379,False,not_estimated_due_to_sparsity
+wti,1,information_instrument_x_prior_high_probability,36,8,28,20,16,6,19,3,3,8,0.452006068237,1.26561699106,False,not_estimated_due_to_sparsity
+wti,5,supply_instrument_x_prior_high_probability,36,8,28,20,16,6,19,3,3,8,0.190004856705,0.532013598775,False,not_estimated_due_to_sparsity
+wti,5,information_instrument_x_prior_high_probability,36,8,28,20,16,6,19,3,3,8,0.168776409601,0.472573946882,False,not_estimated_due_to_sparsity
+wti,10,supply_instrument_x_prior_high_probability,36,8,28,20,16,6,19,3,3,8,0.194703507389,0.545169820689,False,not_estimated_due_to_sparsity
+wti,10,information_instrument_x_prior_high_probability,36,8,28,20,16,6,19,3,3,8,0.172950099716,0.484260279206,False,not_estimated_due_to_sparsity

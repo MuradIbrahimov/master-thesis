@@ -1,0 +1,21 @@
+{
+  "months": [
+    "201801",
+    "202004",
+    "202202",
+    "202401"
+  ],
+  "total_event_or_mention_timestamps": 404160,
+  "archived_success_not_in_manifest": 0,
+  "old_failed_requests": 324,
+  "old_failed_by_manifest": {
+    "neither_listed": 319,
+    "both_listed": 5
+  },
+  "listed_failed_url_mismatches": 0,
+  "representative_windows": 11520,
+  "representative_both_listed": 11294,
+  "representative_partial": 0,
+  "representative_neither": 226,
+  "complement_listed_pairs": 16786
+}

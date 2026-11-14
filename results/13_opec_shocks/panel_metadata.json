@@ -1,0 +1,306 @@
+{
+  "returns": "existing percentage log returns from immediately prior observed positive price pair",
+  "mapping": "exact valid oil-return date only; unmatched event dates not moved",
+  "event_day": "descriptive only, announcement timestamp unavailable",
+  "forward_horizons": [
+    1,
+    5,
+    10
+  ],
+  "rv": "mean of next h observed squared percentage returns",
+  "epsilon_pct2": 0.01,
+  "control_time": "strictly before event; VIX/OVX quote at least two calendar days old and at most seven",
+  "prior_regime": "Brent M1 parameters fitted through 2015; available only for post-2015 event analysis; prior filtered probability",
+  "unmatched_event_dates": [
+    {
+      "oil": "brent",
+      "event_date": "2000-03-29",
+      "next_valid_return_date_if_unmatched": "2000-03-31"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2000-11-13",
+      "next_valid_return_date_if_unmatched": "2000-11-14"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2001-01-17",
+      "next_valid_return_date_if_unmatched": "2001-01-18"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2001-03-17",
+      "next_valid_return_date_if_unmatched": "2001-03-19"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2001-12-28",
+      "next_valid_return_date_if_unmatched": "2001-12-31"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2002-06-26",
+      "next_valid_return_date_if_unmatched": "2002-06-27"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2003-01-12",
+      "next_valid_return_date_if_unmatched": "2003-01-13"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2004-02-10",
+      "next_valid_return_date_if_unmatched": "2004-02-11"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2004-09-15",
+      "next_valid_return_date_if_unmatched": "2004-09-16"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2005-01-30",
+      "next_valid_return_date_if_unmatched": "2005-01-31"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2005-03-16",
+      "next_valid_return_date_if_unmatched": "2005-03-17"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2005-06-15",
+      "next_valid_return_date_if_unmatched": "2005-06-17"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2009-03-15",
+      "next_valid_return_date_if_unmatched": "2009-03-16"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2010-12-11",
+      "next_valid_return_date_if_unmatched": "2010-12-13"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2014-11-27",
+      "next_valid_return_date_if_unmatched": "2014-11-28"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2016-12-10",
+      "next_valid_return_date_if_unmatched": "2016-12-12"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2018-06-23",
+      "next_valid_return_date_if_unmatched": "2018-06-25"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2020-04-12",
+      "next_valid_return_date_if_unmatched": "2020-04-14"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2020-06-06",
+      "next_valid_return_date_if_unmatched": "2020-06-08"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2021-07-18",
+      "next_valid_return_date_if_unmatched": "2021-07-19"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2022-06-02",
+      "next_valid_return_date_if_unmatched": "2022-06-03"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2022-12-04",
+      "next_valid_return_date_if_unmatched": "2022-12-05"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2023-06-04",
+      "next_valid_return_date_if_unmatched": "2023-06-05"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2024-03-03",
+      "next_valid_return_date_if_unmatched": "2024-03-04"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2024-06-02",
+      "next_valid_return_date_if_unmatched": "2024-06-03"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2024-11-03",
+      "next_valid_return_date_if_unmatched": "2024-11-04"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2025-05-03",
+      "next_valid_return_date_if_unmatched": "2025-05-06"
+    },
+    {
+      "oil": "brent",
+      "event_date": "2025-05-31",
+      "next_valid_return_date_if_unmatched": "2025-06-02"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2000-03-29",
+      "next_valid_return_date_if_unmatched": "2000-03-30"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2001-03-17",
+      "next_valid_return_date_if_unmatched": "2001-03-19"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2001-06-05",
+      "next_valid_return_date_if_unmatched": "2001-06-06"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2001-07-25",
+      "next_valid_return_date_if_unmatched": "2001-07-26"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2001-11-14",
+      "next_valid_return_date_if_unmatched": "2001-11-15"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2003-01-12",
+      "next_valid_return_date_if_unmatched": "2003-01-13"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2003-06-11",
+      "next_valid_return_date_if_unmatched": "2003-06-17"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2003-07-31",
+      "next_valid_return_date_if_unmatched": "2003-08-04"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2004-02-10",
+      "next_valid_return_date_if_unmatched": "2004-02-13"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2004-03-31",
+      "next_valid_return_date_if_unmatched": "2004-04-05"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2005-01-30",
+      "next_valid_return_date_if_unmatched": "2005-01-31"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2005-03-16",
+      "next_valid_return_date_if_unmatched": "2005-03-17"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2005-09-20",
+      "next_valid_return_date_if_unmatched": "2005-09-21"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2009-03-15",
+      "next_valid_return_date_if_unmatched": "2009-03-16"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2010-12-11",
+      "next_valid_return_date_if_unmatched": "2010-12-13"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2014-11-27",
+      "next_valid_return_date_if_unmatched": "2014-11-28"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2016-12-10",
+      "next_valid_return_date_if_unmatched": "2016-12-12"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2018-06-23",
+      "next_valid_return_date_if_unmatched": "2018-06-25"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2020-04-12",
+      "next_valid_return_date_if_unmatched": "2020-04-13"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2020-06-06",
+      "next_valid_return_date_if_unmatched": "2020-06-08"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2021-07-05",
+      "next_valid_return_date_if_unmatched": "2021-07-06"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2021-07-18",
+      "next_valid_return_date_if_unmatched": "2021-07-19"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2022-09-05",
+      "next_valid_return_date_if_unmatched": "2022-09-06"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2022-12-04",
+      "next_valid_return_date_if_unmatched": "2022-12-05"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2023-06-04",
+      "next_valid_return_date_if_unmatched": "2023-06-05"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2024-03-03",
+      "next_valid_return_date_if_unmatched": "2024-03-04"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2024-06-02",
+      "next_valid_return_date_if_unmatched": "2024-06-03"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2024-11-03",
+      "next_valid_return_date_if_unmatched": "2024-11-04"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2025-05-03",
+      "next_valid_return_date_if_unmatched": "2025-05-05"
+    },
+    {
+      "oil": "wti",
+      "event_date": "2025-05-31",
+      "next_valid_return_date_if_unmatched": "2025-06-02"
+    }
+  ]
+}

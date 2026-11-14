@@ -1,0 +1,4 @@
+split,broad_valid_returns,matched,missing_vix,missing_ovx,missing_gpr
+test,1703,1703,0,0,0
+train,3640,2122,1,1518,0
+validation,1001,1001,0,0,0

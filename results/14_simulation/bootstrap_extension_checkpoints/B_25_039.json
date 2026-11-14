@@ -1,0 +1,1 @@
+{"dgp": "B", "replication": 25, "inner": 39, "return_seed_stream": "SeedSequence([14112026,2,25,31,39])", "optimizer_seed_stream": "SeedSequence([14112026,2,25,41,40])", "valid": true, "lr": 10.367666422373077, "ll_m4": -7922.789565946514, "ll_m5": -7917.605732735327, "failed_starts": 0, "total_starts": 4, "warnings": "", "runtime_seconds": 22.419674899996608}

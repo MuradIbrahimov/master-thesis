@@ -1,0 +1,21 @@
+{
+  "states": 3,
+  "transition_rows": "origin",
+  "transition_columns": "destination",
+  "high_to_low_probability": 3.322744006630733e-20,
+  "high_to_low_se_available": false,
+  "high_to_low_approx_cov_diagonal": -1.535369179062948e-08,
+  "approx_cov_min_eigenvalue": -1.5353813244255668e-08,
+  "sd_pct": [
+    1.0550752273927178,
+    2.097102381382953,
+    4.485347882209339
+  ],
+  "smoothed_occupancy": [
+    0.2089820298120278,
+    0.6786455081840725,
+    0.1123724620038955
+  ],
+  "converged_starts": 10,
+  "ll_spread": 0.006250178607842827
+}
