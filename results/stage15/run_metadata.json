@@ -1,0 +1,30 @@
+{
+  "verified_checks": 81,
+  "latest_raw_quote": "2026-10-27",
+  "original_final_scored_date": "2026-10-26",
+  "test_reuse": "exploratory, frozen parameter and date-mask comparisons",
+  "monte_carlo_rerun": false,
+  "block_bootstrap_draws": 4000,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "source_sha256": {
+    "data/raw/DCOILBRENTEU.csv": "f3ad22ec3aa8800fc5edfa638d364ae388a5612ed895d233f0b2af67c807a393",
+    "data/raw/DCOILWTICO.csv": "d85c38f6f6e9078151ec4232b3c3653e8953bbd3b0506f72375e9912503d8295",
+    "data/processed/01_brent_complete_case.csv": "a64a7a0fac6dba16d46f158804d365d6a585cdfe62c27b492d010bca5dabf3ae",
+    "data/processed/01_wti_robustness.csv": "42945aa7343808f27058637f1e7968ca2c717d99b13ea6fb26b91dfed36a5d2c",
+    "results/tables/05_forecasts.csv": "2c9d1f304713c5347975cac4dd81be39919e200fa10385607a233ff933be3a36",
+    "results/tables/06_wti_forecasts.csv": "00b0bd8b9f36be7660160a09b4a9558e63fe33d8c7d3ad549788bfd03704bbbe",
+    "results/stage11a_ovx/11a_brent_forecasts.csv": "2c1360b94a7a7cb30bf7df0a210c339738e86b4436a4d824efe46e05df8ea983",
+    "results/stage11a_ovx/11a_wti_forecasts.csv": "c9929b8a7c6d3146844317493ced2f96b1af4c5f8e3bdce18caf565f0c0bde87",
+    "results/14_simulation/outer_replications_400.csv": "b5d5dc947f90cc8c7b4ffbb7bcad5689ff5109fc45dc304b7eedb4c2173bd275",
+    "results/14c_heavy_tail/student_t_estimator_validation.csv": "cb30218f97ef7abd9d279eb9b58925ad23b7e02466d61dadd5da72eddee5c7f3",
+    "results/14c_heavy_tail/student_t_model_parameters.csv": "fbf4bf963e54903d2306c560b62455681e179307d2c6f0e4cae8146871e2526a",
+    "results/14c_heavy_tail/validation_forecast_paths.csv": "5ded85d2044a608b80cfa629fd6fcaf341e03946b0ab8b6f5b11160655b89bc9",
+    "results/14c_heavy_tail/student_t_null_bootstrap_draws.csv": "9fe4af8406585bc31eacda7bb28da11ce3eb2e07cf7f460ba06800fe68f4a726"
+  }
+}

@@ -1,0 +1,82 @@
+check,status
+Stage 14 A pilot coverage,PASS
+Stage 14 B pilot coverage,PASS
+Stage 14 D pilot coverage,PASS
+Stage 14 E pilot coverage,PASS
+Stage 14B A estimation and interval aggregates,PASS
+Stage 14B A counts for valid,PASS
+Stage 14B A counts for interval_valid,PASS
+Stage 14B B estimation and interval aggregates,PASS
+Stage 14B B counts for valid,PASS
+Stage 14B B counts for interval_valid,PASS
+Stage 14B B8 estimation and interval aggregates,PASS
+Stage 14B B8 counts for valid,PASS
+Stage 14B B8 counts for interval_valid,PASS
+Stage 14B D estimation and interval aggregates,PASS
+Stage 14B D counts for valid,PASS
+Stage 14B D counts for interval_valid,PASS
+Stage 14B E estimation and interval aggregates,PASS
+Stage 14B E counts for valid,PASS
+Stage 14B E counts for interval_valid,PASS
+Stage 14C Gaussian comparator uses the same saved Stage 14B B replications,PASS
+"Stage 14C gaussian_m5 bias, RMSE and coverage",PASS
+"Stage 14C t_estimated_df bias, RMSE and coverage",PASS
+"Stage 14C t_fixed_true_df5 bias, RMSE and coverage",PASS
+Stage 14C Brent empirical bootstrap p-value,PASS
+Stage 14C WTI empirical bootstrap p-value,PASS
+Stage 10 Brent Gaussian model-conditional p-value,PASS
+Stage 14C completed all 30 DGP B inner bootstrap tests,PASS
+Stage 14 pilot A test count,PASS
+Stage 14/14C A corrected bootstrap calibration,PASS
+Stage 14/14C B corrected bootstrap calibration,PASS
+Stage 14B A chi-squared same_30_outer,PASS
+Stage 14B A chi-squared extended_400_outer,PASS
+Stage 14B B chi-squared same_30_outer,PASS
+Stage 14B B chi-squared extended_400_outer,PASS
+Brent raw finite returns use positive endpoints,PASS
+Brent strict returns use adjacent source weekdays,PASS
+"Brent source, modeled and unavailable counts reconcile",PASS
+"Brent original original score, sample and rank verification",PASS
+"Brent original exclude_apr20_22 score, sample and rank verification",PASS
+"Brent original exclude_mar_may score, sample and rank verification",PASS
+"Brent original exclude_2020 score, sample and rank verification",PASS
+"Brent stage11a_ovx original score, sample and rank verification",PASS
+"Brent stage11a_ovx exclude_apr20_22 score, sample and rank verification",PASS
+"Brent stage11a_ovx exclude_mar_may score, sample and rank verification",PASS
+"Brent stage11a_ovx exclude_2020 score, sample and rank verification",PASS
+WTI raw finite returns use positive endpoints,PASS
+WTI strict returns use adjacent source weekdays,PASS
+"WTI source, modeled and unavailable counts reconcile",PASS
+WTI negative quote and April restart,PASS
+"WTI original original score, sample and rank verification",PASS
+"WTI original exclude_apr20_22 score, sample and rank verification",PASS
+"WTI original exclude_mar_may score, sample and rank verification",PASS
+"WTI original exclude_2020 score, sample and rank verification",PASS
+"WTI stage11a_ovx original score, sample and rank verification",PASS
+"WTI stage11a_ovx exclude_apr20_22 score, sample and rank verification",PASS
+"WTI stage11a_ovx exclude_mar_may score, sample and rank verification",PASS
+"WTI stage11a_ovx exclude_2020 score, sample and rank verification",PASS
+Brent M4 Stage 14C validation daily path replay,PASS
+Brent M4-t Stage 14C validation daily path replay,PASS
+Brent M5 Stage 14C validation daily path replay,PASS
+Brent M5-t Stage 14C validation daily path replay,PASS
+WTI M4 Stage 14C validation daily path replay,PASS
+WTI M4-t Stage 14C validation daily path replay,PASS
+WTI M5 Stage 14C validation daily path replay,PASS
+WTI M5-t Stage 14C validation daily path replay,PASS
+"All Stage 15 predictive variances positive with PIT in [0,1]",PASS
+Brent 2019-cutoff forecasts cover the exact original test target dates,PASS
+Brent 2019-cutoff original losses reaggregate from the daily path,PASS
+Brent 2019-cutoff exclude_apr20_22 losses reaggregate from the daily path,PASS
+Brent 2019-cutoff exclude_mar_may losses reaggregate from the daily path,PASS
+Brent 2019-cutoff exclude_2020 losses reaggregate from the daily path,PASS
+WTI 2019-cutoff forecasts cover the exact original test target dates,PASS
+WTI 2019-cutoff original losses reaggregate from the daily path,PASS
+WTI 2019-cutoff exclude_apr20_22 losses reaggregate from the daily path,PASS
+WTI 2019-cutoff exclude_mar_may losses reaggregate from the daily path,PASS
+WTI 2019-cutoff exclude_2020 losses reaggregate from the daily path,PASS
+Frozen-path components reconstruct total log score difference,PASS
+Test-period diagnostic masks that break the time path omit serial statistics,PASS
+All modern multistart fits converged from at least one start,PASS
+All test forecast fits end by 2019-12-31,PASS
+GARCH comparison uses original validation dates and observations in each market,PASS

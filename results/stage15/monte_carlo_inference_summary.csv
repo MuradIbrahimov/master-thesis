@@ -1,0 +1,10 @@
+stage,design,test,n,exceedances_or_rejections,value,observed_lr,wilson95_low,wilson95_high,inner_valid_per_test
+14C oil,Brent,Student-t M4 null bootstrap,99,46,0.47,2.00180381219,,,
+14C oil,WTI,Student-t M4 null bootstrap,99,37,0.38,2.13452156321,,,
+10 oil,Brent,Gaussian M4 null bootstrap,2000,45,0.0229885057471,8.81296758564,,,
+14/14C calibration,A,Gaussian M4 null bootstrap,30,1,0.0333333333333,,0.00590859038161,0.166703909914,49
+14/14C calibration,B,Gaussian M4 null bootstrap,30,4,0.133333333333,,0.0530965548405,0.29681326682,49
+14B calibration,A,"Gaussian asymptotic LR, same_30_outer",30,2,0.0666666666667,,0.0184770237913,0.213234583626,
+14B calibration,A,"Gaussian asymptotic LR, extended_400_outer",400,30,0.075,,0.0530377439228,0.105047706261,
+14B calibration,B,"Gaussian asymptotic LR, same_30_outer",30,5,0.166666666667,,0.0733654237185,0.335643505064,
+14B calibration,B,"Gaussian asymptotic LR, extended_400_outer",400,69,0.1725,,0.138635207284,0.212595345505,
