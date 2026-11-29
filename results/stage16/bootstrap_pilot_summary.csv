@@ -1,0 +1,5 @@
+market,family,attempted,valid,failures,median_seconds,max_seconds,observed_lr,status,n_used,exceedances,add_one_p
+Brent,G,4,4,0,4.27116045,4.807359,11.77928552887,pilot_timing_only,0,,
+Brent,T,4,4,0,6.4191522,7.3104885,0.6991979797658,pilot_timing_only,0,,
+WTI,G,4,4,0,2.7501456,3.4711116,1.943635185782,pilot_timing_only,0,,
+WTI,T,4,4,0,4.2860858,4.8643112,4.436007753706,pilot_timing_only,0,,

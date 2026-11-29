@@ -1,0 +1,28 @@
+check,status,max_error,tolerance,required
+Gaussian k=1 exhaustive state path vs joint likelihood and filter,PASS,1.998401444325e-15,2e-09,True
+"Gaussian k=1 valid positive densities, variances and probabilities",PASS,0,0,True
+Gaussian k=1 transition row sums,PASS,0,1e-14,True
+Gaussian k=1 analytic likelihood gradient,PASS,2.92858937101e-09,2e-06,True
+Gaussian k=1 no target leakage at row 0,PASS,0,0,True
+Gaussian k=1 no target leakage at row 3,PASS,0,0,True
+Gaussian k=1 no target leakage at row 6,PASS,0,0,True
+Gaussian k=1 state relabeling likelihood invariant,PASS,0,2e-09,True
+Student-t k=1 exhaustive state path vs joint likelihood and filter,PASS,1.7763568394e-15,2e-09,True
+"Student-t k=1 valid positive densities, variances and probabilities",PASS,0,0,True
+Student-t k=1 transition row sums,PASS,0,1e-14,True
+Student-t k=1 analytic likelihood gradient,PASS,1.666036086867e-09,2e-06,True
+Student-t k=1 no target leakage at row 0,PASS,0,0,True
+Student-t k=1 no target leakage at row 3,PASS,0,0,True
+Student-t k=1 no target leakage at row 6,PASS,0,0,True
+Student-t k=1 state relabeling likelihood invariant,PASS,0,2e-09,True
+Equivalent one-state limit vs arch sGARCH initialized at reference variance,PASS,7.105427357601e-15,2e-09,True
+Zero GARCH dynamics vs statsmodels constant-transition Markov model,PASS,3.330669073875e-16,2e-09,True
+Standardized Student-t df=4 unit density mass and variance,PASS,2.22044604925e-16,2e-09,True
+Standardized Student-t df=7 unit density mass and variance,PASS,6.661338147751e-16,2e-09,True
+Standardized Student-t df=22 unit density mass and variance,PASS,3.330669073875e-16,2e-09,True
+R MSGARCH norm fixed parameters log likelihood,PASS,1.06581410364e-14,2e-09,True
+R MSGARCH norm transitions,PASS,0,2e-09,True
+R MSGARCH norm predicted and filtered states,PASS,3.10862446895e-15,2e-09,True
+R MSGARCH std fixed parameters log likelihood,PASS,2.84217094304e-14,2e-09,True
+R MSGARCH std transitions,PASS,0,2e-09,True
+R MSGARCH std predicted and filtered states,PASS,3.10862446895e-15,2e-09,True

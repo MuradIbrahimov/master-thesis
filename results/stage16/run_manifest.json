@@ -1,0 +1,332 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "numba": "0.68.1",
+    "statsmodels": "0.15.0",
+    "arch": "8.0.0",
+    "xlrd": "2.0.2"
+  },
+  "external_reference": {
+    "R": "4.6.2",
+    "MSGARCH": 2.51
+  },
+  "input_sha256": {
+    "notebooks/01_data_preparation.ipynb": "5bcb95cb786f3006be9b2acd6ba7b67233a092cf10a1de2d5d280a0cd30875e3",
+    "data/raw/data_gpr_daily_recent.xls": "a4cecd9b807b1cbf3db92e7a8087aaa23dafeb76b92f10b882cbde015cbed9bb",
+    "data/raw/VIXCLS.csv": "7cfbdd416b37b45f1fb2ab7d476e9965aed3db8a402a258a56b207df73624702",
+    "data/raw/DCOILBRENTEU.csv": "f3ad22ec3aa8800fc5edfa638d364ae388a5612ed895d233f0b2af67c807a393",
+    "data/processed/01_brent_complete_case.csv": "a64a7a0fac6dba16d46f158804d365d6a585cdfe62c27b492d010bca5dabf3ae",
+    "data/raw/DCOILWTICO.csv": "d85c38f6f6e9078151ec4232b3c3653e8953bbd3b0506f72375e9912503d8295",
+    "data/processed/01_wti_robustness.csv": "42945aa7343808f27058637f1e7968ca2c717d99b13ea6fb26b91dfed36a5d2c",
+    "results/stage15/conditional_predictive_paths.csv": "12901925c784947fc9ef42367b7791d8cb447c6d2b60b0155278c30985ec6bd5",
+    "results/stage15/conditional_diagnostics.csv": "8b503b94d5ecbd79c2674ecdd1eb00768fd07e24a36b6a284ea72981c36cc7f5",
+    "results/stage15/garch_control_fit.csv": "1309045099a8662af3d8382ace9002c02bcf743c98fc4380a7b764fe0bb47f43",
+    "results/stage15/forecast_sensitivity.csv": "8b4d63fb73f03c842ad495814d0e1cccc89da809aa98f78efe3d3a2406bf8739",
+    "results/stage15/transition_effect_stability.csv": "cdeaf6bb4a2d3d826a9366ff8dc4789b3e16771dd7f1fde068a3ced8dec0960d",
+    "results/stage15/monte_carlo_estimation_summary.csv": "43980bb060d577931230a365adf684c12f5b77e55e67199176dd782b54d47d46",
+    "results/stage15/run_metadata.json": "2fad3f2e3fc16581f15a87f6d37dab262afbcadccff626691287cfeaf3d742ba",
+    "results/tables/05_forecasts.csv": "2c9d1f304713c5347975cac4dd81be39919e200fa10385607a233ff933be3a36",
+    "results/tables/05_fitted_parameters.csv": "415591d40a0bf696998691f6c98288b27a2b441b1b68f5b7a0306bf968917777",
+    "results/tables/05_performance.csv": "a07fbd03f5610adc6c4e4f95fad93ccc9c9b7abccf0c2ac8e0f4dc4eac1573d9",
+    "results/tables/05_paired_block_bootstrap.csv": "78f7aa9bb33ef74f0fb4ec4d42776c0cfb07e4973fc86f32f8ff564cc02e5446",
+    "results/tables/06_wti_forecasts.csv": "00b0bd8b9f36be7660160a09b4a9558e63fe33d8c7d3ad549788bfd03704bbbe",
+    "results/tables/06_brent_wti_model_comparison.csv": "501418ec003ac51f3486bfd5ce67b5fe3e584b83a359a69c5221fc0b15957dba",
+    "results/14_simulation/bias_rmse_400.csv": "2066adbdb006e218ddb0e9c32de8628ae3c6ba733c3524a0f515f7bc99bc465e",
+    "results/14_simulation/coverage_400.csv": "a220caa4f05c6fb5c36878d360d8afd31e0a80c4d1fda405eb69a0fccf5b5cd7",
+    "results/14c_heavy_tail/simulation_estimator_comparison.csv": "8fb0238a0cfe6b1c4dd4977dbcaa14a875324dcfe92ef35ac02a64fefc3716de",
+    "results/14c_heavy_tail/gaussian_vs_student_t.csv": "747c43684bab5c79a84d031b68772fd975c00163251732c1ec53ae7fbd5d4bd5"
+  },
+  "code_sha256": {
+    "bootstrap.py": "4ace8f99f41712d1fd67642da634590232a00a019ac3b814ffe10247f7406128",
+    "boundary_sensitivity.py": "03c5cdade2ffc2776acb0a1369eb2ec4b7efc12d09d36f516b02de90b6fa158e",
+    "compare.py": "0371afffc828293a525d8c76f8daf3bf7a8a67625c248183018c15a99673fa7e",
+    "estimate.py": "72141489b99754630e63c327ecac1b97e140a2fd1e7fccd822bdd20a91e942c8",
+    "model.py": "00c87d2883c370db0920f9fe7fecfb13a9c87b84ced79eb98321c7c70c587444",
+    "msgarch_reference.R": "cbf1b0bda53c5a84a7a67696ca06ef1baa9936a06f75355927cba7b294d1da75",
+    "recovery.py": "6f5f749d3063b50559490b3772ae19b655dc309e0a81a2b56b16c6f3a1f2f341",
+    "validate.py": "fb11a95a408a9433cfe58a21edee2ee5042bb2a420a9d1b78674f3bcea4f30a2",
+    "verify.py": "974dc20838e3f011a1e36929fbeb304d31039a5fc38d9dcd4473f5346203835c"
+  },
+  "configurations": {
+    "window_years": {
+      "primary": [
+        2000,
+        2015
+      ],
+      "short": [
+        2007,
+        2015
+      ],
+      "through2019": [
+        2000,
+        2019
+      ]
+    },
+    "estimation_seed": 161129,
+    "recovery_seed": 162600,
+    "parametric_bootstrap_seed": 166001,
+    "pilot_per_case": 4,
+    "target_valid_per_case": 199,
+    "maximum_attempts_per_case": 249,
+    "bootstrap_grid_starts": 4,
+    "base_grid_starts": 8,
+    "block_lengths": [
+      5,
+      10,
+      20
+    ],
+    "block_draws": 4000,
+    "probability_clip": 1e-12,
+    "optimizer": "L-BFGS-B analytic score",
+    "optimizer_settings": {
+      "maxiter": 700,
+      "ftol": 3e-12,
+      "gtol": 1e-07,
+      "maxls": 40,
+      "maxcor": 15
+    },
+    "projected_gradient_limit": 8e-05,
+    "boundary_tolerance": 2e-05,
+    "individual_persistence_cap": 0.9995,
+    "sensitivity_persistence_cap": 0.9999,
+    "gaussian_bounds": {
+      "MG0": [
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -10.0,
+          10.0
+        ],
+        [
+          -5.0,
+          6.0
+        ],
+        [
+          0.0,
+          0.9995
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -10.0,
+          10.0
+        ],
+        [
+          -5.0,
+          6.0
+        ],
+        [
+          0.0,
+          0.9995
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "MG4": [
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -8.0,
+          8.0
+        ],
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -8.0,
+          8.0
+        ],
+        [
+          -10.0,
+          10.0
+        ],
+        [
+          -5.0,
+          6.0
+        ],
+        [
+          0.0,
+          0.9995
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -10.0,
+          10.0
+        ],
+        [
+          -5.0,
+          6.0
+        ],
+        [
+          0.0,
+          0.9995
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "MG5": [
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -8.0,
+          8.0
+        ],
+        [
+          -8.0,
+          8.0
+        ],
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -8.0,
+          8.0
+        ],
+        [
+          -8.0,
+          8.0
+        ],
+        [
+          -10.0,
+          10.0
+        ],
+        [
+          -5.0,
+          6.0
+        ],
+        [
+          0.0,
+          0.9995
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -10.0,
+          10.0
+        ],
+        [
+          -5.0,
+          6.0
+        ],
+        [
+          0.0,
+          0.9995
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "student_t_df_bounds": [
+      2.1,
+      202
+    ],
+    "covariance_thresholds": {
+      "min_eigenvalue": 1e-06,
+      "max_condition": 10000000.0
+    }
+  },
+  "empirical_fit_counts": {
+    "valid_density_fit": 36
+  },
+  "bootstrap_attempt_counts": {
+    "pilot": [
+      {
+        "market": "Brent",
+        "family": "G",
+        "attempted": 4
+      },
+      {
+        "market": "Brent",
+        "family": "T",
+        "attempted": 4
+      },
+      {
+        "market": "WTI",
+        "family": "G",
+        "attempted": 4
+      },
+      {
+        "market": "WTI",
+        "family": "T",
+        "attempted": 4
+      }
+    ],
+    "main": [
+      {
+        "market": "Brent",
+        "family": "G",
+        "attempted": 208
+      },
+      {
+        "market": "Brent",
+        "family": "T",
+        "attempted": 208
+      },
+      {
+        "market": "WTI",
+        "family": "G",
+        "attempted": 208
+      },
+      {
+        "market": "WTI",
+        "family": "T",
+        "attempted": 208
+      }
+    ],
+    "effects": [
+      {
+        "market": "Brent",
+        "family": "G",
+        "attempted": 208
+      },
+      {
+        "market": "Brent",
+        "family": "T",
+        "attempted": 208
+      },
+      {
+        "market": "WTI",
+        "family": "G",
+        "attempted": 208
+      },
+      {
+        "market": "WTI",
+        "family": "T",
+        "attempted": 208
+      }
+    ]
+  },
+  "verification_counts": {
+    "PASS": 385,
+    "UNRESOLVED": 2
+  }
+}
