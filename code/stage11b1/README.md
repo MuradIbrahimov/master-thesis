@@ -2,7 +2,9 @@
 
 Inputs: archived Stage 11B data and forecasts, Brent/WTI processed returns, VIX, Stage 11A OVX, Python 3.12 with NumPy, pandas and SciPy, and public GDELT 2.0 Event/Mentions ZIP files. The saved manifest is `data/stage11b1/masterfilelist.txt`, tracked with Git LFS; its source is `https://data.gdeltproject.org/gdeltv2/masterfilelist.txt`. Use `git lfs pull` after cloning to restore the exact saved manifest. GDELT data are from [The GDELT Project](https://www.gdeltproject.org/).
 
-Run from repository root:
+Provision the authorized VIX and OVX snapshots before rebuilding the panels. [Data availability](../../DATA_AVAILABILITY.md)
+
+Run from the repository root.
 
 ```powershell
 python code/stage11b1/manifest_audit.py

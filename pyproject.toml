@@ -1,0 +1,16 @@
+[project]
+name = "crude-oil-volatility-regimes-reproduction"
+version = "0.1.0"
+description = "Computational evidence for the KTU master's thesis on crude oil volatility regimes"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{name = "Murad Ibrahimov"}]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+extend-exclude = ["*.ipynb", "archives"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E402"]

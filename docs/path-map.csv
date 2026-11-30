@@ -1,0 +1,47 @@
+old_path,disposition,destination,reason
+thesis/08_research_evidence_matrix.md,REFACTOR,thesis/08_research_evidence_matrix.md,Evidence and conclusions updated through Stage 16
+results/14_simulation/checkpoints_400/,CONSOLIDATE,archives/stage14-outer.zip,Original member paths restored by tools/research_artifacts.py
+results/14_simulation/bootstrap_extension_checkpoints/,CONSOLIDATE,archives/stage14-bootstrap.zip,Original member paths restored by tools/research_artifacts.py
+results/14c_heavy_tail/bootstrap_checkpoints/,CONSOLIDATE,archives/stage14c-bootstrap.zip,Original member paths restored by tools/research_artifacts.py
+results/14c_heavy_tail/simulation_checkpoints/,CONSOLIDATE,archives/stage14c-simulation.zip,Original member paths restored by tools/research_artifacts.py
+results/stage16/bootstrap_checkpoints/,CONSOLIDATE,archives/stage16-bootstrap.zip,Original member paths restored by tools/research_artifacts.py
+results/stage16/checkpoints/,CONSOLIDATE,archives/stage16-fits.zip,Original member paths restored by tools/research_artifacts.py
+code/stage11a_ovx/make_review_bundle.py,ARCHIVE,archival/research-baseline-73fac0e:code/stage11a_ovx/make_review_bundle.py,Historical temporary bundle tool with standalone numerical verification retained
+code/stage11b1/package_review.py,ARCHIVE,archival/research-baseline-73fac0e:code/stage11b1/package_review.py,Historical temporary bundle tool with standalone numerical verification retained
+code/stage11b1/verify_review_bundle.py,ARCHIVE,archival/research-baseline-73fac0e:code/stage11b1/verify_review_bundle.py,Historical temporary bundle tool with standalone numerical verification retained
+code/stage12/package_review.py,ARCHIVE,archival/research-baseline-73fac0e:code/stage12/package_review.py,Historical temporary bundle tool with standalone numerical verification retained
+code/stage12/verify_review_bundle.py,ARCHIVE,archival/research-baseline-73fac0e:code/stage12/verify_review_bundle.py,Historical temporary bundle tool with standalone numerical verification retained
+code/stage13/package_review.py,ARCHIVE,archival/research-baseline-73fac0e:code/stage13/package_review.py,Historical temporary bundle tool with standalone numerical verification retained
+code/stage14/package_review.py,ARCHIVE,archival/research-baseline-73fac0e:code/stage14/package_review.py,Historical temporary bundle tool with standalone numerical verification retained
+code/stage14/package_review400.py,ARCHIVE,archival/research-baseline-73fac0e:code/stage14/package_review400.py,Historical temporary bundle tool with standalone numerical verification retained
+code/stage14c/package.py,REFACTOR,code/stage14c/record_run.py,Run metadata retained and redundant review packaging archived
+data/raw/VIXCLS.csv,ARCHIVE,archival/research-baseline-73fac0e:data/raw/VIXCLS.csv,Authorized external snapshot provisioned at original path
+data/stage12/XLE_yahoo_chart.json,ARCHIVE,archival/research-baseline-73fac0e:data/stage12/XLE_yahoo_chart.json,Authorized external snapshot provisioned at original path
+data/stage12/xle_adjusted_prices.csv,ARCHIVE,archival/research-baseline-73fac0e:data/stage12/xle_adjusted_prices.csv,Authorized external snapshot provisioned at original path
+data/stage12/xle_price_return_audit.csv,ARCHIVE,archival/research-baseline-73fac0e:data/stage12/xle_price_return_audit.csv,Authorized external snapshot provisioned at original path
+data/stage13/OPECshocks_shared_Jun23.xlsx,ARCHIVE,archival/research-baseline-73fac0e:data/stage13/OPECshocks_shared_Jun23.xlsx,Authorized external snapshot provisioned at original path
+data/stage13/OPECshocks_shared_Jun25.xlsx,ARCHIVE,archival/research-baseline-73fac0e:data/stage13/OPECshocks_shared_Jun25.xlsx,Authorized external snapshot provisioned at original path
+literature/.gitkeep,REMOVE,archival/research-baseline-73fac0e:literature/.gitkeep,Empty directory placeholder without a research dependency
+results/14_simulation/pilot_memory_snapshot.csv,ARCHIVE,archival/research-baseline-73fac0e:results/14_simulation/pilot_memory_snapshot.csv,Memory diagnostic with workstation paths and no numerical consumer
+results/14_simulation/pre_resume_misspecification_results.csv,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/14_simulation/pre_resume_pilot_runtime.csv,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/14_simulation/pre_resume_power_results.csv,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/14_simulation/pre_resume_rejection_rates.csv,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/14_simulation/pre_resume_run_metadata.json,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/14_simulation/pre_resume_sensitivity_results.csv,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/14_simulation/pre_resume_transition_effect_bias.csv,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/14_simulation/pre_resume_verification_results.csv,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/stage11a_ovx/11a_fit_attempts_in_progress.csv,ARCHIVE,archives/superseded-run-snapshots.zip,Superseded run or partial ledger retained byte-for-byte
+results/stage11a_ovx/11a_ovx_fred_download.csv,ARCHIVE,archival/research-baseline-73fac0e:results/stage11a_ovx/11a_ovx_fred_download.csv,Authorized external snapshot provisioned at original path
+thesis/00_prompt_history.md,ARCHIVE,archival/research-baseline-73fac0e:thesis/00_prompt_history.md,Superseded draft or research-assistance source kept as historical record
+thesis/08_data_and_methodology.md,ARCHIVE,archival/research-baseline-73fac0e:thesis/08_data_and_methodology.md,Superseded draft or research-assistance source kept as historical record
+thesis/08_discussion.md,ARCHIVE,archival/research-baseline-73fac0e:thesis/08_discussion.md,Superseded draft or research-assistance source kept as historical record
+thesis/08_empirical_results.md,ARCHIVE,archival/research-baseline-73fac0e:thesis/08_empirical_results.md,Superseded draft or research-assistance source kept as historical record
+thesis/08_review_items.md,ARCHIVE,archival/research-baseline-73fac0e:thesis/08_review_items.md,Superseded draft or research-assistance source kept as historical record
+data/stage11b/brent_stress_targets.csv,KEEP,data/stage11b/brent_stress_targets.csv,Stage-specific dependency or manuscript format
+data/stage11b/wti_stress_targets.csv,KEEP,data/stage11b/wti_stress_targets.csv,Stage-specific dependency or manuscript format
+data/stage11b1/brent_stress_targets.csv,KEEP,data/stage11b1/brent_stress_targets.csv,Stage-specific dependency or manuscript format
+data/stage11b1/wti_stress_targets.csv,KEEP,data/stage11b1/wti_stress_targets.csv,Stage-specific dependency or manuscript format
+results/stage16/forecast_paths.csv,KEEP,results/stage16/forecast_paths.csv,Stage-specific dependency or manuscript format
+results/stage16/benchmark_forecast_paths.csv,KEEP,results/stage16/benchmark_forecast_paths.csv,Stage-specific dependency or manuscript format
+results/figures/stage16/docs_ready/,KEEP,results/figures/stage16/docs_ready/,Stage-specific dependency or manuscript format

@@ -1,0 +1,59 @@
+{
+  "baseline_commit": "73fac0e3bbb8e0417d6cafad888d315b72ca53d3",
+  "branch": "publication-cleanup",
+  "measurement": "Sum across tracked paths, excluding Git history and local generated files. Git LFS payload measurement replaces each pointer with its full object.",
+  "lfs_objects": 52,
+  "before": {
+    "files": 6193,
+    "git_blob_bytes": 306034477,
+    "bytes_with_lfs": 1362711412,
+    "files_by_root": {
+      ".gitattributes": 1,
+      ".gitignore": 1,
+      "README.md": 1,
+      "code": 100,
+      "data": 136,
+      "literature": 1,
+      "notebooks": 8,
+      "reports": 5,
+      "results": 5933,
+      "thesis": 7
+    }
+  },
+  "after": {
+    "files": 910,
+    "git_blob_bytes": 292006763,
+    "bytes_with_lfs": 1348683698,
+    "files_by_root": {
+      ".gitattributes": 1,
+      ".github": 1,
+      ".gitignore": 1,
+      "CITATION.cff": 1,
+      "DATA_AVAILABILITY.md": 1,
+      "LICENSING.md": 1,
+      "README.md": 1,
+      "REPRODUCIBILITY.md": 1,
+      "archives": 7,
+      "code": 93,
+      "data": 130,
+      "docs": 13,
+      "notebooks": 8,
+      "pyproject.toml": 1,
+      "reports": 5,
+      "requirements.txt": 1,
+      "results": 637,
+      "thesis": 2,
+      "tools": 5
+    }
+  },
+  "delta": {
+    "files": -5283,
+    "git_blob_bytes": -14027714,
+    "bytes_with_lfs": -14027714
+  },
+  "checkpoint_archives": {
+    "files": 5285,
+    "original_checkout_bytes": 20743855,
+    "zip_bytes": 6477431
+  }
+}

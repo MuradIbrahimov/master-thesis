@@ -1,4 +1,5 @@
 """Score matched Stage 11B.1 predictions and paired block uncertainty."""
+
 from __future__ import annotations
 
 import sys
@@ -23,8 +24,14 @@ def main():
         thresholds[key] = f1_threshold(g)
     rows, pairrows, individual = [], [], []
     for (oil, split), block in p.groupby(["oil", "split"]):
-        pivot = block.pivot(index="forecast_date", columns="model", values="probability")
-        y = block.loc[block.model.eq("B1")].sort_values("forecast_date").stress_5obs.to_numpy(int)
+        pivot = block.pivot(
+            index="forecast_date", columns="model", values="probability"
+        )
+        y = (
+            block.loc[block.model.eq("B1")]
+            .sort_values("forecast_date")
+            .stress_5obs.to_numpy(int)
+        )
         loss = {}
         for model in MODELS:
             part = block.loc[block.model.eq(model)].sort_values("forecast_date")
@@ -36,23 +43,59 @@ def main():
             intercept, slope, status = calibration(y, pp)
             t = thresholds[oil, model]
             decision = pp >= t
-            rows.append(dict(oil=oil, split=split, model=model, n=len(y), stress_events=int(y.sum()),
-                prevalence=float(y.mean()), brier=float(brier.mean()), log_loss=float(logloss.mean()),
-                roc_auc=roc, pr_auc=pr, average_precision=ap,
-                calibration_intercept=intercept, calibration_slope=slope, calibration_status=status,
-                validation_selected_threshold=t, false_positives=int(np.sum(decision & (y==0))),
-                false_negatives=int(np.sum(~decision & (y==1)))))
-            individual.append(part[["oil", "split", "model", "forecast_date"]].assign(
-                brier_loss=brier, binary_log_loss=logloss))
+            rows.append(
+                dict(
+                    oil=oil,
+                    split=split,
+                    model=model,
+                    n=len(y),
+                    stress_events=int(y.sum()),
+                    prevalence=float(y.mean()),
+                    brier=float(brier.mean()),
+                    log_loss=float(logloss.mean()),
+                    roc_auc=roc,
+                    pr_auc=pr,
+                    average_precision=ap,
+                    calibration_intercept=intercept,
+                    calibration_slope=slope,
+                    calibration_status=status,
+                    validation_selected_threshold=t,
+                    false_positives=int(np.sum(decision & (y == 0))),
+                    false_negatives=int(np.sum(~decision & (y == 1))),
+                )
+            )
+            individual.append(
+                part[["oil", "split", "model", "forecast_date"]].assign(
+                    brier_loss=brier, binary_log_loss=logloss
+                )
+            )
         for metric_id, metric in enumerate(("brier", "log_loss")):
             for length in (10, 20):
-                pairrows.append(paired(loss["N1"][metric_id], loss["B1"][metric_id], oil,
-                    split, "N1", "B1", metric, length))
+                pairrows.append(
+                    paired(
+                        loss["N1"][metric_id],
+                        loss["B1"][metric_id],
+                        oil,
+                        split,
+                        "N1",
+                        "B1",
+                        metric,
+                        length,
+                    )
+                )
     result = pd.DataFrame(rows)
     result.to_csv(OUT / "model_performance.csv", index=False, float_format="%.12g")
-    pd.DataFrame(pairrows).to_csv(OUT / "paired_comparisons.csv", index=False, float_format="%.12g")
-    pd.concat(individual, ignore_index=True).to_csv(OUT / "individual_losses.csv", index=False, float_format="%.12g")
-    print(result[["oil","split","model","n","stress_events","brier","log_loss"]].to_string(index=False))
+    pd.DataFrame(pairrows).to_csv(
+        OUT / "paired_comparisons.csv", index=False, float_format="%.12g"
+    )
+    pd.concat(individual, ignore_index=True).to_csv(
+        OUT / "individual_losses.csv", index=False, float_format="%.12g"
+    )
+    print(
+        result[
+            ["oil", "split", "model", "n", "stress_events", "brier", "log_loss"]
+        ].to_string(index=False)
+    )
 
 
 if __name__ == "__main__":

@@ -1,5 +1,0 @@
-dgp,meaning,bootstrap_rejection_rate_pilot,bootstrap_complete,chi2_reference_rate,mean_lr,outer_valid
-B,Gaussian emission misspecification,,0,0.166666666667,3.7050723805,30
-B8,Gaussian emission misspecification,,0,0.133333333333,3.209033671,30
-C,misspecified Markov fit,,0,0.2,3.92998106636,30
-E,Gaussian emission misspecification,,0,0.1,3.59722789166,30

@@ -1,0 +1,31 @@
+name: Research smoke checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.10"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pip check
+      - run: python -m compileall -q code tools
+      - run: python -m ruff check --select E9,F63,F7,F82 code tools
+      - run: python tools/check_headlines.py
+      - run: python tools/research_artifacts.py verify stage14-outer stage14-bootstrap stage14c-bootstrap stage14c-simulation stage16-bootstrap stage16-fits superseded-run-snapshots
+      - run: python tools/reproduce.py smoke
