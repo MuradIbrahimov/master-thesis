@@ -387,7 +387,7 @@ def main() -> None:
     parser.add_argument("--workers", type=int, default=min(4, os.cpu_count() or 1))
     parser.add_argument("--stage", choices=list(SUPPLEMENTARY), action="append")
     args = parser.parse_args()
-    if not 1 <= args.workers <= (61 if os.name == "nt" else 1024):
+    if args.workers < 1 or (os.name == "nt" and args.workers > 61):
         parser.error("Choose a positive worker count supported by ProcessPoolExecutor")
     if args.mode in {"estimate", "monte-carlo", "full"}:
         rscript = shutil.which(args.rscript or "Rscript")

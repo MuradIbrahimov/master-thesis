@@ -22,8 +22,8 @@
   },
   "after": {
     "files": 910,
-    "git_blob_bytes": 292006763,
-    "bytes_with_lfs": 1348683698,
+    "git_blob_bytes": 292007070,
+    "bytes_with_lfs": 1348684005,
     "files_by_root": {
       ".gitattributes": 1,
       ".github": 1,
@@ -48,8 +48,8 @@
   },
   "delta": {
     "files": -5283,
-    "git_blob_bytes": -14027714,
-    "bytes_with_lfs": -14027714
+    "git_blob_bytes": -14027407,
+    "bytes_with_lfs": -14027407
   },
   "checkpoint_archives": {
     "files": 5285,
