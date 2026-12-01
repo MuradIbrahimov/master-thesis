@@ -1,3 +1,4 @@
 *.csv.gz filter=lfs diff=lfs merge=lfs -text
 data/stage11b1/masterfilelist.txt filter=lfs diff=lfs merge=lfs -text
 data/stage11b/pilot_raw/*.zip filter=lfs diff=lfs merge=lfs -text
+archives/*.zip -text

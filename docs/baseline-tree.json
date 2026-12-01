@@ -1,0 +1,29 @@
+{
+  "commit": "73fac0e3bbb8e0417d6cafad888d315b72ca53d3",
+  "tracked_files": 6193,
+  "git_blob_bytes": 306034477,
+  "files_by_root": {
+    ".gitattributes": 1,
+    ".gitignore": 1,
+    "README.md": 1,
+    "code": 100,
+    "data": 136,
+    "literature": 1,
+    "notebooks": 8,
+    "reports": 5,
+    "results": 5933,
+    "thesis": 7
+  },
+  "git_bytes_by_root": {
+    ".gitattributes": 181,
+    ".gitignore": 585,
+    "README.md": 1913,
+    "code": 987710,
+    "data": 44953009,
+    "literature": 1,
+    "notebooks": 4172524,
+    "reports": 43144,
+    "results": 255731345,
+    "thesis": 144065
+  }
+}

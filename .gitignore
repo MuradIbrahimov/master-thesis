@@ -3,6 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 .venv/
+.venv-*/
 .env
 Thumbs.db
 .DS_Store
@@ -22,3 +23,22 @@ results/**/stage*_review_bundle.zip
 results/**/12_stage12_review.zip
 results/**/13_stage13_review.zip
 results/**/14*_review.zip
+
+# Materialized archives, local verification products, and authorized snapshots.
+results/14_simulation/checkpoints_400/
+results/14_simulation/bootstrap_extension_checkpoints/
+results/14_simulation/bootstrap_extension_draws.csv
+results/14_simulation/bootstrap_extension_results.csv
+results/14_simulation/pre_resume_*
+results/14c_heavy_tail/bootstrap_checkpoints/
+results/14c_heavy_tail/simulation_checkpoints/
+results/stage16/bootstrap_checkpoints/
+results/stage16/checkpoints/
+results/stage11a_ovx/11a_fit_attempts_in_progress.csv
+results/stage11a_ovx/11a_ovx_fred_download.csv
+data/raw/VIXCLS.csv
+data/stage12/XLE_yahoo_chart.json
+data/stage12/xle_adjusted_prices.csv
+data/stage12/xle_price_return_audit.csv
+data/stage13/OPECshocks_shared_Jun23.xlsx
+data/stage13/OPECshocks_shared_Jun25.xlsx

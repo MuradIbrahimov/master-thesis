@@ -7,6 +7,8 @@
 - Public GDELT 2.0 Event and Mentions ZIP files at `https://data.gdeltproject.org/gdeltv2/`; CAMEO lookup at `data/stage11b/CAMEO.eventcodes.txt`.
 - Free disk space for the selected four-window-per-day archive extract.
 
+Fetch the pinned GDELT artifacts with `git lfs pull` and provision the authorized VIX and OVX snapshots before rebuilding the panels. [Data availability](../../DATA_AVAILABILITY.md)
+
 ## Commands
 
 Run from the repository root:

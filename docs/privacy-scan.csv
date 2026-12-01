@@ -1,0 +1,5 @@
+path,local_path_pattern_matches,credential_pattern_matches
+notebooks/03_baseline_models.ipynb,0,1
+notebooks/05_forecast_evaluation.ipynb,0,29
+results/11b1/classification_annotation.csv,0,4
+results/14_simulation/pilot_memory_snapshot.csv,18,0

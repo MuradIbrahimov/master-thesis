@@ -4,6 +4,7 @@ The full mode samples four fixed 15-minute windows per UTC day (00, 06,
 12, 18), not the complete 96-window daily stream. Counts must retain the
 ``sampled`` qualifier. No paid query service is used.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -25,28 +26,58 @@ DATA = ROOT / "data/stage11b"
 BASE = "https://data.gdeltproject.org/gdeltv2/"
 SLOTS = (0, 6, 12, 18)
 PILOT_DAYS = ("2015-02-19", "2019-01-02", "2020-04-20", "2022-02-24", "2026-10-20")
-EVENT_COLUMNS = ("event_id", "day_reported", "date_added_utc", "event_code",
-                 "event_root", "quad_class", "actor1_name", "actor2_name",
-                 "actor1_country", "actor2_country", "action_country",
-                 "action_name", "avg_tone", "num_mentions_initial", "source_url",
-                 "first_window_mention_count", "first_window_unique_documents",
-                 "first_window_avg_mention_tone", "file_timestamp_utc")
-FILE_COLUMNS = ("file_timestamp_utc", "event_url", "mention_url", "event_zip_bytes",
-                "mention_zip_bytes", "event_sha256", "mention_sha256", "all_event_rows",
-                "conflict_event_rows", "mention_rows", "unique_mention_documents",
-                "unique_mention_domains", "status", "error", "retrieved_utc")
+EVENT_COLUMNS = (
+    "event_id",
+    "day_reported",
+    "date_added_utc",
+    "event_code",
+    "event_root",
+    "quad_class",
+    "actor1_name",
+    "actor2_name",
+    "actor1_country",
+    "actor2_country",
+    "action_country",
+    "action_name",
+    "avg_tone",
+    "num_mentions_initial",
+    "source_url",
+    "first_window_mention_count",
+    "first_window_unique_documents",
+    "first_window_avg_mention_tone",
+    "file_timestamp_utc",
+)
+FILE_COLUMNS = (
+    "file_timestamp_utc",
+    "event_url",
+    "mention_url",
+    "event_zip_bytes",
+    "mention_zip_bytes",
+    "event_sha256",
+    "mention_sha256",
+    "all_event_rows",
+    "conflict_event_rows",
+    "mention_rows",
+    "unique_mention_documents",
+    "unique_mention_domains",
+    "status",
+    "error",
+    "retrieved_utc",
+)
 
 
 def fetch(url: str, attempts: int = 3) -> bytes:
     last = None
     for i in range(attempts):
         try:
-            request = urllib.request.Request(url, headers={"User-Agent": "KTU-Thesis-Stage11B/1.0"})
+            request = urllib.request.Request(
+                url, headers={"User-Agent": "KTU-Thesis-Stage11B/1.0"}
+            )
             with urllib.request.urlopen(request, timeout=35) as response:
                 return response.read()
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             last = exc
-            time.sleep(min(2 ** i, 4))
+            time.sleep(min(2**i, 4))
     raise RuntimeError(f"{url}: {last!r}")
 
 
@@ -92,7 +123,8 @@ def one(timestamp: str, keep_raw: bool = False):
             rec[0] += 1
             rec[1].add(identifier)
             try:
-                rec[2] += float(row[13]); rec[3] += 1
+                rec[2] += float(row[13])
+                rec[3] += 1
             except ValueError:
                 pass
         selected = []
@@ -105,27 +137,83 @@ def one(timestamp: str, keep_raw: bool = False):
             if row[29] not in ("3", "4"):
                 continue
             m = mentions.get(row[0], [0, set(), 0.0, 0])
-            selected.append((row[0], row[1], row[59], row[26], row[28], row[29],
-                             row[6], row[16], row[7], row[17], row[53], row[52],
-                             row[34], row[31], row[60], m[0], len(m[1]),
-                             m[2] / m[3] if m[3] else "", timestamp))
-        manifest = (timestamp, urls[0], urls[1], len(event_blob), len(mention_blob),
-                    hashlib.sha256(event_blob).hexdigest(), hashlib.sha256(mention_blob).hexdigest(),
-                    all_rows, len(selected), mention_rows, len(docs), len(domains),
-                    "ok", "", datetime.now(timezone.utc).isoformat())
+            selected.append(
+                (
+                    row[0],
+                    row[1],
+                    row[59],
+                    row[26],
+                    row[28],
+                    row[29],
+                    row[6],
+                    row[16],
+                    row[7],
+                    row[17],
+                    row[53],
+                    row[52],
+                    row[34],
+                    row[31],
+                    row[60],
+                    m[0],
+                    len(m[1]),
+                    m[2] / m[3] if m[3] else "",
+                    timestamp,
+                )
+            )
+        manifest = (
+            timestamp,
+            urls[0],
+            urls[1],
+            len(event_blob),
+            len(mention_blob),
+            hashlib.sha256(event_blob).hexdigest(),
+            hashlib.sha256(mention_blob).hexdigest(),
+            all_rows,
+            len(selected),
+            mention_rows,
+            len(docs),
+            len(domains),
+            "ok",
+            "",
+            datetime.now(timezone.utc).isoformat(),
+        )
         return manifest, selected
     except Exception as exc:
-        return ((timestamp, urls[0], urls[1], "", "", "", "", "", "", "", "", "",
-                 "failed", repr(exc), datetime.now(timezone.utc).isoformat()), [])
+        return (
+            (
+                timestamp,
+                urls[0],
+                urls[1],
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "failed",
+                repr(exc),
+                datetime.now(timezone.utc).isoformat(),
+            ),
+            [],
+        )
 
 
 def timestamps(year: int, pilot: bool):
     if pilot:
-        days = [datetime.strptime(x, "%Y-%m-%d").date() for x in PILOT_DAYS if x[:4] == str(year)]
+        days = [
+            datetime.strptime(x, "%Y-%m-%d").date()
+            for x in PILOT_DAYS
+            if x[:4] == str(year)
+        ]
     else:
         start = max(datetime(year, 1, 1).date(), datetime(2015, 2, 19).date())
         end = min(datetime(year, 12, 31).date(), datetime(2026, 10, 26).date())
-        days = [start + timedelta(days=i) for i in range(max(0, (end - start).days + 1))]
+        days = [
+            start + timedelta(days=i) for i in range(max(0, (end - start).days + 1))
+        ]
     for day in days:
         hours = (12,) if pilot and year == 2015 else ((0, 12) if pilot else SLOTS)
         for hour in hours:
@@ -145,26 +233,39 @@ def run(pilot: bool, workers: int):
             print(f"{year}: existing complete-year checkpoint", flush=True)
             continue
         import gzip
+
         event_tmp = event_path.with_suffix(".tmp")
         manifest_tmp = manifest_path.with_suffix(".tmp")
-        with gzip.open(event_tmp, "wt", encoding="utf-8", newline="") as event_file, \
-             manifest_tmp.open("w", encoding="utf-8", newline="") as manifest_file:
-            ew = csv.writer(event_file); ew.writerow(EVENT_COLUMNS)
-            mw = csv.writer(manifest_file); mw.writerow(FILE_COLUMNS)
+        with (
+            gzip.open(event_tmp, "wt", encoding="utf-8", newline="") as event_file,
+            manifest_tmp.open("w", encoding="utf-8", newline="") as manifest_file,
+        ):
+            ew = csv.writer(event_file)
+            ew.writerow(EVENT_COLUMNS)
+            mw = csv.writer(manifest_file)
+            mw.writerow(FILE_COLUMNS)
             with ThreadPoolExecutor(max_workers=workers) as pool:
                 # Work is bounded to one calendar year; record the outcome of every selected file.
-                for i, (meta, rows) in enumerate(pool.map(lambda ts: one(ts, pilot), candidates), start=1):
-                    mw.writerow(meta); ew.writerows(rows)
+                for i, (meta, rows) in enumerate(
+                    pool.map(lambda ts: one(ts, pilot), candidates), start=1
+                ):
+                    mw.writerow(meta)
+                    ew.writerows(rows)
                     if i % 80 == 0 or i == len(candidates):
                         print(f"{year}: {i}/{len(candidates)} windows", flush=True)
         event_tmp.replace(event_path)
         manifest_tmp.replace(manifest_path)
-    summary = {"mode": "pilot" if pilot else "four_fixed_windows_per_utc_day",
-               "slots_utc": [12] if pilot else list(SLOTS),
-               "fraction_of_15_minute_windows": None if pilot else 4 / 96,
-               "source": BASE, "codebook": "https://data.gdeltproject.org/documentation/GDELT-Event_Codebook-V2.0.pdf",
-               "retrieved_utc": datetime.now(timezone.utc).isoformat()}
-    (out / "acquisition_metadata.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    summary = {
+        "mode": "pilot" if pilot else "four_fixed_windows_per_utc_day",
+        "slots_utc": [12] if pilot else list(SLOTS),
+        "fraction_of_15_minute_windows": None if pilot else 4 / 96,
+        "source": BASE,
+        "codebook": "https://data.gdeltproject.org/documentation/GDELT-Event_Codebook-V2.0.pdf",
+        "retrieved_utc": datetime.now(timezone.utc).isoformat(),
+    }
+    (out / "acquisition_metadata.json").write_text(
+        json.dumps(summary, indent=2), encoding="utf-8"
+    )
 
 
 if __name__ == "__main__":

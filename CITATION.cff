@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research, cite the thesis and identify the repository commit used."
+type: software
+title: "Crude Oil Volatility Regimes and Time-Varying Transition Probabilities: The Predictive Roles of Geopolitical Risk and Financial-Market Uncertainty"
+authors:
+  - family-names: Ibrahimov
+    given-names: Murad
+    affiliation: Kaunas University of Technology
+repository-code: "https://github.com/MuradIbrahimov/master-thesis"
+preferred-citation:
+  type: thesis
+  title: "Crude Oil Volatility Regimes and Time-Varying Transition Probabilities: The Predictive Roles of Geopolitical Risk and Financial-Market Uncertainty"
+  authors:
+    - family-names: Ibrahimov
+      given-names: Murad
+  institution:
+    name: Kaunas University of Technology
+  thesis-type: Master's thesis
