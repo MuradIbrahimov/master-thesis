@@ -9,15 +9,23 @@ rows <- lapply(split(input, input$family), function(fixture) {
   if (model == "std") {
     par <- c(par[1:3], 7, par[4:6], 7, par[7:8])
   }
-  spec <- CreateSpec(variance.spec = list(model = rep("sGARCH", 2)),
-                     distribution.spec = list(distribution = rep(model, 2)))
+  spec <- CreateSpec(
+    variance.spec = list(model = rep("sGARCH", 2)),
+    distribution.spec = list(distribution = rep(model, 2))
+  )
   par <- setNames(par, spec$label)
   ll <- MSGARCH:::Kernel(spec, par, fixture$return_pct, do.prior = FALSE)
   state <- State(spec, par = par, data = fixture$return_pct)
-  data.frame(family = model, index = seq_len(nrow(fixture)),
-             ll = ll, p01 = TransMat(spec, par)[1, 2],
-             p10 = TransMat(spec, par)[2, 1], predicted_high = state$PredProb[seq_len(nrow(fixture)), 1, 2],
-             filtered_high = state$FiltProb[, 1, 2], package = as.character(packageVersion("MSGARCH")),
-             r_version = as.character(getRversion()))
+  data.frame(
+    family = model,
+    index = seq_len(nrow(fixture)),
+    ll = ll,
+    p01 = TransMat(spec, par)[1, 2],
+    p10 = TransMat(spec, par)[2, 1],
+    predicted_high = state$PredProb[seq_len(nrow(fixture)), 1, 2],
+    filtered_high = state$FiltProb[, 1, 2],
+    package = as.character(packageVersion("MSGARCH")),
+    r_version = as.character(getRversion())
+  )
 })
 write.csv(do.call(rbind, rows), args[2], row.names = FALSE)

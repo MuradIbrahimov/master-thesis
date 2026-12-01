@@ -1,8 +1,6 @@
-"""Bounded, systematic GDELT 2.0 Event/Mentions archive extraction.
+"""Sample GDELT 2.0 Events and Mentions in four 15-minute windows per UTC day.
 
-The full mode samples four fixed 15-minute windows per UTC day (00, 06,
-12, 18), not the complete 96-window daily stream. Counts must retain the
-``sampled`` qualifier. No paid query service is used.
+Full mode uses the windows starting at 00:00, 06:00, 12:00 and 18:00 UTC.
 """
 
 from __future__ import annotations

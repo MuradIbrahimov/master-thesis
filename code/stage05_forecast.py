@@ -1,8 +1,4 @@
-"""Stage 05: fixed-parameter, sequential one-step Brent forecast experiment.
-
-Run from the project root. The accompanying notebook calls ``run()`` and
-displays the saved diagnostics. All returns are percentage points.
-"""
+"""Forecast Brent one step ahead with fixed parameters and percentage returns."""
 
 from __future__ import annotations
 

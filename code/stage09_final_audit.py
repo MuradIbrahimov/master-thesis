@@ -1,8 +1,4 @@
-"""Stage 09: independent checks and bounded validation-only sensitivities.
-
-Run via notebooks/09_final_econometric_audit.ipynb. Existing outputs are read-only.
-New outputs have the 09_ prefix. Returns are in percentage points.
-"""
+"""Check archived fits and validation sensitivities using percentage returns."""
 
 from __future__ import annotations
 
@@ -753,10 +749,9 @@ def _effect_from_result(res, est, predictor, transition):
 
 
 def parametric_bootstraps(train, columns, fits, original_effects, original_lr):
-    """Re-estimate both nested models under M4 and M5 under M5 simulations.
+    """Refit both models under M4 and M5 alone under M5, with fixed predictors.
 
-    Conditions on historical predictor paths. Optimization failures are separate
-    from null-tail evidence. Intervals are percentile, not bias corrected.
+    Track failures separately from LR exceedances. Use percentile intervals.
     """
     n = len(train)
     rng = np.random.default_rng(AUDIT_SEED)

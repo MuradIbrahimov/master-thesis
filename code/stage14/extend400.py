@@ -1,8 +1,6 @@
-"""Stage 14B exploratory 400-replication effect/coverage extension.
+"""Extend the inspected Stage 14 pilot to 400 replications.
 
-The Stage 14 pilot was inspected before this extension. Pilot fits are imported
-from immutable ledgers; only replication IDs 30..399 are simulated and fitted.
-Each new replication has one atomic JSON checkpoint, enabling exact resumption.
+Reuse pilot fits and checkpoint each new replication, IDs 30 through 399.
 """
 
 from __future__ import annotations

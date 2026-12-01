@@ -170,7 +170,6 @@ def build_panel(oil, news_extra_delay=0):
     panel["exclusion_reason"] = np.where(
         eligible, "", "missing_or_stale_predictor_or_oil_history"
     )
-    # Explicitly check physical and information-set ordering before any fit.
     good = panel.loc[eligible]
     assert (good.forecast_cutoff_utc < good.target_window_start_utc).all()
     assert (good.news_available_assumed_utc <= good.forecast_cutoff_utc).all()

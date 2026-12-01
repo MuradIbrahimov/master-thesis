@@ -34,10 +34,7 @@ CONTROLLED_INPUTS = {
     "data/stage13/OPECshocks_shared_Jun25.xlsx",
     "results/stage11a_ovx/11a_ovx_fred_download.csv",
 }
-BASELINE_ONLY = {
-    "results/14_simulation/pilot_memory_snapshot.csv",
-    "results/independent_econometric_audit.md",
-}
+BASELINE_ONLY = {"results/14_simulation/pilot_memory_snapshot.csv"}
 
 
 def git(source: Path, *args: str) -> bytes:
@@ -53,6 +50,10 @@ def storage(path: str) -> str:
         return "controlled-input"
     if path in BASELINE_ONLY:
         return "archival-ref"
+    if path.startswith("notebooks/") and path.endswith(".ipynb"):
+        return "notebook"
+    if path.startswith("results/") and path.endswith(".md"):
+        return "git-history"
     for group, prefix in CHECKPOINTS.items():
         if path.startswith(prefix):
             return zip_name(group)

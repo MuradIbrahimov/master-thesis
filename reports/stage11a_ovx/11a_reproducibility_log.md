@@ -1,10 +1,6 @@
 # Stage 11A reproducibility and audit log
 
-## Boundary
-
-Baseline Git commit: `b2addcd63fa353052ceaac71f93e6fd983ffbbdf`. The new work is confined to `code/stage11a_ovx/`, `results/stage11a_ovx/` and `reports/stage11a_ovx/`. No old file or thesis Google Doc is intentionally written. The original-file SHA-256 ledger is `results/stage11a_ovx/11a_original_input_hashes.csv`; the independent verifier compares it against the current files. No commit or GitHub push is part of this stage.
-
-The Stage 10 expanded M4-null result was located at `results/10_statistical_strengthening/10_lr_bootstrap_summary.csv` and checked against its 2,000-replication ledger: 45 exceedances, add-one p = 46/2001 = 0.02299. This is a source-file check, not a new Stage 10 stochastic reproduction. Stage 11A does not replace that historical result.
+The Stage 11A baseline is `b2addcd63fa353052ceaac71f93e6fd983ffbbdf`. The verifier checks the original input hashes and separately checks the Stage 10 LR ledger (45 exceedances in 2,000 draws, add-one p = 46/2001). [Original input hashes](../../results/stage11a_ovx/11a_original_input_hashes.csv) · [Stage 10 LR summary](../../results/10_statistical_strengthening/10_lr_bootstrap_summary.csv)
 
 ## Sources and pinning
 
