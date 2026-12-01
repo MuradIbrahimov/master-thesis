@@ -1,8 +1,6 @@
-"""Conditional parametric nested-LR bootstrap for the pinned Stage 11A sample.
+"""Resume the Stage 11A conditional parametric LR bootstrap.
 
-The observed exogenous path is fixed. Each simulated return path is refit with
-two starts per model; every attempt, warning and elapsed time is saved. This
-program can resume a partially completed replication ledger.
+Fix the predictor path and use two starts per model per simulated return path.
 """
 
 from __future__ import annotations

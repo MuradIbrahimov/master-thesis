@@ -99,7 +99,11 @@ def prepare(work: Path, mode: str, inputs: Path | None) -> None:
     simulation = mode in {"monte-carlo", "full"}
     estimation = mode in {"estimate", "full"}
     manifest = rows(MANIFEST)
-    excluded = {entry["path"] for entry in manifest if entry["storage"] != "tree"}
+    excluded = {
+        entry["path"]
+        for entry in manifest
+        if entry["storage"] not in {"tree", "notebook", "git-history"}
+    }
     checkpoint_dirs = {prefix.rstrip("/") for prefix in CHECKPOINTS.values()}
     tracked = None
     if (ROOT / ".git").exists():

@@ -1,9 +1,6 @@
-"""Read-only, independent arithmetic verification of the thesis research.
+"""Verify returns, saved parameters, forecasts and resampling independently.
 
-This script does not import the Stage 03-09 project modules or estimate models.
-It reconstructs returns from raw prices, evaluates saved parameters with library
-likelihoods, recursively reconstructs forecasts, and checks saved resampling.
-Only files prefixed independent_audit_ are written.
+Uses library likelihoods at saved parameters. Writes independent_audit_* ledgers.
 """
 
 from __future__ import annotations
@@ -958,7 +955,6 @@ def check_sensitivities_and_bootstrap(data, maximum, seven, forecasts):
                 row = row._asdict()
                 P = transition(name, pp, row, scales, order)
                 q = state @ P
-                mu = q @ means
                 second = q @ (variances + means**2)
                 y = float(row["brent_return_pct"])
                 terms = np.log(q) + norm.logpdf(y, means, np.sqrt(variances))

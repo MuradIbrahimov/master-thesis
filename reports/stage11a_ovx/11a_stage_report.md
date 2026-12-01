@@ -1,6 +1,6 @@
 # Stage 11A: OVX feasibility, econometric comparison and independent verification
 
-**Status: CONDITIONAL PASS for the retrospective calculation; real-time GPR timing remains unresolved.** The Stage 11A extension uses a new matched sample and new fits. It preserves all Stage 01–10 files and the thesis document. Its hypotheses H6–H8 were introduced for this extension after the earlier thesis analysis; they are not presented as original prespecified hypotheses.
+Status: CONDITIONAL PASS for the retrospective calculation; real-time GPR timing remains unresolved. The Stage 11A extension uses a new matched sample and new fits. It preserves all Stage 01–10 files and the thesis document. Its hypotheses H6–H8 were introduced for this extension after the earlier thesis analysis; they are not presented as original prespecified hypotheses.
 
 ## Feasibility and information timing
 
@@ -101,7 +101,7 @@ Conditional-bootstrap optimizer diagnostics (summed fit runtime overlaps across 
 
 ## Chronological forecast evaluation
 
-Training-only estimates generate 2016–2019 one-step validation forecasts. Locked specifications were refit through 2019 and evaluated on 2020-01-01–2026-10-26 without later-period parameter estimation. Filtered states and prior GARCH residuals update sequentially after each forecast. QLIKE uses the predicted conditional **second moment**, not the variance alone, against squared returns. Predictive log scores use Gaussian, standardized Student-t or Gaussian-mixture densities as appropriate. Returns and predicted volatility are in percentage points; second moments are squared percentage points, MSE is in fourth-power percentage-point units, and negative log score is in nats.
+Training-only estimates generate 2016–2019 one-step validation forecasts. Locked specifications were refit through 2019 and evaluated on 2020-01-01–2026-10-26 without later-period parameter estimation. Filtered states and prior GARCH residuals update sequentially after each forecast. QLIKE uses the predicted conditional second moment, not the variance alone, against squared returns. Predictive log scores use Gaussian, standardized Student-t or Gaussian-mixture densities as appropriate. Returns and predicted volatility are in percentage points; second moments are squared percentage points, MSE is in fourth-power percentage-point units, and negative log score is in nats.
 
 ### Brent forecast scores
 
@@ -265,17 +265,7 @@ Top 1% absolute-return share of the summed QLIKE (unit-dependent descriptive sta
 | M6_new | 18 | 11.89060 | 0.12293 |
 | M7_new | 18 | 11.89060 | 0.12232 |
 
-## Scientific answers and stage decision
-
-1. **OVX incremental information (H6):** The new OVX-dependent model has materially higher matched-sample training likelihood than VIX-only in both oils and improves validation QLIKE; interpret with the conditional LR bootstrap, correlated predictors and boundary flags.
-2. **GPR after OVX and VIX (H7):** The primary new matched training LR is small and the primary GPR-entry probability intervals include zero. No reliable incremental conditional effect is established by the main specification.
-3. **Forecasting (H8):** M7 does not improve primary validation QLIKE over M6 for either oil. A longer-lag Brent sensitivity favors M7, but other cases and the revised-GPR timing caveat prevent a general gain claim.
-4. **Precision and stability:** Three-start main fits converge with small likelihood spreads and finite covariance estimates; some OVX transitions are near deterministic and scenario uncertainty is model conditional.
-5. **Brent versus WTI:** OVX improves the VIX-only validation score in both oils. GPR beyond OVX does not improve the primary validation score in either. Magnitudes and state patterns differ.
-6. **Timing:** The combined conservative lag changes the Brent M7−M6 ranking; exact-date control shows the change is due to lag values rather than one excluded training row. Historical GPR availability and intraday market timestamps remain unresolved.
-7. **Thesis integration:** OVX is a useful supplementary benchmark, preferably an appendix or tightly qualified extension. It does not overturn the central finding that revised GPR supplies no robust incremental forecasting benefit. The later period is exploratory reuse.
-
-**Decision:** Conditional methodological pass if the final bootstrap targets and independent checklist pass. A numerical verification FAIL would change this to **NOT READY**. Point-in-time GPR and precise market publication timing remain unresolved limitations rather than PASS checks.
+OVX improves validation QLIKE over VIX alone in both oils. GPR adds no primary validation gain after OVX and VIX. The combined longer lags reverse the Brent M7 versus M6 validation ranking on matched dates. Near-deterministic transitions limit the precision of regime interpretations.
 
 ## Unresolved issues
 
@@ -288,4 +278,4 @@ Top 1% absolute-return share of the summed QLIKE (unit-dependent descriptive sta
 
 ## Reproducibility and files
 
-Run `analysis.py prepare`, `analysis.py main`, `analysis.py robustness`, `analysis.py postprocess`, `diagnostics.py`, the conditional `bootstrap.py` jobs, and finally `verify.py`. The [model specification](11a_model_specifications.md), [timing and feasibility note](11a_feasibility_and_timing.md), [independent checklist](11a_independent_verification.md), [original input hashes](../../results/stage11a_ovx/11a_original_input_hashes.csv), [OVX pin metadata](../../results/stage11a_ovx/11a_ovx_source_metadata.json), and all numerical CSVs are separate Stage 11A artifacts. No original data, model results, notebooks, thesis chapter or Google Doc was edited; no commit or push was made.
+The [run log](11a_reproducibility_log.md) records execution order and seeds. The [model specification](11a_model_specifications.md), [timing and feasibility note](11a_feasibility_and_timing.md), [independent checklist](11a_independent_verification.md), [original input hashes](../../results/stage11a_ovx/11a_original_input_hashes.csv), [OVX pin metadata](../../results/stage11a_ovx/11a_ovx_source_metadata.json), and all numerical CSVs are separate Stage 11A artifacts.

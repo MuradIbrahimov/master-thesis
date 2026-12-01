@@ -1,4 +1,9 @@
 old_path,disposition,destination,reason
+docs/CODE_AUDIT.md,ARCHIVE,87eb50e:docs/CODE_AUDIT.md,Historical cleanup narrative
+results/10_statistical_strengthening/10_manuscript_recommendations.md,ARCHIVE,87eb50e:results/10_statistical_strengthening/10_manuscript_recommendations.md,Earlier manuscript guidance
+results/10_statistical_strengthening/10_robustness_comparison.md,ARCHIVE,87eb50e:results/10_statistical_strengthening/10_robustness_comparison.md,Published CSV retains the results
+results/tables/05_interpretation.md,ARCHIVE,87eb50e:results/tables/05_interpretation.md,Forecast notebook and CSV tables
+results/tables/07_interpretation.md,ARCHIVE,87eb50e:results/tables/07_interpretation.md,Oil GPR notebook and appendix
 thesis/08_research_evidence_matrix.md,REFACTOR,thesis/08_research_evidence_matrix.md,Evidence and conclusions updated through Stage 16
 results/14_simulation/checkpoints_400/,CONSOLIDATE,archives/stage14-outer.zip,Original member paths restored by tools/research_artifacts.py
 results/14_simulation/bootstrap_extension_checkpoints/,CONSOLIDATE,archives/stage14-bootstrap.zip,Original member paths restored by tools/research_artifacts.py

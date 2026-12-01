@@ -1,8 +1,6 @@
-"""Independent Stage 14B numerical verification, separate from summary code.
+"""Verify Stage 14B using direct logits and an analytic delta gradient.
 
-Uses saved fitted parameters, direct logits and an analytic delta gradient.
-For new replications it reevaluates the approximate-Hessian covariance at the
-saved parameters; this performs no optimization or new simulation fitting.
+Recompute approximate-Hessian covariance at archived fits for new replications.
 """
 
 from __future__ import annotations
@@ -320,7 +318,6 @@ def verify(max_reps=None, workers=12):
                     400,
                 )
             )
-        n = len(g)
         estimated = g.loc[g.valid.eq(True) & np.isfinite(g.estimate_pp)]
         ci = estimated.loc[estimated.interval_valid.eq(True)]
         if not len(ci):

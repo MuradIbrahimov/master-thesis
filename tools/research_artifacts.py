@@ -3,7 +3,9 @@
 import argparse
 import csv
 import hashlib
+import json
 import shutil
+import subprocess
 import tempfile
 from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
@@ -31,9 +33,50 @@ def checked_archive(archive: str, expected: str) -> Path:
 
 
 def verify_file(path: Path, entry: dict[str, str]) -> None:
-    digest = sha256(path)
+    verify_digest(sha256(path), entry)
+
+
+def verify_digest(digest: str, entry: dict[str, str]) -> None:
     if digest not in {entry["sha256"], entry["checkout_sha256"]}:
         raise ValueError(f"Baseline SHA-256 mismatch: {entry['path']}")
+
+
+def notebook_evidence(raw: bytes) -> dict:
+    notebook = json.loads(raw)
+    notebook["cells"] = [
+        cell for cell in notebook["cells"] if cell["cell_type"] != "markdown"
+    ]
+    for cell in notebook["cells"]:
+        metadata = cell["metadata"]
+        if "jupyter" in metadata:
+            metadata["jupyter"].pop("outputs_hidden", None)
+            if not metadata["jupyter"]:
+                del metadata["jupyter"]
+    return notebook
+
+
+def verify_historical_entries(entries: list[dict[str, str]]) -> None:
+    for entry in entries:
+        if entry["storage"] not in {"git-history", "notebook"}:
+            continue
+        try:
+            original = subprocess.check_output(
+                ["git", "cat-file", "blob", entry["git_blob"]],
+                cwd=ROOT,
+                stderr=subprocess.PIPE,
+            )
+        except subprocess.CalledProcessError as error:
+            raise ValueError(
+                f"Missing original Git blob for {entry['path']}. "
+                "Fetch the repository history before running full verification."
+            ) from error
+        verify_digest(hashlib.sha256(original).hexdigest(), entry)
+        if entry["storage"] == "notebook":
+            current = (ROOT / entry["path"]).read_bytes()
+            if notebook_evidence(current) != notebook_evidence(original):
+                raise ValueError(
+                    f"Notebook execution or outputs changed: {entry['path']}"
+                )
 
 
 def verify_or_restore(
@@ -99,7 +142,9 @@ def verify_or_restore(
         tracked = [entry for entry in entries if entry["storage"] == "tree"]
         for entry in tracked:
             verify_file(ROOT / entry["path"], entry)
+        verify_historical_entries(entries)
         print(f"{len(tracked)} retained artifacts verified")
+        print("Historical documents and notebook execution records verified")
     print(f"{member_count} archived artifacts verified")
 
 

@@ -1,9 +1,4 @@
-"""Stage 10 supplementary inference from preserved thesis results.
-
-Runs the Stage 09 M4-null simulation/refit algorithm with new deterministic
-seed streams, and computes descriptive loss/robustness summaries from saved
-forecasts. Writes only within results/10_statistical_strengthening/.
-"""
+"""Expand the Stage 09 M4-null bootstrap with new seeds and summarize saved losses."""
 
 from __future__ import annotations
 

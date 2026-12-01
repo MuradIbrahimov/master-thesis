@@ -688,7 +688,6 @@ def run():
         ignore_index=True,
     )
     early.to_csv(TABLES / "06_early_sample_performance.csv", index=False)
-    # A compact comparison of original and alternate scenario contrasts.
     baseline = []
     for r in original_scenarios.itertuples():
         if r.scenario in (
@@ -749,7 +748,6 @@ def run():
     (TABLES / "06_reproducibility.json").write_text(
         json.dumps(metadata, indent=2), encoding="utf-8"
     )
-    # A single figure relates effect magnitude and uncertainty across controlled cases.
     graph = scenario_table.loc[
         (scenario_table.model.eq("M5")) & scenario_table.case.ne("wti_test")
     ].copy()

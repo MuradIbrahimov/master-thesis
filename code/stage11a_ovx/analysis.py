@@ -1,8 +1,6 @@
-"""Stage 11A OVX extension. Writes only Stage 11A paths.
+"""Fit the Stage 11A OVX models using market quotes 2–7 calendar days old.
 
-Usage: python code/stage11a_ovx/analysis.py prepare|main|robustness|bootstrap|report
-Market quotes are selected strictly before the target by >=2 calendar days,
-with an explicit 7-day maximum age. Revised GPR is t-7 calendar days.
+Revised GPR enters with a seven-calendar-day lag.
 """
 
 from __future__ import annotations

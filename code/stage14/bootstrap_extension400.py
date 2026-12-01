@@ -1,8 +1,6 @@
-"""Optional Stage 14B B/C bootstrap extension; preserve original pilot ledgers.
+"""Extend the Stage 14B B/C bootstrap with separate draw checkpoints.
 
-The original B/C replication zero has 49 valid draws in the Stage 14 pilot.
-This script checkpoints each additional draw separately and never edits a pilot
-file. Its fixed settings are the Stage 14 49-draw M4-null bootstrap settings.
+Reuse the Stage 14 M4-null settings and the 49 pilot draws for replication zero.
 """
 
 from __future__ import annotations
@@ -36,6 +34,7 @@ def outer_path(dgp, rep):
 
 def atomic_json(path, payload):
     path.parent.mkdir(parents=True, exist_ok=True)
+
     def safe(value):
         if isinstance(value, dict):
             return {str(k): safe(v) for k, v in value.items()}

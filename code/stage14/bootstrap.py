@@ -1,7 +1,6 @@
-"""Nested M4-null bootstrap for selected completed Stage 14 outer replications.
+"""Pilot nested M4-null bootstrap for selected Stage 14 outer replications.
 
-This is a computational pilot. A row is never reused as a complete p-value
-until the requested number of valid inner refits is reached.
+Compute p-values after reaching the requested count of valid inner refits.
 """
 
 from __future__ import annotations

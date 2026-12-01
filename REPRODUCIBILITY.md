@@ -1,6 +1,6 @@
 # Reproducing the thesis
 
-Run commands from the repository root. Start a virtual environment using Python 3.12 and use its Python for all commands. Install Git LFS for complete verification and for the GDELT analyses.
+Run commands from the repository root with Python 3.12. Install Git LFS for archival verification and GDELT. Full verification checks original notebook and report blobs in Git. For a shallow clone, fetch the history with `git fetch --unshallow`.
 
 ```text
 python -m venv .venv
@@ -14,9 +14,9 @@ python -m pip check
 git lfs pull
 ```
 
-The Stage 16 manifest records Python **3.12.14**, NumPy **2.3.5**, pandas **3.0.1**, SciPy **1.18.1**, Numba **0.68.1**, statsmodels **0.15.0**, arch **8.0.0**, and xlrd **2.0.2**. The Windows replay environment uses Python **3.12.10**, the last 3.12 release with a python.org binary installer, with the same listed packages. The lock also records the installed plotting, notebook, spreadsheet and analysis dependencies. Some earlier runs record NumPy **2.5.4**, including Stage 14C. Their recorded versions remain in the historical manifests. For an exact software-version comparison, use a separate environment with the logged version. [Stage 16 environment](results/stage16/run_manifest.json) · [Stage 14C environment](results/14c_heavy_tail/run_metadata.json) · [Python 3.12.14 source release](https://www.python.org/downloads/release/python-31214/)
+The Windows replay uses Python 3.12.10. Stage 16 estimation used Python 3.12.14 and the pinned dependencies. For an exact version comparison, use the stage manifest. Stage 14C used NumPy 2.5.4. [Stage 16 environment](results/stage16/run_manifest.json) · [Stage 14C environment](results/14c_heavy_tail/run_metadata.json)
 
-Conda-forge provides the recorded interpreter version as an isolated Windows build.
+Use conda-forge to install the recorded interpreter on Windows.
 
 ```text
 conda create --name oil-thesis --channel conda-forge python=3.12.14 pip
@@ -27,15 +27,13 @@ python -m pip check
 
 ## R reference environment
 
-Install R **4.6.2** and MSGARCH **2.51** for the independently implemented constant-transition benchmark. CRAN lists the package and its dependencies. Install the CRAN package using the relevant R executable and check its version.
+The constant-transition benchmark used R 4.6.2 and MSGARCH 2.51. Install and run MSGARCH with the same R build.
 
 ```text
 Rscript -e "install.packages('MSGARCH', repos='https://cloud.r-project.org'); stopifnot(packageVersion('MSGARCH') == '2.51')"
 ```
 
-If the current CRAN release changes, install 2.51 from the archive and set up its documented build dependencies first. Use the same R build for both installation and benchmark execution. The archived ledger records R 4.6.2 and MSGARCH 2.51. [R releases](https://cran.r-project.org/) · [MSGARCH](https://cran.r-project.org/package=MSGARCH) · [Reference output](results/stage16/msgarch_reference.csv)
-
-The Windows audit installed R 4.6.2 in an isolated conda-forge environment and loaded the official CRAN MSGARCH 2.51 binary. If R is in a separate Conda environment, keep its runtime libraries on the executable search path and pass its `Rscript.exe` to the driver. [Conda-forge R builds](https://anaconda.org/conda-forge/r-base/files)
+If needed, install 2.51 and its build dependencies from the CRAN archive. For a separate Conda R environment on Windows, add its runtime libraries to `PATH` and pass the full `Rscript.exe` path to the driver. [R releases](https://cran.r-project.org/) · [MSGARCH](https://cran.r-project.org/package=MSGARCH) · [Reference output](results/stage16/msgarch_reference.csv)
 
 ## Commands
 
@@ -44,7 +42,7 @@ Set `--inputs` to an authorized directory with the original relative paths. Mode
 | Mode | Command and scope |
 |---|---|
 | Smoke | `python tools/reproduce.py smoke` exercises the Stage 16 synthetic TVTP gate and Stage 14C estimator fixture. It runs in a temporary directory. |
-| Archive integrity | `python tools/research_artifacts.py verify` validates archive SHA-256, member hashes and exact membership, plus retained inputs, notebooks and results. Fetch the LFS objects first. `python tools/check_headlines.py` independently checks the published numbers and counts in CSV. |
+| Archive integrity | `python tools/research_artifacts.py verify` checks archived files, retained numerical artifacts and notebook execution records. `python tools/check_headlines.py` checks published values and counts against CSVs. |
 | Archived numerical replay | `python tools/reproduce.py verify --inputs ../authorized-snapshots --workers 8` verifies archived files, restores checkpoints and runs the scientific suites. Add `--workspace ../thesis-verify` to retain the replay outputs. |
 | Publication figures | `python tools/reproduce.py figures --workspace ../thesis-figures` regenerates the six Stage 16 figures in PNG and SVG, their half-scale `docs_ready` manuscript PNGs, and the source-value checks. |
 | Stage 16 tables | `python tools/reproduce.py tables --workspace ../thesis-tables` restores the 36 original fitted cells and regenerates comparison tables and forecast paths. Other archived tables are verified by hash and the applicable stage's verifier. |
@@ -56,7 +54,7 @@ Set `--inputs` to an authorized directory with the original relative paths. Mode
 | Supplementary replay | `python tools/reproduce.py supplementary-verify --inputs ../authorized-snapshots --stage 12` reruns the published verifier against the frozen supplementary artifacts. Select `11a_ovx`, `11b`, `11b1`, `12` or `13`. |
 | Supplementary regeneration | `python tools/reproduce.py supplementary --inputs ../authorized-snapshots --stage 13 --workspace ../thesis-opec` executes the stage's analysis from pinned inputs. Some earlier measurement and bootstrap steps are documented within the stage code and logs. [Supplementary research](docs/SUPPLEMENTARY.md) |
 
-Use an empty external run directory for generated files. The driver keeps the published checkout intact and allows an explicit run-specific worker count. Long-running stage commands expose their own checkpoint-based resume interfaces. After an interruption, inspect the last logged command and resume it in the existing run directory using the same interpreter and settings. The driver copies the archived input bytes into the work directory, including historical newline conventions where the archive recorded them.
+Use an empty external run directory. The driver copies pinned inputs and restores historical line endings where needed. To resume an interrupted stage, rerun its last logged command in that directory with the same interpreter and settings.
 
 ## Restoring archive paths and running direct scripts
 
@@ -68,7 +66,7 @@ python code/stage16/verify.py
 
 Run direct scripts in a disposable checkout when they write verification ledgers. The restore command refuses to overwrite a different existing file. Pass one or more group names from [the archive index](docs/archives.csv) for a partial restore. The [path map](docs/path-map.csv) records the disposition of each removed or reorganized path.
 
-The Stage 14B full B/C extension verifier expects 30 completed outer tests in both B and C. The archived research completed B and preserved C's original pilot only. The archived replay runs the Stage 14B checkpoint inspection and the Stage 14C checks for completed B. The unexecuted 400 × 199 nested design is described in the original run metadata. [Stage 14B metadata](results/14_simulation/run_metadata_400.json) · [Stage 14C metadata](results/14c_heavy_tail/run_metadata.json)
+The Stage 14B full verifier expects 30 completed outer tests each for B and C. The achieved design includes 30 for B and one for the original C pilot. The archived replay inspects saved checkpoints and runs the Stage 14C checks for B. The proposed 400 × 199 nested design remains unexecuted. [Stage 14B metadata](results/14_simulation/run_metadata_400.json) · [Stage 14C metadata](results/14c_heavy_tail/run_metadata.json)
 
 ## Computational requirements
 
