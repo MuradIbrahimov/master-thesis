@@ -1,0 +1,529 @@
+market,sample,split,factor,frequency,units,returns,distinct_periods,original_dates_known,updates,original_release_age_median,availability_age_max,dates_with_fallback
+Brent,first_print,training,vix,D,index points,1005,997,0,997,,4,1005
+Brent,first_print,training,gpr,D,index,1005,1005,0,1005,,0,1005
+Brent,first_print,training,inventory_first,W,million bbl,1005,208,208,208,5,11,0
+Brent,first_print,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,first_print,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,first_print,validation,inventory_first,W,million bbl,1020,208,208,208,5,13,0
+Brent,first_print,later,vix,D,index points,219,215,0,215,,3,219
+Brent,first_print,later,gpr,D,index,219,219,0,219,,0,219
+Brent,first_print,later,inventory_first,W,million bbl,219,43,43,43,5,28,0
+Brent,revised_inventory,training,vix,D,index points,3749,3703,0,3703,,4,3749
+Brent,revised_inventory,training,gpr,D,index,3749,3749,0,3749,,0,3749
+Brent,revised_inventory,training,inventory_revised,W,million bbl,3749,832,208,832,5,11,2744
+Brent,revised_inventory,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,revised_inventory,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,revised_inventory,validation,inventory_revised,W,million bbl,1020,208,208,208,5,13,0
+Brent,revised_inventory,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,revised_inventory,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,revised_inventory,later,inventory_revised,W,million bbl,1725,356,43,356,5,14,1516
+Brent,production,training,vix,D,index points,3684,3640,0,3640,,4,3684
+Brent,production,training,gpr,D,index,3684,3684,0,3684,,0,3684
+Brent,production,training,production,M,pct,3684,189,0,189,,30,3684
+Brent,production,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,production,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,production,validation,production,M,pct,1020,49,0,49,,30,1020
+Brent,production,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,production,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,production,later,production,M,pct,1725,83,1,83,22,42,1694
+Brent,futures,training,vix,D,index points,3681,3638,0,3638,,4,3681
+Brent,futures,training,gpr,D,index,3681,3681,0,3681,,0,3681
+Brent,futures,training,term,D,USD/bbl,3681,3595,0,3595,,5,3681
+Brent,futures,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,futures,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,futures,validation,term,D,USD/bbl,1020,998,0,998,,4,1020
+Brent,futures,later,vix,D,index points,1078,1066,0,1066,,3,1078
+Brent,futures,later,gpr,D,index,1078,1078,0,1078,,0,1078
+Brent,futures,later,term,D,USD/bbl,1078,1051,0,1051,,4,1078
+Brent,first_print_ovx,training,vix,D,index points,1005,997,0,997,,4,1005
+Brent,first_print_ovx,training,gpr,D,index,1005,1005,0,1005,,0,1005
+Brent,first_print_ovx,training,inventory_first,W,million bbl,1005,208,208,208,5,11,0
+Brent,first_print_ovx,training,ovx,D,index points,1005,997,0,997,,4,1005
+Brent,first_print_ovx,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,first_print_ovx,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,first_print_ovx,validation,inventory_first,W,million bbl,1020,208,208,208,5,13,0
+Brent,first_print_ovx,validation,ovx,D,index points,1020,999,0,999,,3,1020
+Brent,first_print_ovx,later,vix,D,index points,219,215,0,215,,3,219
+Brent,first_print_ovx,later,gpr,D,index,219,219,0,219,,0,219
+Brent,first_print_ovx,later,inventory_first,W,million bbl,219,43,43,43,5,28,0
+Brent,first_print_ovx,later,ovx,D,index points,219,215,0,215,,3,219
+Brent,revised_inventory_ovx,training,vix,D,index points,2174,2166,0,2166,,4,2174
+Brent,revised_inventory_ovx,training,gpr,D,index,2174,2174,0,2174,,0,2174
+Brent,revised_inventory_ovx,training,inventory_revised,W,million bbl,2174,451,208,451,5,11,1169
+Brent,revised_inventory_ovx,training,ovx,D,index points,2174,2166,0,2166,,4,2174
+Brent,revised_inventory_ovx,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,revised_inventory_ovx,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,revised_inventory_ovx,validation,inventory_revised,W,million bbl,1020,208,208,208,5,13,0
+Brent,revised_inventory_ovx,validation,ovx,D,index points,1020,999,0,999,,3,1020
+Brent,revised_inventory_ovx,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,revised_inventory_ovx,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,revised_inventory_ovx,later,inventory_revised,W,million bbl,1725,356,43,356,5,14,1516
+Brent,revised_inventory_ovx,later,ovx,D,index points,1725,1684,0,1684,,3,1725
+Brent,production_ovx,training,vix,D,index points,2174,2166,0,2166,,4,2174
+Brent,production_ovx,training,gpr,D,index,2174,2174,0,2174,,0,2174
+Brent,production_ovx,training,production,M,pct,2174,105,0,105,,30,2174
+Brent,production_ovx,training,ovx,D,index points,2174,2166,0,2166,,4,2174
+Brent,production_ovx,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,production_ovx,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,production_ovx,validation,production,M,pct,1020,49,0,49,,30,1020
+Brent,production_ovx,validation,ovx,D,index points,1020,999,0,999,,3,1020
+Brent,production_ovx,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,production_ovx,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,production_ovx,later,production,M,pct,1725,83,1,83,22,42,1694
+Brent,production_ovx,later,ovx,D,index points,1725,1684,0,1684,,3,1725
+Brent,futures_ovx,training,vix,D,index points,2174,2166,0,2166,,4,2174
+Brent,futures_ovx,training,gpr,D,index,2174,2174,0,2174,,0,2174
+Brent,futures_ovx,training,term,D,USD/bbl,2174,2164,0,2164,,4,2174
+Brent,futures_ovx,training,ovx,D,index points,2174,2166,0,2166,,4,2174
+Brent,futures_ovx,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,futures_ovx,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,futures_ovx,validation,term,D,USD/bbl,1020,998,0,998,,4,1020
+Brent,futures_ovx,validation,ovx,D,index points,1020,999,0,999,,3,1020
+Brent,futures_ovx,later,vix,D,index points,1078,1066,0,1066,,3,1078
+Brent,futures_ovx,later,gpr,D,index,1078,1078,0,1078,,0,1078
+Brent,futures_ovx,later,term,D,USD/bbl,1078,1051,0,1051,,4,1078
+Brent,futures_ovx,later,ovx,D,index points,1078,1053,0,1053,,3,1078
+Brent,joint,training,vix,D,index points,3684,3640,0,3640,,4,3684
+Brent,joint,training,gpr,D,index,3684,3684,0,3684,,0,3684
+Brent,joint,training,inventory_revised,W,million bbl,3684,817,208,817,5,11,2679
+Brent,joint,training,production,M,pct,3684,189,0,189,,30,3684
+Brent,joint,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,joint,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,joint,validation,inventory_revised,W,million bbl,1020,208,208,208,5,13,0
+Brent,joint,validation,production,M,pct,1020,49,0,49,,30,1020
+Brent,joint,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,joint,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,joint,later,inventory_revised,W,million bbl,1725,356,43,356,5,14,1516
+Brent,joint,later,production,M,pct,1725,83,1,83,22,42,1694
+Brent,joint_ovx,training,vix,D,index points,2174,2166,0,2166,,4,2174
+Brent,joint_ovx,training,gpr,D,index,2174,2174,0,2174,,0,2174
+Brent,joint_ovx,training,inventory_revised,W,million bbl,2174,451,208,451,5,11,1169
+Brent,joint_ovx,training,production,M,pct,2174,105,0,105,,30,2174
+Brent,joint_ovx,training,ovx,D,index points,2174,2166,0,2166,,4,2174
+Brent,joint_ovx,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,joint_ovx,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,joint_ovx,validation,inventory_revised,W,million bbl,1020,208,208,208,5,13,0
+Brent,joint_ovx,validation,production,M,pct,1020,49,0,49,,30,1020
+Brent,joint_ovx,validation,ovx,D,index points,1020,999,0,999,,3,1020
+Brent,joint_ovx,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,joint_ovx,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,joint_ovx,later,inventory_revised,W,million bbl,1725,356,43,356,5,14,1516
+Brent,joint_ovx,later,production,M,pct,1725,83,1,83,22,42,1694
+Brent,joint_ovx,later,ovx,D,index points,1725,1684,0,1684,,3,1725
+Brent,vintage_matched_first,training,vix,D,index points,1005,997,0,997,,4,1005
+Brent,vintage_matched_first,training,gpr,D,index,1005,1005,0,1005,,0,1005
+Brent,vintage_matched_first,training,inventory_first,W,million bbl,1005,208,208,208,5,11,0
+Brent,vintage_matched_first,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,vintage_matched_first,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,vintage_matched_first,validation,inventory_first,W,million bbl,1020,208,208,208,5,13,0
+Brent,vintage_matched_first,later,vix,D,index points,209,205,0,205,,3,209
+Brent,vintage_matched_first,later,gpr,D,index,209,209,0,209,,0,209
+Brent,vintage_matched_first,later,inventory_first,W,million bbl,209,43,43,43,5,14,0
+Brent,vintage_matched_revised,training,vix,D,index points,1005,997,0,997,,4,1005
+Brent,vintage_matched_revised,training,gpr,D,index,1005,1005,0,1005,,0,1005
+Brent,vintage_matched_revised,training,inventory_revised,W,million bbl,1005,208,208,208,5,11,0
+Brent,vintage_matched_revised,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,vintage_matched_revised,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,vintage_matched_revised,validation,inventory_revised,W,million bbl,1020,208,208,208,5,13,0
+Brent,vintage_matched_revised,later,vix,D,index points,209,205,0,205,,3,209
+Brent,vintage_matched_revised,later,gpr,D,index,209,209,0,209,,0,209
+Brent,vintage_matched_revised,later,inventory_revised,W,million bbl,209,43,43,43,5,14,0
+Brent,inventory_abs,training,vix,D,index points,1005,997,0,997,,4,1005
+Brent,inventory_abs,training,gpr,D,index,1005,1005,0,1005,,0,1005
+Brent,inventory_abs,training,inventory_abs,W,million bbl,1005,208,208,208,5,11,0
+Brent,inventory_abs,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,inventory_abs,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,inventory_abs,validation,inventory_abs,W,million bbl,1020,208,208,208,5,13,0
+Brent,inventory_abs,later,vix,D,index points,219,215,0,215,,3,219
+Brent,inventory_abs,later,gpr,D,index,219,219,0,219,,0,219
+Brent,inventory_abs,later,inventory_abs,W,million bbl,219,43,43,43,5,28,0
+Brent,inventory_pct,training,vix,D,index points,1005,997,0,997,,4,1005
+Brent,inventory_pct,training,gpr,D,index,1005,1005,0,1005,,0,1005
+Brent,inventory_pct,training,inventory_pct,W,million bbl,1005,208,208,208,5,11,0
+Brent,inventory_pct,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,inventory_pct,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,inventory_pct,validation,inventory_pct,W,million bbl,1020,208,208,208,5,13,0
+Brent,inventory_pct,later,vix,D,index points,219,215,0,215,,3,219
+Brent,inventory_pct,later,gpr,D,index,219,219,0,219,,0,219
+Brent,inventory_pct,later,inventory_pct,W,million bbl,219,43,43,43,5,28,0
+Brent,us_mom,training,vix,D,index points,3749,3703,0,3703,,4,3749
+Brent,us_mom,training,gpr,D,index,3749,3749,0,3749,,0,3749
+Brent,us_mom,training,us_mom,M,pct,3749,193,0,193,,30,3749
+Brent,us_mom,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,us_mom,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,us_mom,validation,us_mom,M,pct,1020,49,0,49,,30,1020
+Brent,us_mom,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,us_mom,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,us_mom,later,us_mom,M,pct,1725,83,1,83,22,42,1694
+Brent,world_yoy,training,vix,D,index points,3645,3601,0,3601,,4,3645
+Brent,world_yoy,training,gpr,D,index,3645,3645,0,3645,,0,3645
+Brent,world_yoy,training,world_yoy,M,pct,3645,187,0,187,,30,3645
+Brent,world_yoy,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,world_yoy,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,world_yoy,validation,world_yoy,M,pct,1020,49,0,49,,30,1020
+Brent,world_yoy,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,world_yoy,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,world_yoy,later,world_yoy,M,pct,1725,82,0,82,,30,1725
+Brent,opec_yoy,training,vix,D,index points,3645,3601,0,3601,,4,3645
+Brent,opec_yoy,training,gpr,D,index,3645,3645,0,3645,,0,3645
+Brent,opec_yoy,training,opec_yoy,M,pct,3645,187,0,187,,30,3645
+Brent,opec_yoy,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,opec_yoy,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,opec_yoy,validation,opec_yoy,M,pct,1020,49,0,49,,30,1020
+Brent,opec_yoy,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,opec_yoy,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,opec_yoy,later,opec_yoy,M,pct,1725,82,0,82,,30,1725
+Brent,term_pct,training,vix,D,index points,3680,3637,0,3637,,4,3680
+Brent,term_pct,training,gpr,D,index,3680,3680,0,3680,,0,3680
+Brent,term_pct,training,term_pct,D,USD/bbl,3680,3594,0,3594,,5,3680
+Brent,term_pct,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,term_pct,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,term_pct,validation,term_pct,D,USD/bbl,1020,998,0,998,,4,1020
+Brent,term_pct,later,vix,D,index points,1077,1065,0,1065,,3,1077
+Brent,term_pct,later,gpr,D,index,1077,1077,0,1077,,0,1077
+Brent,term_pct,later,term_pct,D,USD/bbl,1077,1050,0,1050,,4,1077
+Brent,contango,training,vix,D,index points,3681,3638,0,3638,,4,3681
+Brent,contango,training,gpr,D,index,3681,3681,0,3681,,0,3681
+Brent,contango,training,contango,D,USD/bbl,3681,3595,0,3595,,5,3681
+Brent,contango,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,contango,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,contango,validation,contango,D,USD/bbl,1020,998,0,998,,4,1020
+Brent,contango,later,vix,D,index points,1078,1066,0,1066,,3,1078
+Brent,contango,later,gpr,D,index,1078,1078,0,1078,,0,1078
+Brent,contango,later,contango,D,USD/bbl,1078,1051,0,1051,,4,1078
+Brent,distillate,training,vix,D,index points,3749,3703,0,3703,,4,3749
+Brent,distillate,training,gpr,D,index,3749,3749,0,3749,,0,3749
+Brent,distillate,training,distillate,W,million bbl,3749,832,208,832,5,11,2744
+Brent,distillate,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,distillate,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,distillate,validation,distillate,W,million bbl,1020,208,208,208,5,13,0
+Brent,distillate,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,distillate,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,distillate,later,distillate,W,million bbl,1725,356,43,356,5,14,1516
+Brent,refinery,training,vix,D,index points,3749,3703,0,3703,,4,3749
+Brent,refinery,training,gpr,D,index,3749,3749,0,3749,,0,3749
+Brent,refinery,training,refinery,W,pp,3749,832,208,832,5,11,2744
+Brent,refinery,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,refinery,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,refinery,validation,refinery,W,pp,1020,208,208,208,5,13,0
+Brent,refinery,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,refinery,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,refinery,later,refinery,W,pp,1725,356,43,356,5,14,1516
+Brent,consumption,training,vix,D,index points,3684,3640,0,3640,,4,3684
+Brent,consumption,training,gpr,D,index,3684,3684,0,3684,,0,3684
+Brent,consumption,training,consumption,M,pct,3684,189,0,189,,30,3684
+Brent,consumption,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,consumption,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,consumption,validation,consumption,M,pct,1020,49,0,49,,30,1020
+Brent,consumption,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,consumption,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,consumption,later,consumption,M,pct,1725,83,1,83,22,42,1694
+Brent,inventory_delayed,training,vix,D,index points,3733,3688,0,3688,,4,3733
+Brent,inventory_delayed,training,gpr,D,index,3733,3733,0,3733,,0,3733
+Brent,inventory_delayed,training,inventory_delayed,W,million bbl,3733,828,207,828,12,11,2733
+Brent,inventory_delayed,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,inventory_delayed,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,inventory_delayed,validation,inventory_delayed,W,million bbl,1020,208,208,208,12,13,0
+Brent,inventory_delayed,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,inventory_delayed,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,inventory_delayed,later,inventory_delayed,W,million bbl,1725,356,43,356,12,14,1513
+Brent,production_delayed,training,vix,D,index points,3670,3626,0,3626,,4,3670
+Brent,production_delayed,training,gpr,D,index,3670,3670,0,3670,,0,3670
+Brent,production_delayed,training,production_delayed,M,pct,3670,188,0,188,,30,3670
+Brent,production_delayed,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,production_delayed,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,production_delayed,validation,production_delayed,M,pct,1020,49,0,49,,30,1020
+Brent,production_delayed,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,production_delayed,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,production_delayed,later,production_delayed,M,pct,1725,83,1,83,49.5,43,1697
+Brent,revised_inventory_start2007,training,vix,D,index points,2261,2252,0,2252,,4,2261
+Brent,revised_inventory_start2007,training,gpr,D,index,2261,2261,0,2261,,0,2261
+Brent,revised_inventory_start2007,training,inventory_revised,W,million bbl,2261,470,208,470,5,11,1256
+Brent,revised_inventory_start2007,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,revised_inventory_start2007,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,revised_inventory_start2007,validation,inventory_revised,W,million bbl,1020,208,208,208,5,13,0
+Brent,revised_inventory_start2007,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,revised_inventory_start2007,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,revised_inventory_start2007,later,inventory_revised,W,million bbl,1725,356,43,356,5,14,1516
+Brent,production_start2007,training,vix,D,index points,2261,2252,0,2252,,4,2261
+Brent,production_start2007,training,gpr,D,index,2261,2261,0,2261,,0,2261
+Brent,production_start2007,training,production,M,pct,2261,109,0,109,,30,2261
+Brent,production_start2007,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,production_start2007,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,production_start2007,validation,production,M,pct,1020,49,0,49,,30,1020
+Brent,production_start2007,later,vix,D,index points,1725,1713,0,1713,,3,1725
+Brent,production_start2007,later,gpr,D,index,1725,1725,0,1725,,0,1725
+Brent,production_start2007,later,production,M,pct,1725,83,1,83,22,42,1694
+Brent,futures_start2007,training,vix,D,index points,2260,2251,0,2251,,4,2260
+Brent,futures_start2007,training,gpr,D,index,2260,2260,0,2260,,0,2260
+Brent,futures_start2007,training,term,D,USD/bbl,2260,2248,0,2248,,4,2260
+Brent,futures_start2007,validation,vix,D,index points,1020,999,0,999,,3,1020
+Brent,futures_start2007,validation,gpr,D,index,1020,1020,0,1020,,0,1020
+Brent,futures_start2007,validation,term,D,USD/bbl,1020,998,0,998,,4,1020
+Brent,futures_start2007,later,vix,D,index points,1078,1066,0,1066,,3,1078
+Brent,futures_start2007,later,gpr,D,index,1078,1078,0,1078,,0,1078
+Brent,futures_start2007,later,term,D,USD/bbl,1078,1051,0,1051,,4,1078
+WTI,first_print,training,vix,D,index points,990,988,0,988,,4,990
+WTI,first_print,training,gpr,D,index,990,990,0,990,,0,990
+WTI,first_print,training,inventory_first,W,million bbl,990,208,208,208,5,11,0
+WTI,first_print,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,first_print,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,first_print,validation,inventory_first,W,million bbl,1001,208,208,208,5,13,0
+WTI,first_print,later,vix,D,index points,216,216,0,216,,3,216
+WTI,first_print,later,gpr,D,index,216,216,0,216,,0,216
+WTI,first_print,later,inventory_first,W,million bbl,216,43,43,43,5,28,0
+WTI,revised_inventory,training,vix,D,index points,3639,3632,0,3632,,6,3639
+WTI,revised_inventory,training,gpr,D,index,3639,3639,0,3639,,0,3639
+WTI,revised_inventory,training,inventory_revised,W,million bbl,3639,834,208,834,5,11,2649
+WTI,revised_inventory,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,revised_inventory,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,revised_inventory,validation,inventory_revised,W,million bbl,1001,208,208,208,5,13,0
+WTI,revised_inventory,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,revised_inventory,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,revised_inventory,later,inventory_revised,W,million bbl,1703,356,43,356,5,14,1497
+WTI,production,training,vix,D,index points,3575,3568,0,3568,,6,3575
+WTI,production,training,gpr,D,index,3575,3575,0,3575,,0,3575
+WTI,production,training,production,M,pct,3575,189,0,189,,30,3575
+WTI,production,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,production,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,production,validation,production,M,pct,1001,49,0,49,,30,1001
+WTI,production,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,production,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,production,later,production,M,pct,1703,83,1,83,22,42,1674
+WTI,futures,training,vix,D,index points,3573,3567,0,3567,,4,3573
+WTI,futures,training,gpr,D,index,3573,3573,0,3573,,0,3573
+WTI,futures,training,term,D,USD/bbl,3573,3536,0,3536,,5,3573
+WTI,futures,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,futures,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,futures,validation,term,D,USD/bbl,1001,994,0,994,,4,1001
+WTI,futures,later,vix,D,index points,1066,1066,0,1066,,3,1066
+WTI,futures,later,gpr,D,index,1066,1066,0,1066,,0,1066
+WTI,futures,later,term,D,USD/bbl,1066,1066,0,1066,,4,1066
+WTI,first_print_ovx,training,vix,D,index points,990,988,0,988,,4,990
+WTI,first_print_ovx,training,gpr,D,index,990,990,0,990,,0,990
+WTI,first_print_ovx,training,inventory_first,W,million bbl,990,208,208,208,5,11,0
+WTI,first_print_ovx,training,ovx,D,index points,990,988,0,988,,4,990
+WTI,first_print_ovx,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,first_print_ovx,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,first_print_ovx,validation,inventory_first,W,million bbl,1001,208,208,208,5,13,0
+WTI,first_print_ovx,validation,ovx,D,index points,1001,1000,0,1000,,3,1001
+WTI,first_print_ovx,later,vix,D,index points,216,216,0,216,,3,216
+WTI,first_print_ovx,later,gpr,D,index,216,216,0,216,,0,216
+WTI,first_print_ovx,later,inventory_first,W,million bbl,216,43,43,43,5,28,0
+WTI,first_print_ovx,later,ovx,D,index points,216,216,0,216,,3,216
+WTI,revised_inventory_ovx,training,vix,D,index points,2122,2120,0,2120,,4,2122
+WTI,revised_inventory_ovx,training,gpr,D,index,2122,2122,0,2122,,0,2122
+WTI,revised_inventory_ovx,training,inventory_revised,W,million bbl,2122,451,208,451,5,11,1132
+WTI,revised_inventory_ovx,training,ovx,D,index points,2122,2120,0,2120,,4,2122
+WTI,revised_inventory_ovx,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,revised_inventory_ovx,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,revised_inventory_ovx,validation,inventory_revised,W,million bbl,1001,208,208,208,5,13,0
+WTI,revised_inventory_ovx,validation,ovx,D,index points,1001,1000,0,1000,,3,1001
+WTI,revised_inventory_ovx,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,revised_inventory_ovx,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,revised_inventory_ovx,later,inventory_revised,W,million bbl,1703,356,43,356,5,14,1497
+WTI,revised_inventory_ovx,later,ovx,D,index points,1703,1703,0,1703,,3,1703
+WTI,production_ovx,training,vix,D,index points,2122,2120,0,2120,,4,2122
+WTI,production_ovx,training,gpr,D,index,2122,2122,0,2122,,0,2122
+WTI,production_ovx,training,production,M,pct,2122,105,0,105,,30,2122
+WTI,production_ovx,training,ovx,D,index points,2122,2120,0,2120,,4,2122
+WTI,production_ovx,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,production_ovx,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,production_ovx,validation,production,M,pct,1001,49,0,49,,30,1001
+WTI,production_ovx,validation,ovx,D,index points,1001,1000,0,1000,,3,1001
+WTI,production_ovx,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,production_ovx,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,production_ovx,later,production,M,pct,1703,83,1,83,22,42,1674
+WTI,production_ovx,later,ovx,D,index points,1703,1703,0,1703,,3,1703
+WTI,futures_ovx,training,vix,D,index points,2122,2120,0,2120,,4,2122
+WTI,futures_ovx,training,gpr,D,index,2122,2122,0,2122,,0,2122
+WTI,futures_ovx,training,term,D,USD/bbl,2122,2118,0,2118,,4,2122
+WTI,futures_ovx,training,ovx,D,index points,2122,2120,0,2120,,4,2122
+WTI,futures_ovx,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,futures_ovx,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,futures_ovx,validation,term,D,USD/bbl,1001,994,0,994,,4,1001
+WTI,futures_ovx,validation,ovx,D,index points,1001,1000,0,1000,,3,1001
+WTI,futures_ovx,later,vix,D,index points,1066,1066,0,1066,,3,1066
+WTI,futures_ovx,later,gpr,D,index,1066,1066,0,1066,,0,1066
+WTI,futures_ovx,later,term,D,USD/bbl,1066,1066,0,1066,,4,1066
+WTI,futures_ovx,later,ovx,D,index points,1066,1066,0,1066,,3,1066
+WTI,joint,training,vix,D,index points,3575,3568,0,3568,,6,3575
+WTI,joint,training,gpr,D,index,3575,3575,0,3575,,0,3575
+WTI,joint,training,inventory_revised,W,million bbl,3575,819,208,819,5,11,2585
+WTI,joint,training,production,M,pct,3575,189,0,189,,30,3575
+WTI,joint,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,joint,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,joint,validation,inventory_revised,W,million bbl,1001,208,208,208,5,13,0
+WTI,joint,validation,production,M,pct,1001,49,0,49,,30,1001
+WTI,joint,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,joint,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,joint,later,inventory_revised,W,million bbl,1703,356,43,356,5,14,1497
+WTI,joint,later,production,M,pct,1703,83,1,83,22,42,1674
+WTI,joint_ovx,training,vix,D,index points,2122,2120,0,2120,,4,2122
+WTI,joint_ovx,training,gpr,D,index,2122,2122,0,2122,,0,2122
+WTI,joint_ovx,training,inventory_revised,W,million bbl,2122,451,208,451,5,11,1132
+WTI,joint_ovx,training,production,M,pct,2122,105,0,105,,30,2122
+WTI,joint_ovx,training,ovx,D,index points,2122,2120,0,2120,,4,2122
+WTI,joint_ovx,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,joint_ovx,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,joint_ovx,validation,inventory_revised,W,million bbl,1001,208,208,208,5,13,0
+WTI,joint_ovx,validation,production,M,pct,1001,49,0,49,,30,1001
+WTI,joint_ovx,validation,ovx,D,index points,1001,1000,0,1000,,3,1001
+WTI,joint_ovx,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,joint_ovx,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,joint_ovx,later,inventory_revised,W,million bbl,1703,356,43,356,5,14,1497
+WTI,joint_ovx,later,production,M,pct,1703,83,1,83,22,42,1674
+WTI,joint_ovx,later,ovx,D,index points,1703,1703,0,1703,,3,1703
+WTI,vintage_matched_first,training,vix,D,index points,990,988,0,988,,4,990
+WTI,vintage_matched_first,training,gpr,D,index,990,990,0,990,,0,990
+WTI,vintage_matched_first,training,inventory_first,W,million bbl,990,208,208,208,5,11,0
+WTI,vintage_matched_first,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,vintage_matched_first,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,vintage_matched_first,validation,inventory_first,W,million bbl,1001,208,208,208,5,13,0
+WTI,vintage_matched_first,later,vix,D,index points,206,206,0,206,,3,206
+WTI,vintage_matched_first,later,gpr,D,index,206,206,0,206,,0,206
+WTI,vintage_matched_first,later,inventory_first,W,million bbl,206,43,43,43,5,14,0
+WTI,vintage_matched_revised,training,vix,D,index points,990,988,0,988,,4,990
+WTI,vintage_matched_revised,training,gpr,D,index,990,990,0,990,,0,990
+WTI,vintage_matched_revised,training,inventory_revised,W,million bbl,990,208,208,208,5,11,0
+WTI,vintage_matched_revised,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,vintage_matched_revised,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,vintage_matched_revised,validation,inventory_revised,W,million bbl,1001,208,208,208,5,13,0
+WTI,vintage_matched_revised,later,vix,D,index points,206,206,0,206,,3,206
+WTI,vintage_matched_revised,later,gpr,D,index,206,206,0,206,,0,206
+WTI,vintage_matched_revised,later,inventory_revised,W,million bbl,206,43,43,43,5,14,0
+WTI,inventory_abs,training,vix,D,index points,990,988,0,988,,4,990
+WTI,inventory_abs,training,gpr,D,index,990,990,0,990,,0,990
+WTI,inventory_abs,training,inventory_abs,W,million bbl,990,208,208,208,5,11,0
+WTI,inventory_abs,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,inventory_abs,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,inventory_abs,validation,inventory_abs,W,million bbl,1001,208,208,208,5,13,0
+WTI,inventory_abs,later,vix,D,index points,216,216,0,216,,3,216
+WTI,inventory_abs,later,gpr,D,index,216,216,0,216,,0,216
+WTI,inventory_abs,later,inventory_abs,W,million bbl,216,43,43,43,5,28,0
+WTI,inventory_pct,training,vix,D,index points,990,988,0,988,,4,990
+WTI,inventory_pct,training,gpr,D,index,990,990,0,990,,0,990
+WTI,inventory_pct,training,inventory_pct,W,million bbl,990,208,208,208,5,11,0
+WTI,inventory_pct,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,inventory_pct,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,inventory_pct,validation,inventory_pct,W,million bbl,1001,208,208,208,5,13,0
+WTI,inventory_pct,later,vix,D,index points,216,216,0,216,,3,216
+WTI,inventory_pct,later,gpr,D,index,216,216,0,216,,0,216
+WTI,inventory_pct,later,inventory_pct,W,million bbl,216,43,43,43,5,28,0
+WTI,us_mom,training,vix,D,index points,3639,3632,0,3632,,6,3639
+WTI,us_mom,training,gpr,D,index,3639,3639,0,3639,,0,3639
+WTI,us_mom,training,us_mom,M,pct,3639,193,0,193,,30,3639
+WTI,us_mom,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,us_mom,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,us_mom,validation,us_mom,M,pct,1001,49,0,49,,30,1001
+WTI,us_mom,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,us_mom,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,us_mom,later,us_mom,M,pct,1703,83,1,83,22,42,1674
+WTI,world_yoy,training,vix,D,index points,3526,3519,0,3519,,6,3526
+WTI,world_yoy,training,gpr,D,index,3526,3526,0,3526,,0,3526
+WTI,world_yoy,training,world_yoy,M,pct,3526,187,0,187,,30,3526
+WTI,world_yoy,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,world_yoy,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,world_yoy,validation,world_yoy,M,pct,1001,49,0,49,,30,1001
+WTI,world_yoy,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,world_yoy,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,world_yoy,later,world_yoy,M,pct,1703,82,0,82,,30,1703
+WTI,opec_yoy,training,vix,D,index points,3526,3519,0,3519,,6,3526
+WTI,opec_yoy,training,gpr,D,index,3526,3526,0,3526,,0,3526
+WTI,opec_yoy,training,opec_yoy,M,pct,3526,187,0,187,,30,3526
+WTI,opec_yoy,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,opec_yoy,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,opec_yoy,validation,opec_yoy,M,pct,1001,49,0,49,,30,1001
+WTI,opec_yoy,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,opec_yoy,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,opec_yoy,later,opec_yoy,M,pct,1703,82,0,82,,30,1703
+WTI,term_pct,training,vix,D,index points,3572,3566,0,3566,,4,3572
+WTI,term_pct,training,gpr,D,index,3572,3572,0,3572,,0,3572
+WTI,term_pct,training,term_pct,D,USD/bbl,3572,3535,0,3535,,5,3572
+WTI,term_pct,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,term_pct,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,term_pct,validation,term_pct,D,USD/bbl,1001,994,0,994,,4,1001
+WTI,term_pct,later,vix,D,index points,1065,1065,0,1065,,3,1065
+WTI,term_pct,later,gpr,D,index,1065,1065,0,1065,,0,1065
+WTI,term_pct,later,term_pct,D,USD/bbl,1065,1065,0,1065,,4,1065
+WTI,contango,training,vix,D,index points,3573,3567,0,3567,,4,3573
+WTI,contango,training,gpr,D,index,3573,3573,0,3573,,0,3573
+WTI,contango,training,contango,D,USD/bbl,3573,3536,0,3536,,5,3573
+WTI,contango,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,contango,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,contango,validation,contango,D,USD/bbl,1001,994,0,994,,4,1001
+WTI,contango,later,vix,D,index points,1066,1066,0,1066,,3,1066
+WTI,contango,later,gpr,D,index,1066,1066,0,1066,,0,1066
+WTI,contango,later,contango,D,USD/bbl,1066,1066,0,1066,,4,1066
+WTI,distillate,training,vix,D,index points,3639,3632,0,3632,,6,3639
+WTI,distillate,training,gpr,D,index,3639,3639,0,3639,,0,3639
+WTI,distillate,training,distillate,W,million bbl,3639,834,208,834,5,11,2649
+WTI,distillate,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,distillate,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,distillate,validation,distillate,W,million bbl,1001,208,208,208,5,13,0
+WTI,distillate,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,distillate,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,distillate,later,distillate,W,million bbl,1703,356,43,356,5,14,1497
+WTI,refinery,training,vix,D,index points,3639,3632,0,3632,,6,3639
+WTI,refinery,training,gpr,D,index,3639,3639,0,3639,,0,3639
+WTI,refinery,training,refinery,W,pp,3639,834,208,834,5,11,2649
+WTI,refinery,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,refinery,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,refinery,validation,refinery,W,pp,1001,208,208,208,5,13,0
+WTI,refinery,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,refinery,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,refinery,later,refinery,W,pp,1703,356,43,356,5,14,1497
+WTI,consumption,training,vix,D,index points,3575,3568,0,3568,,6,3575
+WTI,consumption,training,gpr,D,index,3575,3575,0,3575,,0,3575
+WTI,consumption,training,consumption,M,pct,3575,189,0,189,,30,3575
+WTI,consumption,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,consumption,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,consumption,validation,consumption,M,pct,1001,49,0,49,,30,1001
+WTI,consumption,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,consumption,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,consumption,later,consumption,M,pct,1703,83,1,83,22,42,1674
+WTI,inventory_delayed,training,vix,D,index points,3624,3617,0,3617,,6,3624
+WTI,inventory_delayed,training,gpr,D,index,3624,3624,0,3624,,0,3624
+WTI,inventory_delayed,training,inventory_delayed,W,million bbl,3624,830,207,830,12,11,2639
+WTI,inventory_delayed,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,inventory_delayed,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,inventory_delayed,validation,inventory_delayed,W,million bbl,1001,208,208,208,12,13,0
+WTI,inventory_delayed,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,inventory_delayed,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,inventory_delayed,later,inventory_delayed,W,million bbl,1703,356,43,356,12,14,1494
+WTI,production_delayed,training,vix,D,index points,3556,3549,0,3549,,6,3556
+WTI,production_delayed,training,gpr,D,index,3556,3556,0,3556,,0,3556
+WTI,production_delayed,training,production_delayed,M,pct,3556,188,0,188,,30,3556
+WTI,production_delayed,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,production_delayed,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,production_delayed,validation,production_delayed,M,pct,1001,49,0,49,,30,1001
+WTI,production_delayed,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,production_delayed,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,production_delayed,later,production_delayed,M,pct,1703,83,1,83,49.5,43,1675
+WTI,revised_inventory_start2007,training,vix,D,index points,2209,2206,0,2206,,4,2209
+WTI,revised_inventory_start2007,training,gpr,D,index,2209,2209,0,2209,,0,2209
+WTI,revised_inventory_start2007,training,inventory_revised,W,million bbl,2209,470,208,470,5,11,1219
+WTI,revised_inventory_start2007,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,revised_inventory_start2007,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,revised_inventory_start2007,validation,inventory_revised,W,million bbl,1001,208,208,208,5,13,0
+WTI,revised_inventory_start2007,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,revised_inventory_start2007,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,revised_inventory_start2007,later,inventory_revised,W,million bbl,1703,356,43,356,5,14,1497
+WTI,production_start2007,training,vix,D,index points,2209,2206,0,2206,,4,2209
+WTI,production_start2007,training,gpr,D,index,2209,2209,0,2209,,0,2209
+WTI,production_start2007,training,production,M,pct,2209,109,0,109,,30,2209
+WTI,production_start2007,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,production_start2007,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,production_start2007,validation,production,M,pct,1001,49,0,49,,30,1001
+WTI,production_start2007,later,vix,D,index points,1703,1703,0,1703,,3,1703
+WTI,production_start2007,later,gpr,D,index,1703,1703,0,1703,,0,1703
+WTI,production_start2007,later,production,M,pct,1703,83,1,83,22,42,1674
+WTI,futures_start2007,training,vix,D,index points,2207,2204,0,2204,,4,2207
+WTI,futures_start2007,training,gpr,D,index,2207,2207,0,2207,,0,2207
+WTI,futures_start2007,training,term,D,USD/bbl,2207,2201,0,2201,,4,2207
+WTI,futures_start2007,validation,vix,D,index points,1001,1000,0,1000,,3,1001
+WTI,futures_start2007,validation,gpr,D,index,1001,1001,0,1001,,0,1001
+WTI,futures_start2007,validation,term,D,USD/bbl,1001,994,0,994,,4,1001
+WTI,futures_start2007,later,vix,D,index points,1066,1066,0,1066,,3,1066
+WTI,futures_start2007,later,gpr,D,index,1066,1066,0,1066,,0,1066
+WTI,futures_start2007,later,term,D,USD/bbl,1066,1066,0,1066,,4,1066

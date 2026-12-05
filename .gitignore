@@ -49,3 +49,6 @@ data/stage13/OPECshocks_shared_Jun25.xlsx
 
 # Stage 18 local aligned inputs and figures that expose controlled observations.
 /data/stage18/
+
+# Stage 19 fitted paths, controlled predictor ledgers and resumable numerical caches.
+/data/stage19/

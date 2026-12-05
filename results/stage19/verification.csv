@@ -1,0 +1,19 @@
+check,detail,status
+Four-covariate segmented likelihood and hidden path enumeration,maximum discrepancy 1.78e-15,pass
+Gaussian and standardized Student-t analytic gradients,maximum absolute finite-difference discrepancy 1.47e-09,pass
+"Zero-slope nesting, valid transitions and label exchange",maximum restricted likelihood discrepancy 0,pass
+Prior-stage preservation,"1,630 pre-existing files; changed: []",pass
+Stage 17 and Stage 18 verified prerequisites,Both prerequisite verifiers were replayed before estimation.,pass
+"Information at return origin, freshness and path resets","866,434 predictor-origin cells",pass
+Release and sample counts,"528 ledgers; no discrepancies between releases, updates and split counts",pass
+First-print inventory arithmetic and reference vintages,459 archived rows match official changes; 8 level differences within printed precision,pass
+"Futures curve, scale and coverage","5,779 eligible Brent origins; includes the 1999 warm-up settlement from the raw EIA workbooks",pass
+"Matched model grid, training-only scaling and cache fingerprints",400 cells and 358 unique model-data fingerprints; 0 errors,pass
+"Likelihood criteria, nesting and ordered reference states",504 nested pairs; max restricted likelihood replay error 9.09e-13,pass
+"Matched forecast origins, target dates and recomputed QLIKE","1,983,272 fitted or sequential rows; max score discrepancy 5.77e-11",pass
+"Independent sequential MS and MS-GARCH variance, posterior and scoring",Matched fixtures on the complete Brent production and WTI futures paths; max error 4.95e-10,pass
+"Paired forecast differences and 4,000-draw interval",Recomputed all Brent first-print validation QLIKE differences and a block-20 interval by explicit index draws.,pass
+"Conditional simulations, refits and Holm calculations","Six matched tests, 1,194 retained LR draws; replayed a restricted/extended fit pair using its saved seed.",pass
+Conditional transition-effect refits and interval eligibility,25 models met the retained-draw threshold; failed refits and unavailable intervals remain in the ledger,pass
+"Frequency-aligned outcomes, timing and aggregation",45 period forecasts independently recovered from daily paths; max error 5.6e-11,pass
+"Figure files, checksums and underlying values",16 PNG and SVG files; independently checked chart inventory units and values,pass

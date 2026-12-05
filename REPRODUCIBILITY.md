@@ -98,3 +98,22 @@ python code/stage18/verify.py
 ```
 
 The [Stage 18 report](results/stage18/REPORT.md) includes the matching rules, timing assumptions and date limits. The [figure index](results/stage18/figure_index.csv) records the source tables and file checksums.
+
+## Stage 19 economic regime models
+
+Use the pinned Stage 17 panels and the repository Python environment. Stage 19 reuses the Stage 16 likelihood and score. Detailed daily forecast paths, effect draws and restartable fits are written under the ignored `data/stage19/` directory.
+
+```powershell
+python code/stage19/design.py
+python code/stage19/verify.py --gate
+python code/stage19/fit_models.py fixed --workers 10
+python code/stage19/fit_models.py garch --workers 8
+python code/stage19/bootstrap.py lr --workers 8
+python code/stage19/summarize.py
+python code/stage19/bootstrap.py effect --workers 16
+python code/stage19/summarize.py
+python code/stage19/plot.py
+python code/stage19/verify.py
+```
+
+The first summary identifies fits that require conditional effect intervals. The second summary includes those results and regenerates the same matched forecast paths. Bootstrap draws are resumable. Read the [Stage 19 report](results/stage19/REPORT.md) for the estimation samples, diagnostics and interpretation.

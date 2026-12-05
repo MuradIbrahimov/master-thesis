@@ -1,0 +1,20 @@
+{
+  "baseline": "d0866e504c98fbe03034ae6e0b863ea7320931d4",
+  "primary_LR": [
+    "first_print: Brent Student-t MS-V vs MS-VF",
+    "production: Brent Student-t MS-V vs MS-VF",
+    "futures: Brent Student-t MS-V vs MS-VF",
+    "first_print: WTI Student-t MS-V vs MS-VF",
+    "production: WTI Student-t MS-V vs MS-VF",
+    "futures: WTI Student-t MS-V vs MS-VF"
+  ],
+  "primary_LR_selection": "Each market and one factor per hypothesis. Signed first print, US YoY, dollar spread.",
+  "pilot": 49,
+  "primary_valid": 199,
+  "extend_rule": "999 if provisional Holm cutoff lies in the MC interval and the point p is within 0.012 of it",
+  "forecast_bootstrap_draws": 4000,
+  "fixed_parameters": "Training only through 2015, held fixed through validation and later. Sensitivity starts in 2007.",
+  "path": "Reset at unavailable predictors or discontinuous observed returns. Update both GARCH states on every return within a segment.",
+  "bootstrap_design": "Conditional parametric LR with fixed predictor designs and same resets, paired moving blocks for forecast losses",
+  "seed": 191026
+}

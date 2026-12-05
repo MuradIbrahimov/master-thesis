@@ -1,0 +1,401 @@
+market,sample,family,kind,tag,model,terms,status,start_year,sample_group,train_n,cache
+Brent,first_print,G,MS,C,MS-C-G,,valid,2000,primary,1005,4f57a9216b5bb0c7b46093c2ec6d664bf2894affd018630b640641245f23855c
+Brent,first_print,G,MS,V,MS-V-G,vix,valid,2000,primary,1005,d732c9a8551b4a6b04206380dbbdaadfffc0e667a6acc120dcdcf0b2ac5049a9
+Brent,first_print,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,primary,1005,9508cb26a55dd5bc5c7ff9a33348de018a3780f800921e9b8aae41614f94de45
+Brent,first_print,G,MS,F,MS-F-G,inventory_first,valid,2000,primary,1005,52648df66d43d7631c1a8fa496aae3ca0a50f0f699d4857d767e66465bc17972
+Brent,first_print,G,MS,VF,MS-VF-G,vix + inventory_first,valid,2000,primary,1005,26e322dd38b09d24af9b668f89bdb65399adcf92a69c8374fdf11e27403822b6
+Brent,first_print,G,MS,GVF,MS-GVF-G,vix + gpr + inventory_first,valid,2000,primary,1005,d3fccfdb2910576d22db779fd60e46ed9b232eddfbe37e5bb716338a2820b8f5
+Brent,first_print,G,CV,CV,CV-G,,valid,2000,primary,1005,00a7ebb14f1e878842e25c41166fefa92b59e3eeaa7a9c80cbd1682a12212a37
+Brent,first_print,G,GARCH,GARCH,GARCH-G,,valid,2000,primary,1005,b46ccfe8d945e9efd4cf5b36e6325c4c3490f5ef57984b3f075eb93d120adeb8
+Brent,first_print,G,MG,C,MG-C-G,,valid,2000,primary,1005,9aeb295882c9bf6995bf3996211439365f82324df9cefdde4b5f55b2f6d2190f
+Brent,first_print,G,MG,V,MG-V-G,vix,valid,2000,primary,1005,e451fdf22707ad544e0e120fd2acf965e58faceb0773923d16aa03e89e9428f3
+Brent,first_print,G,MG,GV,MG-GV-G,vix + gpr,valid,2000,primary,1005,b816c92bd3baf6e575752f6b55801781a9ad2187ee6c693951c18284399c6e6e
+Brent,first_print,G,MG,VF,MG-VF-G,vix + inventory_first,valid,2000,primary,1005,a87b2283abb60d97d88a183ea2228c0703c3d6ecc21567e6dcb2df7e48d4caf7
+Brent,first_print,G,MG,GVF,MG-GVF-G,vix + gpr + inventory_first,valid,2000,primary,1005,7192c760b1fab83714bdfa9a076d9baedf39e92926628830605267d94dfe9661
+Brent,first_print,T,MS,C,MS-C-T,,valid,2000,primary,1005,426979334ed385c135f6680835177753041ed10bb87809c96c096570d4deba07
+Brent,first_print,T,MS,V,MS-V-T,vix,valid,2000,primary,1005,1b90046619681ee251e4dba3c68dc2cb38f633c48be76279726a819abe3a8b07
+Brent,first_print,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,primary,1005,45656dc1f07fa59ec5553b3f059fff68f158e189b359741223933ba52ccee8b6
+Brent,first_print,T,MS,F,MS-F-T,inventory_first,valid,2000,primary,1005,5e39559a3dc9f7a33821a98780416d6960438d4629c0129fb56a41fd8eeda0b3
+Brent,first_print,T,MS,VF,MS-VF-T,vix + inventory_first,valid,2000,primary,1005,6006ac81ba8d0188ed1a0698d4c3e0ae40b5073eb1c10166ee8f197523cbca06
+Brent,first_print,T,MS,GVF,MS-GVF-T,vix + gpr + inventory_first,valid,2000,primary,1005,ef94b1a3d4d83b1029e59ef0373d82e668326cdc105938534569fdf07cb5c87d
+Brent,first_print,T,CV,CV,CV-T,,valid,2000,primary,1005,e2413afd4a1f410b5322f40c75aeeb1001f8c5d5382279de7219c060094b2e0f
+Brent,first_print,T,GARCH,GARCH,GARCH-T,,valid,2000,primary,1005,98b6dfdaf9ec6ed8359ea3268d95f299108662681d3f1ce5fd3b7a97070799f8
+Brent,first_print,T,MG,C,MG-C-T,,valid,2000,primary,1005,49618fd9d52881af49193b2d68c61d0f61931205f9a6196f1db7d89d5fd637cf
+Brent,first_print,T,MG,V,MG-V-T,vix,valid,2000,primary,1005,40e8913a80857ef9f709d0c2393cf442230e9acce08d72af2eff8750effb593d
+Brent,first_print,T,MG,GV,MG-GV-T,vix + gpr,valid,2000,primary,1005,143d5fb7b2ed859a75c53c4e34255bfb67353e12c648f00bd2eed9aa9833b8a7
+Brent,first_print,T,MG,VF,MG-VF-T,vix + inventory_first,valid,2000,primary,1005,03a404c20e33a76b740a40ba44c3428e103f74e9bfeca6ca614563b81206044d
+Brent,first_print,T,MG,GVF,MG-GVF-T,vix + gpr + inventory_first,valid,2000,primary,1005,9cd81a588399778f7d8215d23475f8a32cf0dd1901f38f2e4dd7e14810305724
+Brent,revised_inventory,G,MS,C,MS-C-G,,valid,2000,primary,3749,47d77fde6f87e607d627a919eab4d584549ca61a269df1acd89942de74e37390
+Brent,revised_inventory,G,MS,V,MS-V-G,vix,valid,2000,primary,3749,f3edcd5dc8a87a9ef04b829194ea7a2c2fb196b1d5cc80a81292b3889760fde3
+Brent,revised_inventory,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,primary,3749,fad94af2dde2ee3a97ce17143790e790a79be5870a4917c28cd5af947fc3be82
+Brent,revised_inventory,G,MS,F,MS-F-G,inventory_revised,valid,2000,primary,3749,6229427aad69f28abaec5e151cc25d12a214558e0ec6c49216ce48520593c473
+Brent,revised_inventory,G,MS,VF,MS-VF-G,vix + inventory_revised,valid,2000,primary,3749,aff0f98794330a6afb5c1122756d218b0bf29cfcdb6ccdcc1d93ad345fb096ca
+Brent,revised_inventory,G,MS,GVF,MS-GVF-G,vix + gpr + inventory_revised,valid,2000,primary,3749,944d219da1878678dafecf479b665ca9e47c0b7851480130c4fafd2bf23da229
+Brent,revised_inventory,G,CV,CV,CV-G,,valid,2000,primary,3749,f34866c8542e6c7909578c38037557a1e9fd00f544b22f4bbe05650aa0443cfc
+Brent,revised_inventory,G,GARCH,GARCH,GARCH-G,,valid,2000,primary,3749,42fec6c5ddc99bc21f60fe99b03c0805050d695d5458311f9233c7bcb50910f2
+Brent,revised_inventory,G,MG,C,MG-C-G,,valid,2000,primary,3749,d652691f033df29e2cff9823e04c6ae854f21c428720679e98e8c47fe9971ac3
+Brent,revised_inventory,G,MG,V,MG-V-G,vix,valid,2000,primary,3749,ab3e14bd45702fd25aa99ed4e389756b8b671b2d132fb8b6ca153ea452bf4347
+Brent,revised_inventory,G,MG,GV,MG-GV-G,vix + gpr,valid,2000,primary,3749,70ced613fd1c5601d0cbbaa36771d40a9fd96c26e7d1faf8d66e284d58af145e
+Brent,revised_inventory,G,MG,VF,MG-VF-G,vix + inventory_revised,valid,2000,primary,3749,48a32b362fc69ebea420d1141e607c11a0713ba25e789f6ff822c491dad5a990
+Brent,revised_inventory,G,MG,GVF,MG-GVF-G,vix + gpr + inventory_revised,valid,2000,primary,3749,abfd8f7bf90a30e84ada8baa005a865c59c620b85092d965245d08177f5bd7c9
+Brent,revised_inventory,T,MS,C,MS-C-T,,valid,2000,primary,3749,c77f9b1d345faad34397c979f93aff196fe36ca21e774de3470be2f739f9d14f
+Brent,revised_inventory,T,MS,V,MS-V-T,vix,valid,2000,primary,3749,8d588e491cbd2009760ffea727d30f6db16c4ae4402da531770603ab8b76064b
+Brent,revised_inventory,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,primary,3749,6bd1d492ee7c76c8ae619b173ee1745b3ec0204652add08c644931651220b142
+Brent,revised_inventory,T,MS,F,MS-F-T,inventory_revised,valid,2000,primary,3749,1de00246c324170c2ac2cdd351e0663b020c0ddab95d334aa029db0b03fab019
+Brent,revised_inventory,T,MS,VF,MS-VF-T,vix + inventory_revised,valid,2000,primary,3749,6dfcf887ddcd3416dc57259d11ac70c7af705836acce8759e9fe0d16be188eef
+Brent,revised_inventory,T,MS,GVF,MS-GVF-T,vix + gpr + inventory_revised,valid,2000,primary,3749,73cbcc8a35ecdf07dfb94c06e48192a941b5b6de520a445d8e5333e41f060c09
+Brent,revised_inventory,T,CV,CV,CV-T,,valid,2000,primary,3749,36752588aafd8f96e23b324a3b981f9cac2a0f609ef8d58fe1386f25a09527fb
+Brent,revised_inventory,T,GARCH,GARCH,GARCH-T,,valid,2000,primary,3749,c23b0ed7a4d2daa114127c68271f69e1681c932dda7f727f085b6ea49a96c8e7
+Brent,revised_inventory,T,MG,C,MG-C-T,,valid,2000,primary,3749,84ee6fabf5f89e05748265ff585d02508357b8d81d81442860719263a48b3ea7
+Brent,revised_inventory,T,MG,V,MG-V-T,vix,valid,2000,primary,3749,aeb164267ec5eaa52d21f067d3ad59403e98d17fc939ba9500be2cfa3ed80162
+Brent,revised_inventory,T,MG,GV,MG-GV-T,vix + gpr,valid,2000,primary,3749,00dc7f79c563af18b875ca82dfccb38bc53cbb847b679ddc42f24b9c9d1507eb
+Brent,revised_inventory,T,MG,VF,MG-VF-T,vix + inventory_revised,valid,2000,primary,3749,a51e183ef0a4c0635fb6ffb02e063ac9d7529a60435569dddf4effd359073923
+Brent,revised_inventory,T,MG,GVF,MG-GVF-T,vix + gpr + inventory_revised,valid,2000,primary,3749,e576a906a55aa7955b40545c2744172262a4a0da504d3f847a7c90fefcf60bf0
+Brent,production,G,MS,C,MS-C-G,,valid,2000,primary,3684,c8454296814084557e607ba28741fab91010e43f665084e64f32c3e946abbcf8
+Brent,production,G,MS,V,MS-V-G,vix,valid,2000,primary,3684,a4e7906dc5f17472210cfd48fbdf09445e685a256d7c4e6ef31a503de058bbb8
+Brent,production,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,primary,3684,15c2d42758a56ea053d59a0e6b06c6cb84fcf29d6d6b7dbcb27cc05232a282e0
+Brent,production,G,MS,F,MS-F-G,production,valid,2000,primary,3684,b8fcc383ced76604f237e372e49b75f71107d309751c792416697a41663a8b36
+Brent,production,G,MS,VF,MS-VF-G,vix + production,valid,2000,primary,3684,a0cb3bf3ecd7e0835a3e87293e761473beace9e724e31d360dd0f4458da7883c
+Brent,production,G,MS,GVF,MS-GVF-G,vix + gpr + production,valid,2000,primary,3684,c0d8d88ddc7b3fb17717d6d9d352f0aa978a9e7f00d80a38cf63665dc0891e4f
+Brent,production,G,CV,CV,CV-G,,valid,2000,primary,3684,61c9aafb1d336483be353efe74aea3172ce73a8a67b572ca1eb0a25a716d06cc
+Brent,production,G,GARCH,GARCH,GARCH-G,,valid,2000,primary,3684,998fbec02646a5a16fff461e6deda5c019eb099afc84da926364b77626785e9e
+Brent,production,G,MG,C,MG-C-G,,valid,2000,primary,3684,bc83fad040578360f6acfe528e9128b89782478d4f8f4a1bba515310487f9a86
+Brent,production,G,MG,V,MG-V-G,vix,valid,2000,primary,3684,2d1101b76a13a0e724a319d4fed7714c2b35f92a0ae24aec3aed6be1a048271e
+Brent,production,G,MG,GV,MG-GV-G,vix + gpr,valid,2000,primary,3684,634ac359e9e65141b7dd1d14d5d3da6c0c4ff42e01f97618c9266fe265ac962f
+Brent,production,G,MG,VF,MG-VF-G,vix + production,valid,2000,primary,3684,e22dbe9e442c60ffcb69f78f814c9aca7713176b630e307eab13d26c79dbe0b3
+Brent,production,G,MG,GVF,MG-GVF-G,vix + gpr + production,valid,2000,primary,3684,3dca57557d027ffb25fc8f6ffd2a2bbdc20df4f51ee3cd93fc9f19a2e8fd5fb6
+Brent,production,T,MS,C,MS-C-T,,valid,2000,primary,3684,a0238a2471a3b5c6c1aa27cdd8c24949018b0e9b89ce4b660f73054a90c0d40b
+Brent,production,T,MS,V,MS-V-T,vix,valid,2000,primary,3684,700c03478a721a6023646abd655ab5c90ff555c7c5a3459de20807a4751ccc9e
+Brent,production,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,primary,3684,8093c9da8a948cfd976ed4349a46f6621f074417130ecde366d64c430bbb7cd5
+Brent,production,T,MS,F,MS-F-T,production,valid,2000,primary,3684,46fdba79142712df2989bcaef31f085e2d123a4d5548a1d6c83079d0bf79742d
+Brent,production,T,MS,VF,MS-VF-T,vix + production,valid,2000,primary,3684,63482c38468b527bb5caa9e312ae7d874ddece7fef4c8a3bbaaab39047f81d41
+Brent,production,T,MS,GVF,MS-GVF-T,vix + gpr + production,valid,2000,primary,3684,d2c0a071980061efe8fdd1c4d609a7d7f090f1c17313993afec4c6ee9d895533
+Brent,production,T,CV,CV,CV-T,,valid,2000,primary,3684,e1027c36865b3f21541332f90feec5fca170b04fe3a89932d87122d85a815039
+Brent,production,T,GARCH,GARCH,GARCH-T,,valid,2000,primary,3684,01c816158cd3b819a605a100d3feb7bd94d9aad264c9aa4157ac54664a77ce95
+Brent,production,T,MG,C,MG-C-T,,valid,2000,primary,3684,a34f38245a117add976ae5f414e3f8cce92d89a3a6d9ed336848f07c39c833b6
+Brent,production,T,MG,V,MG-V-T,vix,valid,2000,primary,3684,01cb9387ebaff5c55ee6cfa38f0593effd78be205408a2f8a740d6d91c53e0a8
+Brent,production,T,MG,GV,MG-GV-T,vix + gpr,valid,2000,primary,3684,25522aec62d3c67f16479dc7547b6f39284188a6e81fae15e9bfb208e6770310
+Brent,production,T,MG,VF,MG-VF-T,vix + production,valid,2000,primary,3684,d8b0feef8909c4771bb107d88ee69cc66bc645f79cd13150b3aca873503a9c43
+Brent,production,T,MG,GVF,MG-GVF-T,vix + gpr + production,valid,2000,primary,3684,81d679eef50ff7e70982591c584240dad82eb456d4ef25c10334e48e9eabd989
+Brent,futures,G,MS,C,MS-C-G,,valid,2000,primary,3681,07d554fc5cd2076280e6444f73c34178645e65e57a0a595ff7bdd0e217dd894d
+Brent,futures,G,MS,V,MS-V-G,vix,valid,2000,primary,3681,1965d63d3262d3e9be20b59883ea97377749d39ea55a4a1686907b7b7e641bbf
+Brent,futures,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,primary,3681,0aae1deffe3684585ad5decc0ca423d935f97ab271a138533276e05de236f949
+Brent,futures,G,MS,F,MS-F-G,term,valid,2000,primary,3681,be14183be4d5a142341128ad86156db6e555efa8e8610ac69da8fd97f4d3ecea
+Brent,futures,G,MS,VF,MS-VF-G,vix + term,valid,2000,primary,3681,9e23e181fec7c116f0680bbfe8e7f647d894ebbcab1cebe57ec76e49522466be
+Brent,futures,G,MS,GVF,MS-GVF-G,vix + gpr + term,valid,2000,primary,3681,c69a833a3d6b0a9a2e0a5d2c55a1ad7f07d52712955ae32a2c13dd3351e71ebe
+Brent,futures,G,CV,CV,CV-G,,valid,2000,primary,3681,ca1210da328803fa14222783e61836a583d858bdf58533c2c4ecb9e34668951f
+Brent,futures,G,GARCH,GARCH,GARCH-G,,valid,2000,primary,3681,b2083049b41f18cf7509fb6abd193cdb20ee555113cee3176e381b42d37efa84
+Brent,futures,G,MG,C,MG-C-G,,valid,2000,primary,3681,6b1c93a01081ea30cc58fb1ae07d56d5237a6f2e81ad26f8b5430482619ca805
+Brent,futures,G,MG,V,MG-V-G,vix,valid,2000,primary,3681,5894ddeac379a3c5d984ba7ad9525bc3e276628de0dd33d676501f2c42c757d7
+Brent,futures,G,MG,GV,MG-GV-G,vix + gpr,valid,2000,primary,3681,61b9617d471372d8f65d574efcbc885a28d4c8557387b557a5a4ed12a5ad74a4
+Brent,futures,G,MG,VF,MG-VF-G,vix + term,valid,2000,primary,3681,4edba0e7765507c4c9a06ca097deb5133fd69c310e0c1023ae164d60d6cb91c6
+Brent,futures,G,MG,GVF,MG-GVF-G,vix + gpr + term,valid,2000,primary,3681,b431e25ad94bd8a0eaae41abafd08090380bf96fd3046786b87ca3686faf7b76
+Brent,futures,T,MS,C,MS-C-T,,valid,2000,primary,3681,fe45fe7b4e0a242c87e44f6c13f08de1170d0658e816c2af37d5b2d7a80c3ce0
+Brent,futures,T,MS,V,MS-V-T,vix,valid,2000,primary,3681,a71943bee21d7b7f88ca1b53bc17597c997ff0cd7e28fdda169d29aad722d40b
+Brent,futures,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,primary,3681,00218c6dc78fef0ea598c953da9b54c3d009864020579c5bbcebf4c9e96b9392
+Brent,futures,T,MS,F,MS-F-T,term,valid,2000,primary,3681,41318e0c8c99e392c879f605bc6b8242a29ed6b6313568b08873bd70bd93729e
+Brent,futures,T,MS,VF,MS-VF-T,vix + term,valid,2000,primary,3681,02ed0f06d78d07c791c32bd094f6c53b86f03a1199548ced7314efcdbec8d125
+Brent,futures,T,MS,GVF,MS-GVF-T,vix + gpr + term,valid,2000,primary,3681,52763fb4d9eb53976f120aea5f486d13dc2d343066f68cdfc74ea9ba54846efc
+Brent,futures,T,CV,CV,CV-T,,valid,2000,primary,3681,0c2ab6cdfc0e619e42d2b25e8943d5031eac194040bee41722423d7b6cd174ed
+Brent,futures,T,GARCH,GARCH,GARCH-T,,valid,2000,primary,3681,3e537d1441c915c41f91dfda045115d1423a3fb6db72c824317fe7af5d564217
+Brent,futures,T,MG,C,MG-C-T,,valid,2000,primary,3681,ac972b3d7d799d923121bb976ad9898cc0c648c20f907e0c6f312d431a7eaa0b
+Brent,futures,T,MG,V,MG-V-T,vix,valid,2000,primary,3681,31e7928d4301b2301dcb9a91e52e2fa1344459a8a3d1ba30e46e035b390c3a5a
+Brent,futures,T,MG,GV,MG-GV-T,vix + gpr,valid,2000,primary,3681,a338b58b4db5d00d9c2ff2211b9e95261a98114112e1421d13550c84670de0a1
+Brent,futures,T,MG,VF,MG-VF-T,vix + term,valid,2000,primary,3681,471403896c2f5d1a2fffe225482e8deca2250494f503f19a3a77cd1cd3fc8e08
+Brent,futures,T,MG,GVF,MG-GVF-T,vix + gpr + term,valid,2000,primary,3681,2ad853d55f01af65a9e833ec78f006a99fc4760e90588f4ee61b4546940293e2
+Brent,first_print_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,ovx,1005,d5f6243ca307baff7f36148bb04018479e618fc1af5804ffd08d3e655c590365
+Brent,first_print_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,ovx,1005,b0554e09c13648255bc8ebf3d4edd5513b8962b9572be509acd9fba76d5a663c
+Brent,first_print_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + inventory_first,valid,2000,ovx,1005,39b5701ce2971bddb74349554579dc401be3e66ed229cfa4958fb0c70953b49f
+Brent,first_print_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + inventory_first,valid,2000,ovx,1005,6a8bfbc2c1bc5cb1d3e6650a8a18a074acc46265fa105ecf29795dcd44765cd1
+Brent,first_print_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,ovx,1005,1355839b81d88eed24bb52746b183bc097289d37aee40980546e67db7eb3a680
+Brent,first_print_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,ovx,1005,7f1d8feed689341afdd3468dacf4686947399d2bbe6de925f9a70bbc92e4e2e7
+Brent,first_print_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + inventory_first,valid,2000,ovx,1005,f7546819341cc6acd6117a04ab1d77e034ec08946eaf3b3e27bdf5debe46bf0b
+Brent,first_print_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + inventory_first,valid,2000,ovx,1005,e92281fe1cfd922727420a911ab8a4e726548d328a745a3eb32b708700d22a18
+Brent,revised_inventory_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,ovx,2174,bb553208f23ebd1602a2683cdc86b70405b91d12aabe6f534869ea5ecd0280a7
+Brent,revised_inventory_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,ovx,2174,7e431082fa1a827b2035ad65a98971aa6f168cb638c5d5d1308e938a853c3e34
+Brent,revised_inventory_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + inventory_revised,valid,2000,ovx,2174,5d7feb5bd14dca660b47e9cf17571a3b791d29698afda32a55c7357ee7399a01
+Brent,revised_inventory_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + inventory_revised,valid,2000,ovx,2174,b79ae174cd74cc857d81fee15db21e500a332d68e4acc87d42afc3f734ba98e0
+Brent,revised_inventory_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,ovx,2174,d7de51ac78244a1abbe8619a5d88a0c0716f1728d6067ab61f8b86a938ad9394
+Brent,revised_inventory_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,ovx,2174,7171454cd3669f440bf5bc367e230259e6794e50af92c276e6eefd9af6684141
+Brent,revised_inventory_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + inventory_revised,valid,2000,ovx,2174,8a1432a7edac1027e2837a8a2017e46d79b2cd8ae43b0c713ce7d91621802544
+Brent,revised_inventory_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + inventory_revised,valid,2000,ovx,2174,2553b45b135d8ec6baf5781537b95925bc2f41b105e009e65978f6504f36c150
+Brent,production_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,ovx,2174,bb553208f23ebd1602a2683cdc86b70405b91d12aabe6f534869ea5ecd0280a7
+Brent,production_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,ovx,2174,7e431082fa1a827b2035ad65a98971aa6f168cb638c5d5d1308e938a853c3e34
+Brent,production_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + production,valid,2000,ovx,2174,e8546e5b8f470b94faafa345d354203a825029a1ddba93220b1c782d9e226a9b
+Brent,production_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + production,valid,2000,ovx,2174,800bf724e81d84c48961804ee03bd728d409e71e461006f1dc550ce3ab1fbfc1
+Brent,production_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,ovx,2174,d7de51ac78244a1abbe8619a5d88a0c0716f1728d6067ab61f8b86a938ad9394
+Brent,production_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,ovx,2174,7171454cd3669f440bf5bc367e230259e6794e50af92c276e6eefd9af6684141
+Brent,production_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + production,valid,2000,ovx,2174,7400169c883b976be0c3101293670de76cffefcf4d69723217a22fa96fdf8cff
+Brent,production_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + production,valid,2000,ovx,2174,fc8580bb51f6a549a60e8c78c491f44b41183996626b7ae11f0e2bc389a05c3a
+Brent,futures_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,ovx,2174,bb553208f23ebd1602a2683cdc86b70405b91d12aabe6f534869ea5ecd0280a7
+Brent,futures_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,ovx,2174,7e431082fa1a827b2035ad65a98971aa6f168cb638c5d5d1308e938a853c3e34
+Brent,futures_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + term,valid,2000,ovx,2174,316061cf6fd26bbd7164e931684b7aea47b17f889b87d0034bd6bab5d9b2c23b
+Brent,futures_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + term,valid,2000,ovx,2174,aeba134f4f669bbdd6a0ea9c4c0daa6a023e06ffe974f600c8ed09a625d2fffb
+Brent,futures_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,ovx,2174,d7de51ac78244a1abbe8619a5d88a0c0716f1728d6067ab61f8b86a938ad9394
+Brent,futures_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,ovx,2174,7171454cd3669f440bf5bc367e230259e6794e50af92c276e6eefd9af6684141
+Brent,futures_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + term,valid,2000,ovx,2174,8056d4bc631d65a3c7791aef0d642f13ab5ef63393ffc90f970c96956efa8bd5
+Brent,futures_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + term,valid,2000,ovx,2174,d8f2a25eafef332a0f1372246cc9f863972bd227839ff08c6c4c5aede21f20bc
+Brent,joint,G,MS,V,MS-V-G,vix,valid,2000,joint,3684,169e4196e3afd271981b6ac440889e8f3aebb12c0a568775fdf8a28a3453f766
+Brent,joint,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,joint,3684,4c7971a3bb847862a8a4ec0cc01369f22539781d4fc91f295e819aeac30f5dc9
+Brent,joint,G,MS,VF,MS-VF-G,vix + inventory_revised + production,valid,2000,joint,3684,401ffd0c82bbd6738d885650d8db062f77c08887fcd10fc9ae09d87951d2ce5d
+Brent,joint,G,MS,GVF,MS-GVF-G,vix + gpr + inventory_revised + production,valid,2000,joint,3684,216873b27859f1965ef9a86dd606a799026ae121e8ad7e7733901823abeede62
+Brent,joint,T,MS,V,MS-V-T,vix,valid,2000,joint,3684,230cee46f5b21a15228973202709fbbd8cc9592c83b4795b7abcc9a7d6fc6558
+Brent,joint,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,joint,3684,019650b3dd2dca91448ad1eee8a827096a761e5047aff083a18865dfa3f4317c
+Brent,joint,T,MS,VF,MS-VF-T,vix + inventory_revised + production,valid,2000,joint,3684,14ed1797236a9335fe097201f734c04a8d081c6916f9044559c565df1ff9ff1c
+Brent,joint,T,MS,GVF,MS-GVF-T,vix + gpr + inventory_revised + production,valid,2000,joint,3684,fcbc0305975e7f1eb542a947b93ebde139a92d0f924dc92b4c0d4edf44b4dbee
+Brent,joint_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,joint,2174,bb553208f23ebd1602a2683cdc86b70405b91d12aabe6f534869ea5ecd0280a7
+Brent,joint_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,joint,2174,7e431082fa1a827b2035ad65a98971aa6f168cb638c5d5d1308e938a853c3e34
+Brent,joint_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + inventory_revised + production,valid,2000,joint,2174,9b51f6c20f1394f1815f478406449df78733ff8879c234c680d9e0f33c07e12a
+Brent,joint_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + inventory_revised + production,valid,2000,joint,2174,944445803705998415c4c0de09a6ead11e24190eecbc69d5a6725d18e9e260e2
+Brent,joint_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,joint,2174,d7de51ac78244a1abbe8619a5d88a0c0716f1728d6067ab61f8b86a938ad9394
+Brent,joint_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,joint,2174,7171454cd3669f440bf5bc367e230259e6794e50af92c276e6eefd9af6684141
+Brent,joint_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + inventory_revised + production,valid,2000,joint,2174,60297c99a6b18248fed446a3e4b27864abe86c886d5e99792aa9913615b31ed4
+Brent,joint_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + inventory_revised + production,valid,2000,joint,2174,808e54149d93677180d64e3fe358bd87e59d5d14659719bd8ffa29875ea857fb
+Brent,vintage_matched_first,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,1005,8661736842be39dfd02ebf346358aeec82972b5a49e3f76b54989d1612ccdc90
+Brent,vintage_matched_first,T,MS,VF,MS-VF-T,vix + inventory_first,valid,2000,sensitivity,1005,d6443b740d73a89adab0044207c2a9e70aa42f3d4f9d4301ba14e8f483031e2d
+Brent,vintage_matched_first,T,MG,V,MG-V-T,vix,valid,2000,sensitivity,1005,6a8cec1c60c681b7478335180c4f5786c9bd77594c520392d64d6d7cf666dd1d
+Brent,vintage_matched_first,T,MG,VF,MG-VF-T,vix + inventory_first,valid,2000,sensitivity,1005,9dd1ce7bd021f17742a491a73f2965b4fe3f46e9a26794cd3da4d1a1395a6527
+Brent,vintage_matched_revised,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,1005,8661736842be39dfd02ebf346358aeec82972b5a49e3f76b54989d1612ccdc90
+Brent,vintage_matched_revised,T,MS,VF,MS-VF-T,vix + inventory_revised,valid,2000,sensitivity,1005,e07f0ac399be6616aa5ec30e11e6170c903a1816f018ffd351ba9df118640830
+Brent,vintage_matched_revised,T,MG,V,MG-V-T,vix,valid,2000,sensitivity,1005,6a8cec1c60c681b7478335180c4f5786c9bd77594c520392d64d6d7cf666dd1d
+Brent,vintage_matched_revised,T,MG,VF,MG-VF-T,vix + inventory_revised,valid,2000,sensitivity,1005,6ae8fbb51653981a35a118dd2099ad39a4c8c583fd271f82f2be7ec73928afcf
+Brent,inventory_abs,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,1005,8661736842be39dfd02ebf346358aeec82972b5a49e3f76b54989d1612ccdc90
+Brent,inventory_abs,T,MS,VF,MS-VF-T,vix + inventory_abs,valid,2000,sensitivity,1005,d4ffe02d444a625cb8a322c9d609dd5ded3b0a27afe0e1f15a5ba244b6fdf38d
+Brent,inventory_pct,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,1005,8661736842be39dfd02ebf346358aeec82972b5a49e3f76b54989d1612ccdc90
+Brent,inventory_pct,T,MS,VF,MS-VF-T,vix + inventory_pct,valid,2000,sensitivity,1005,e33564aa1a2044f7304752546a482370d2ba7d4db04efb0b6c6401516b209c4a
+Brent,us_mom,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3749,105d7f7141fa2cfe2ce220854179f4e62dec829939ebbbd4bee5429ec9770aac
+Brent,us_mom,T,MS,VF,MS-VF-T,vix + us_mom,valid,2000,sensitivity,3749,fde1dff549ed815b0a44419cd3f667ec9edd3893ef8e4aeb9de1d705961bff40
+Brent,world_yoy,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3645,3be3afbd86ba10fae71c081a7a7f9650fb1b1bf96edb3f34db66ddc42e350b39
+Brent,world_yoy,T,MS,VF,MS-VF-T,vix + world_yoy,valid,2000,sensitivity,3645,8305b2c883519f5ba225f3e5b4325ee6388c9bb2855dc19ec992f0f034be119a
+Brent,opec_yoy,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3645,3be3afbd86ba10fae71c081a7a7f9650fb1b1bf96edb3f34db66ddc42e350b39
+Brent,opec_yoy,T,MS,VF,MS-VF-T,vix + opec_yoy,valid,2000,sensitivity,3645,856c99924a9e47a68a66fc71846def18fa4a12f4c5f6d3e06f942f583bde086f
+Brent,term_pct,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3680,af3c4b6c0a6e6c1538bddd3976a9f15daa6b79f13d20a1a566c8f42d36b6a2d0
+Brent,term_pct,T,MS,VF,MS-VF-T,vix + term_pct,valid,2000,sensitivity,3680,6b2440f2604172bef707907be2731d401544bb7a149bb1f40a651d48047723c5
+Brent,contango,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3681,132205e8d7d6b7d29d78c2e5a46c3a815e1edcaec3f8996c680e7aad09afc42a
+Brent,contango,T,MS,VF,MS-VF-T,vix + contango,valid,2000,sensitivity,3681,1edcb8cd876da8777b54bdf52ca668f6f8d46a7abfcf7003f4810646f31190f1
+Brent,distillate,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3749,105d7f7141fa2cfe2ce220854179f4e62dec829939ebbbd4bee5429ec9770aac
+Brent,distillate,T,MS,VF,MS-VF-T,vix + distillate,valid,2000,sensitivity,3749,884eeee7ba0d10494f36f6a0e78a4f252ca7bb7f7c5de857bc828ccf387394ff
+Brent,refinery,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3749,105d7f7141fa2cfe2ce220854179f4e62dec829939ebbbd4bee5429ec9770aac
+Brent,refinery,T,MS,VF,MS-VF-T,vix + refinery,valid,2000,sensitivity,3749,ea3f085fcc90d6eedbbb9addae17433591e6ee1d892b22c3565b68cbc71ef8d6
+Brent,consumption,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3684,6d162b922e603e2ab21f182fdef82650dcac8fd418897373b56325b04f078981
+Brent,consumption,T,MS,VF,MS-VF-T,vix + consumption,valid,2000,sensitivity,3684,eec21593b5852f995306262ef8222f95d96dd71d7d6152b575931f8527f70384
+Brent,inventory_delayed,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3733,79540d596afda20a705859acd57950e61a87b74780d2a3513943a79b37752e97
+Brent,inventory_delayed,T,MS,VF,MS-VF-T,vix + inventory_delayed,valid,2000,sensitivity,3733,894868fdd92845ad62c083969eb73f5aaffe802a408e5c55ffa74fd4cfcacbd9
+Brent,inventory_delayed,T,MG,V,MG-V-T,vix,valid,2000,sensitivity,3733,fb346c90e55b071206f72e35755129b987f4a61558765e0374c80c3b86ae228a
+Brent,inventory_delayed,T,MG,VF,MG-VF-T,vix + inventory_delayed,valid,2000,sensitivity,3733,6218463a91a20f55f08239383c243d90b243a8f160585d9ec2f992d90b34e74d
+Brent,production_delayed,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3670,b54e6c7404e40cacec2cb6ea46dc1d5366099ee3f120a7e90532e357b2d7e083
+Brent,production_delayed,T,MS,VF,MS-VF-T,vix + production_delayed,valid,2000,sensitivity,3670,c185c6a172bab59b1bb193f40de4f8699b45a88ec19d862dba322cb085bea484
+Brent,production_delayed,T,MG,V,MG-V-T,vix,valid,2000,sensitivity,3670,d705c4550f44d084a3dba07a3352e86825e92818225e4107f176efd734f1ce07
+Brent,production_delayed,T,MG,VF,MG-VF-T,vix + production_delayed,valid,2000,sensitivity,3670,95fbdf6eeacab2bf3c871c52b6673bb1c07ff76712e4678724d96fce86de2117
+Brent,revised_inventory_start2007,T,MS,V,MS-V-T,vix,valid,2007,sensitivity,2261,6d5fb048489692180973d7b023f17ddc435ac4491fb58138436c9d2a5570abb3
+Brent,revised_inventory_start2007,T,MS,VF,MS-VF-T,vix + inventory_revised,valid,2007,sensitivity,2261,bb8439257893db7b93e7dc0c172c7b40ddf0d488a4ff6902cc25da721f657fd7
+Brent,revised_inventory_start2007,T,MG,V,MG-V-T,vix,valid,2007,sensitivity,2261,260c44991d32d63ef3e056d869a3ab2a3b1351487b06119dee89389ed5b8338e
+Brent,revised_inventory_start2007,T,MG,VF,MG-VF-T,vix + inventory_revised,valid,2007,sensitivity,2261,d52167c04ec0440646808e8e66b46a817808217ec79345b6b47902bdf67a9022
+Brent,production_start2007,T,MS,V,MS-V-T,vix,valid,2007,sensitivity,2261,6d5fb048489692180973d7b023f17ddc435ac4491fb58138436c9d2a5570abb3
+Brent,production_start2007,T,MS,VF,MS-VF-T,vix + production,valid,2007,sensitivity,2261,18d968e18b0b7ab39a3d5640a525794fb7e085c0ae240ea2fd469285867072c6
+Brent,production_start2007,T,MG,V,MG-V-T,vix,valid,2007,sensitivity,2261,260c44991d32d63ef3e056d869a3ab2a3b1351487b06119dee89389ed5b8338e
+Brent,production_start2007,T,MG,VF,MG-VF-T,vix + production,valid,2007,sensitivity,2261,1503209a9d54e8f91d2f07393bdba1bc9be922ebb9497f0348a222662e49c172
+Brent,futures_start2007,T,MS,V,MS-V-T,vix,valid,2007,sensitivity,2260,5fc00d7f243e2cb5081088b0820ea9efdfe35dafb0132d2d4962746e5ef3dcef
+Brent,futures_start2007,T,MS,VF,MS-VF-T,vix + term,valid,2007,sensitivity,2260,07032d1b3b2cd50776a1e49a1ad5ac30105e8f93bd48d529a2444d5d627f3ddd
+Brent,futures_start2007,T,MG,V,MG-V-T,vix,valid,2007,sensitivity,2260,e62378b8858624eaedac5a6193d889f043ea50ddef855493d8d23d8273c8aa32
+Brent,futures_start2007,T,MG,VF,MG-VF-T,vix + term,valid,2007,sensitivity,2260,a58ee7464664fd6d9042abf111d7b77e5ba9af820da3b5947575b1e0e30f7a06
+WTI,first_print,G,MS,C,MS-C-G,,valid,2000,primary,990,df97e3270cd9883cc25df40c2a3546a5d0b0ba16ed6c24a93dd80823bc2feb49
+WTI,first_print,G,MS,V,MS-V-G,vix,valid,2000,primary,990,56377d356e725130d7be9391321c719a7bb6f337455ade9f9bf4895f529866f4
+WTI,first_print,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,primary,990,5b3f186ecc90f42ec7b48dd55a377577540e10d71e0a18f922929c40a9cc7daa
+WTI,first_print,G,MS,F,MS-F-G,inventory_first,valid,2000,primary,990,5229eb8ed7bf59b3345b64312a0a3fa14c150bedc44ac2625f1d34737a411bf7
+WTI,first_print,G,MS,VF,MS-VF-G,vix + inventory_first,valid,2000,primary,990,0c6f16796800bce4939320bde1d405d245cf4b37f4a21e8d92617270071f6f09
+WTI,first_print,G,MS,GVF,MS-GVF-G,vix + gpr + inventory_first,valid,2000,primary,990,25daf93c7b0bc7d4eebb3c9a7e29ec80f6b02b3cb7258bde42ccaa9251d4249a
+WTI,first_print,G,CV,CV,CV-G,,valid,2000,primary,990,94d87336ac30f8de12b34eea0adb0458ba1d613a2acce520d0e9d6db239eeb3f
+WTI,first_print,G,GARCH,GARCH,GARCH-G,,valid,2000,primary,990,c0f3cbe2c2fb58156e3e5cbbcc409212d19e041b2e285a60e8c6e671d28d7f34
+WTI,first_print,G,MG,C,MG-C-G,,valid,2000,primary,990,e7a9ed7e48185d99f2b5d502a5120a97039584fcde3e63ca662ef1a47df58e08
+WTI,first_print,G,MG,V,MG-V-G,vix,valid,2000,primary,990,8222bcd2eee73ddb999de2ae8a09f8d91e1f1acd33f63bae6c315a4ae8c1c711
+WTI,first_print,G,MG,GV,MG-GV-G,vix + gpr,valid,2000,primary,990,0901d7d0ba7ef77a445114dfb924fe95d46da7fb8d90c1bf1ee4445c96077003
+WTI,first_print,G,MG,VF,MG-VF-G,vix + inventory_first,valid,2000,primary,990,b023ff2b800ff6732addfbdf241cd2c3cb874796d71ff98f5ac8ea6cedcd6e9d
+WTI,first_print,G,MG,GVF,MG-GVF-G,vix + gpr + inventory_first,valid,2000,primary,990,88e5550fd6661c6a4b15d64bf6d45122a81a4e6f02ab1e7ac436ed6beb8747b4
+WTI,first_print,T,MS,C,MS-C-T,,valid,2000,primary,990,71f0840c593d02b91d4d9f8637c3418d54f5d65ecc108db22aec763af2bd19d9
+WTI,first_print,T,MS,V,MS-V-T,vix,valid,2000,primary,990,756dae08b4f0be13f851bc203ba0c9884cbf781e6b6d4454f28a41687cf78215
+WTI,first_print,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,primary,990,f87aee5b095ca8db20b83f2a8fbf52dca7b4b7abed72fed852d4b98fe4ebe47c
+WTI,first_print,T,MS,F,MS-F-T,inventory_first,valid,2000,primary,990,6cfc30ecfc0e73e79e4d5e726fb2a984c17afacd0057d3ae1394ea6fb02051f0
+WTI,first_print,T,MS,VF,MS-VF-T,vix + inventory_first,valid,2000,primary,990,236ba351fa78e632cc42c5ce827b8809610996181d9a317d025cd2e80d788683
+WTI,first_print,T,MS,GVF,MS-GVF-T,vix + gpr + inventory_first,valid,2000,primary,990,9826adce3579c753c66b3139bb8f63e93190a869d2e40c874fe483d47ba78326
+WTI,first_print,T,CV,CV,CV-T,,valid,2000,primary,990,9b3bf5894a1b372bdbfc069987866df44f08c1186a8408b1a66c7b86265fea1a
+WTI,first_print,T,GARCH,GARCH,GARCH-T,,valid,2000,primary,990,d825d05fd6c6fa73dde8d16721b7bee6b7f4a121fc16f514d169351900ec6c5a
+WTI,first_print,T,MG,C,MG-C-T,,valid,2000,primary,990,656b57c78baeef329fb06db9e33a386748f05fa17e93e2c2fa3befc2ffdefaa9
+WTI,first_print,T,MG,V,MG-V-T,vix,valid,2000,primary,990,d02ce9f4e56ed697260c4878d02147178a6ac7394865063a29343e56eea8180c
+WTI,first_print,T,MG,GV,MG-GV-T,vix + gpr,valid,2000,primary,990,2f1a619f899d762f0bfe19420a3946e09d0fde5c832628f00347376f26fe5586
+WTI,first_print,T,MG,VF,MG-VF-T,vix + inventory_first,valid,2000,primary,990,3ae1c98ca44d0973d876c6f5e06605f5d0523dbbfd8dc676c7e66e6f8bbe7204
+WTI,first_print,T,MG,GVF,MG-GVF-T,vix + gpr + inventory_first,valid,2000,primary,990,84beaeda417aa5b3484e75e64fcc8df70fe41a9249615bb4626364393b1fd7c7
+WTI,revised_inventory,G,MS,C,MS-C-G,,valid,2000,primary,3639,2f3ffb481ff3c5d61085eee357389275a59e3ceea7bd02e82b31d6f3a704347a
+WTI,revised_inventory,G,MS,V,MS-V-G,vix,valid,2000,primary,3639,4cf0ed6d068c9cde772f2a024089fdfd9d0fbb28ef5028974e8bd175a1c86592
+WTI,revised_inventory,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,primary,3639,7263391f450ec12bdde823368ab988c3fde2da0a16e81f88706fd9a28d9ec990
+WTI,revised_inventory,G,MS,F,MS-F-G,inventory_revised,valid,2000,primary,3639,d00774188c76b02423873d9c74f211fa2b8c2c07e0e9a1330e4f8bd050815956
+WTI,revised_inventory,G,MS,VF,MS-VF-G,vix + inventory_revised,valid,2000,primary,3639,06b97974dc0d7df92cece779459e444d308b5d9c5a7f68f47c44c4d54b6f62a7
+WTI,revised_inventory,G,MS,GVF,MS-GVF-G,vix + gpr + inventory_revised,valid,2000,primary,3639,99f6832853c006d920837ec3fdd877bdf31d68ef0baa44f65f093c1067899168
+WTI,revised_inventory,G,CV,CV,CV-G,,valid,2000,primary,3639,c029c2cca9e8d5261e35188904b9f68ad7425d93e7069d68e5f7089cc73f098d
+WTI,revised_inventory,G,GARCH,GARCH,GARCH-G,,valid,2000,primary,3639,66ea649552dfcb408a47cec8b01db340cceb894a01ba7ea2699502a0f4355160
+WTI,revised_inventory,G,MG,C,MG-C-G,,valid,2000,primary,3639,becd67298b3b8682a3991d622eff5d60f16d8457a1ec2ce6e55dedc2cc5e189a
+WTI,revised_inventory,G,MG,V,MG-V-G,vix,valid,2000,primary,3639,347a9b9927b3f1b5afdc59dea860cb6cf5b8fbea0a6d6c50d6653b10a8bb1abf
+WTI,revised_inventory,G,MG,GV,MG-GV-G,vix + gpr,valid,2000,primary,3639,b0bb665cb9b643976169a430b60d5dc5ea4fb42ad531f8d701fd59680986abb2
+WTI,revised_inventory,G,MG,VF,MG-VF-G,vix + inventory_revised,valid,2000,primary,3639,a19ca6aaa9d56953bc9896d21b0ae6d998a9dc3d825d8509c3e1cb7ee69950e2
+WTI,revised_inventory,G,MG,GVF,MG-GVF-G,vix + gpr + inventory_revised,valid,2000,primary,3639,c487647acbbcddc4282f90ef1fdb76933bc79816e343d85e465f1fdfaf0651a1
+WTI,revised_inventory,T,MS,C,MS-C-T,,valid,2000,primary,3639,d804b3c84b7b86499737d261d445048dc554d5d7e2290d962a4af28bf0c6332a
+WTI,revised_inventory,T,MS,V,MS-V-T,vix,valid,2000,primary,3639,14b0c93c4ac2d751ab8ce9386d0b7d9b6915c421f3cf484f4db4b47b6810fbba
+WTI,revised_inventory,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,primary,3639,ec4680561b39c5646b4c44f06db96b3e7cd4329c66b02b043d917a890a2b73a7
+WTI,revised_inventory,T,MS,F,MS-F-T,inventory_revised,valid,2000,primary,3639,345c01c0b1b8ad92edfc3b5985f448fbd9a17551e511d9aa81d2a6fd93f175ee
+WTI,revised_inventory,T,MS,VF,MS-VF-T,vix + inventory_revised,valid,2000,primary,3639,ae9e63dc09e94eb0672b767d5ccec88957a850e266244d977cded3ca063aa136
+WTI,revised_inventory,T,MS,GVF,MS-GVF-T,vix + gpr + inventory_revised,valid,2000,primary,3639,fdb52b4d219b2f0145d62136dddae9c6381e490470147dbe6964b6e3ef4de51f
+WTI,revised_inventory,T,CV,CV,CV-T,,valid,2000,primary,3639,cf706bb9539be23094d40941a43a71299efcd05d142f47317d3679dcdcdf2641
+WTI,revised_inventory,T,GARCH,GARCH,GARCH-T,,valid,2000,primary,3639,171bc749813ef16844a5f9f06314d18074cf2ef4e45ee6a559ba071a3b5e126e
+WTI,revised_inventory,T,MG,C,MG-C-T,,valid,2000,primary,3639,e9ebae2a615aa832a5b73dab28526358c2c5f42557d854d29b2e57094d85ed02
+WTI,revised_inventory,T,MG,V,MG-V-T,vix,valid,2000,primary,3639,7e32d1820edfea03bc7be510b7e77a4e803ba11bb7bef67b89515164ddfe3d3c
+WTI,revised_inventory,T,MG,GV,MG-GV-T,vix + gpr,valid,2000,primary,3639,ba869d9a363e80b2830f3a92452800c86ffd0d73405a686f2313c978dd9af87d
+WTI,revised_inventory,T,MG,VF,MG-VF-T,vix + inventory_revised,valid,2000,primary,3639,2de64372976fba0258f5ea95bbfb73ee8b098fb74ca21713b16ab5639771851a
+WTI,revised_inventory,T,MG,GVF,MG-GVF-T,vix + gpr + inventory_revised,valid,2000,primary,3639,81bddfb054a7dd04648834aa00a71f3fa057ab9fc82612769ee0a7559fc990a2
+WTI,production,G,MS,C,MS-C-G,,valid,2000,primary,3575,c6739f9eb2aebb0b7df614b3e93d0863a2a3141d61864f981e0cad4f8eca8ed2
+WTI,production,G,MS,V,MS-V-G,vix,valid,2000,primary,3575,63e815abfce1d1adf74e8cba17790e1d5901ed4dc9ee5852016d4f3eb0a588ab
+WTI,production,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,primary,3575,1623fed03eb4e6c61553e147aca88c9394bdb4c05b3bd1821292bd67626e4910
+WTI,production,G,MS,F,MS-F-G,production,valid,2000,primary,3575,00f9f2968439b63f9af79b062cbf786e7638d1261bb914222f09fdafe653c48d
+WTI,production,G,MS,VF,MS-VF-G,vix + production,valid,2000,primary,3575,b961a26d67370c9876a39781967aa887978d47d3de7cf39271eb8211cf06c7c3
+WTI,production,G,MS,GVF,MS-GVF-G,vix + gpr + production,valid,2000,primary,3575,64ae86f899eb161d8a4d723e4c9c2d8da0e01ac10180c734dbf019f86d1cd821
+WTI,production,G,CV,CV,CV-G,,valid,2000,primary,3575,3d4d6c9b4e1aebfdd23c57ac8ba10c3a2ce7ffea3c3dac8b1a78b19ac20a38d2
+WTI,production,G,GARCH,GARCH,GARCH-G,,valid,2000,primary,3575,6a9654d478407f9ed67cb5446fa23a74aed78f9e01c35e11901be33e51ea2f22
+WTI,production,G,MG,C,MG-C-G,,valid,2000,primary,3575,2ea8cc563de632729325df2dbb325f5cfd7d5ea898e5c0f163f7567e8e8ea4d9
+WTI,production,G,MG,V,MG-V-G,vix,valid,2000,primary,3575,26b7d791aa30754b393cb2015e2fe0ff74ffc14709027fa0402a12b808cae7be
+WTI,production,G,MG,GV,MG-GV-G,vix + gpr,valid,2000,primary,3575,a99b07f0a041f7e0a5c1f4fcf6820e8242b705d37bc8120ae2a75cf73ffbbdbc
+WTI,production,G,MG,VF,MG-VF-G,vix + production,valid,2000,primary,3575,f1ae536a1451d6634acf003536901680e63c153872818a68649f6369396371e0
+WTI,production,G,MG,GVF,MG-GVF-G,vix + gpr + production,valid,2000,primary,3575,72dc05fa591645628a84c7bc1a3ebbb1a5fbff098063f70462c434f245973640
+WTI,production,T,MS,C,MS-C-T,,valid,2000,primary,3575,4f3cc11e2d368260ac030bf82b6c5c390f585096ce23e925410b758cd0b4fd59
+WTI,production,T,MS,V,MS-V-T,vix,valid,2000,primary,3575,8c8a69513593a09553f1b14245d509846f30f78c87f0572218481c217e1c1a4f
+WTI,production,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,primary,3575,45610104e098e8b02510878e9b6a924a88fce798b2ec12f6ac7dbe0e00f8a05c
+WTI,production,T,MS,F,MS-F-T,production,valid,2000,primary,3575,06edbcf4dbee4ebf86062caf719cd13f481a3edd664c3ef2516ebd7ca2ee1272
+WTI,production,T,MS,VF,MS-VF-T,vix + production,valid,2000,primary,3575,91f1f1b71d3063d30cdbac6b0102b4dbaa4b4e3bdb5d195cb5e53215b3a8c87a
+WTI,production,T,MS,GVF,MS-GVF-T,vix + gpr + production,valid,2000,primary,3575,df0f602d247bc84c168aea89fb03f61eef271d65518b3719d896dea264741d4f
+WTI,production,T,CV,CV,CV-T,,valid,2000,primary,3575,0a565abc335487992b596174ef0dd5db39f2038d7eb2d046b99566a2bff18da1
+WTI,production,T,GARCH,GARCH,GARCH-T,,valid,2000,primary,3575,a572df63df56ecece2951357559ce0efae2085da8fe05c51997002023dc05a6d
+WTI,production,T,MG,C,MG-C-T,,valid,2000,primary,3575,2a8dd1bdbfd337d2f56c78dbae1cacfa6e7cf9da9c877d040273fdfbde8ff15a
+WTI,production,T,MG,V,MG-V-T,vix,valid,2000,primary,3575,42dd24b4fc38d96185e7388bbfcab17e3b9748b9ef02acb52660348269c522f8
+WTI,production,T,MG,GV,MG-GV-T,vix + gpr,valid,2000,primary,3575,c2feedad6bcd950cb77e3019b2c3371f1e61dc5334a809f3f5b4fe812724813f
+WTI,production,T,MG,VF,MG-VF-T,vix + production,valid,2000,primary,3575,ba75cd3231c35858095581616a196b413386788463a357a435f44493d00a1e00
+WTI,production,T,MG,GVF,MG-GVF-T,vix + gpr + production,valid,2000,primary,3575,9227155b3fa7cf7e6300dedbc3651abc69423f5330778ed850723aa91110a3b9
+WTI,futures,G,MS,C,MS-C-G,,valid,2000,primary,3573,46b52c617fd0153f60a452582457e7ee54a7631f53502474d0bfb13dc52b11f3
+WTI,futures,G,MS,V,MS-V-G,vix,valid,2000,primary,3573,ab7464b5dff350086e43448aa100cb051404d08a0876ac5d96e87a2a8d23f068
+WTI,futures,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,primary,3573,ea7be824cf8a736a5e02d05e4c25942ea97efd9141384a110a984dac5c5cf65b
+WTI,futures,G,MS,F,MS-F-G,term,valid,2000,primary,3573,0ff67dd6775598e69ac2939a5c1c8c70950f739f80c28f290a00e05558aac0dd
+WTI,futures,G,MS,VF,MS-VF-G,vix + term,valid,2000,primary,3573,950dee68c54c27cd64058574b0b73a6cc162793ecc4867179710d641226ea2ac
+WTI,futures,G,MS,GVF,MS-GVF-G,vix + gpr + term,valid,2000,primary,3573,796492fd96b669dccc063def8a50e32c705f7c65f349e500f7cac87191086593
+WTI,futures,G,CV,CV,CV-G,,valid,2000,primary,3573,6fc5a4ca3bbc996c59545899dd8806d500631bf76f1c1c2ad0e81a844065fef3
+WTI,futures,G,GARCH,GARCH,GARCH-G,,valid,2000,primary,3573,8536ca1a11e8a5d4156b04076bdba88448842fe6f84ba2b32bdc9293ebbdf336
+WTI,futures,G,MG,C,MG-C-G,,valid,2000,primary,3573,65b757f174550c12e0d2aa921ba9750e5aee9dec47a76dfa3ec710525e6700c1
+WTI,futures,G,MG,V,MG-V-G,vix,valid,2000,primary,3573,ce99cf18991530210b7f307635e8bf247390157ab4cfc126f09d4f6ef6a90dde
+WTI,futures,G,MG,GV,MG-GV-G,vix + gpr,valid,2000,primary,3573,e5439428ebd2f042f2e723be965772bd5eb2c75f548f65ac93aa170b3e3be450
+WTI,futures,G,MG,VF,MG-VF-G,vix + term,valid,2000,primary,3573,7c0c7b2bd93f188ad12c417cc3d495470abe67530f44379dfbf3a06f13a74ff4
+WTI,futures,G,MG,GVF,MG-GVF-G,vix + gpr + term,valid,2000,primary,3573,ba262c3d3e0968aeef0d0ea4d3008e884987b7c21ace8a8f91ef7ba6b76e3691
+WTI,futures,T,MS,C,MS-C-T,,valid,2000,primary,3573,6261342b3232c50589a1771c5f8999e13a542c0143f054d2a05b52d86b73c43e
+WTI,futures,T,MS,V,MS-V-T,vix,valid,2000,primary,3573,fd3bb26692274a39f56e308f752ea0ac5e23bf7ced03c98e7bd238f0be95092b
+WTI,futures,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,primary,3573,0129fc264a8ea0dc707a915b5601042a9a3a240fae72087ccd0ac09913432aa0
+WTI,futures,T,MS,F,MS-F-T,term,valid,2000,primary,3573,91ae2409ede5f3d2b4d9470809747e436b9a748f308c6fa1328f3d14842df122
+WTI,futures,T,MS,VF,MS-VF-T,vix + term,valid,2000,primary,3573,919eec049510a961030e10764d0f93cd9d8182d0aab61104c61528705dfd79cf
+WTI,futures,T,MS,GVF,MS-GVF-T,vix + gpr + term,valid,2000,primary,3573,e270372baf51eb43e874813b30218ee369f307187f3d28a29df31b9e7b7fdfa9
+WTI,futures,T,CV,CV,CV-T,,valid,2000,primary,3573,a8eff5306fe547cbae32b4b3261bdc4c177e0bd2f93eff6c90ae6e08b98a39d6
+WTI,futures,T,GARCH,GARCH,GARCH-T,,valid,2000,primary,3573,268e77289f510b48890bbb5b569c7857373cce5fa24142febc040fa0e8214668
+WTI,futures,T,MG,C,MG-C-T,,valid,2000,primary,3573,05749dd9647a6e74b6a35e21e8b8ab54b6c956bf5762b79dec619b3e83aa43ad
+WTI,futures,T,MG,V,MG-V-T,vix,valid,2000,primary,3573,e6306150cfb5035463c2dd267accf0b072bad71f9656cf83d2f3c40fbc46d91b
+WTI,futures,T,MG,GV,MG-GV-T,vix + gpr,valid,2000,primary,3573,bc05d8c1110723c388d27a5f6e8ad08743af69f2ca22c77d849ca9eaecd6a41d
+WTI,futures,T,MG,VF,MG-VF-T,vix + term,valid,2000,primary,3573,d3ef95eca06ad408f591cbe91536cdd22c8504137899a3855f0ef0c11add23f5
+WTI,futures,T,MG,GVF,MG-GVF-T,vix + gpr + term,valid,2000,primary,3573,aa2fb169b4cc8ba53d91e8438451a3500a4477c5b7b0a7319797a7285657f4d1
+WTI,first_print_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,ovx,990,8b7a153c051687fcecfe0549b15ab544786deb82a628c5e93a65de345c0408db
+WTI,first_print_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,ovx,990,147bbe68388b9107d47c2c2929db63ad4e6ddd8f8e42078b76003211d6ac5d6f
+WTI,first_print_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + inventory_first,valid,2000,ovx,990,62a6020916c8fdb00a13860a6ac7fe433d77ecd4dd35b5ac3bda5b34bb50e896
+WTI,first_print_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + inventory_first,valid,2000,ovx,990,d363cfb3390823c95be0c70ede7d14076cb7067f3ade2c92e6e2d44bd97b2613
+WTI,first_print_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,ovx,990,7a8e7350b57a067f1a97096816e0474acb0002f3d9247f269643b38e8f5e5a09
+WTI,first_print_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,ovx,990,82118ccffbd87e82c2530a67cbf1247eed0e2e3267e694d41011bba360603963
+WTI,first_print_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + inventory_first,valid,2000,ovx,990,c08627f66072376f35e4d927cea09cd088476fd80763d8eb90cbe74fbca93bef
+WTI,first_print_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + inventory_first,valid,2000,ovx,990,f980c224520724ad2aa73fe3a62730d2f121afbcebdadc17db0814e03fbd3b0b
+WTI,revised_inventory_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,ovx,2122,5902ea6af4863c5ddc53c1f61eaf57eb2174ffb9c1b9c1a44f40941036d3a29a
+WTI,revised_inventory_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,ovx,2122,56a5beb724a51b0bded59aaf346d551d152f602a779c725aca7d62d3f86ab0b0
+WTI,revised_inventory_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + inventory_revised,valid,2000,ovx,2122,267fca172b50e019f79f97d16ed2feec8f21adeb1aaaa0c67687c92c4d7f6a91
+WTI,revised_inventory_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + inventory_revised,valid,2000,ovx,2122,5398278267bf444336329f49c22101d1690a4d80353757c73d2166934ffa9b3b
+WTI,revised_inventory_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,ovx,2122,b3e66d663fbe0dfa9bd923b8e7d14d2b3f7af52e7d91af8ef90a35fcb3c79743
+WTI,revised_inventory_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,ovx,2122,c67a929a1dddad604ecb991f509be7869944e56fdcaec4385d2539aaf3c5a958
+WTI,revised_inventory_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + inventory_revised,valid,2000,ovx,2122,d196acaad705b39c9a3b0b767ddf6b2ec4f3ad4f0175d991a315243ad9acbf73
+WTI,revised_inventory_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + inventory_revised,valid,2000,ovx,2122,4d8470c35d6d7772883dcd272d0b105d5049a5d07158f872df847d37a9816108
+WTI,production_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,ovx,2122,5902ea6af4863c5ddc53c1f61eaf57eb2174ffb9c1b9c1a44f40941036d3a29a
+WTI,production_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,ovx,2122,56a5beb724a51b0bded59aaf346d551d152f602a779c725aca7d62d3f86ab0b0
+WTI,production_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + production,valid,2000,ovx,2122,b71deaa1cfd7050079065a73d88e0c5a7c97c28e0166363702ce94d62f3ea6d1
+WTI,production_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + production,valid,2000,ovx,2122,21943a8fba87c5b4e3db8cc52f2b02401506756b8cdf418dae603ae0908c37fc
+WTI,production_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,ovx,2122,b3e66d663fbe0dfa9bd923b8e7d14d2b3f7af52e7d91af8ef90a35fcb3c79743
+WTI,production_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,ovx,2122,c67a929a1dddad604ecb991f509be7869944e56fdcaec4385d2539aaf3c5a958
+WTI,production_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + production,valid,2000,ovx,2122,820eca1fb00866b3cf6d485a7eb0dddfa290f7a096c1969f9fbcd7874c6b52df
+WTI,production_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + production,valid,2000,ovx,2122,771f5130d707ce485a7c8a853cf103468a16d485692156aec2c7f2a6f8961526
+WTI,futures_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,ovx,2122,5902ea6af4863c5ddc53c1f61eaf57eb2174ffb9c1b9c1a44f40941036d3a29a
+WTI,futures_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,ovx,2122,56a5beb724a51b0bded59aaf346d551d152f602a779c725aca7d62d3f86ab0b0
+WTI,futures_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + term,valid,2000,ovx,2122,c1342cafbdf67965075522ed2356137b18e56b36c6806b2b907ad9969a5c093f
+WTI,futures_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + term,valid,2000,ovx,2122,95aaedc5d994f392fadb9c2dcb2117a0ef037762a68ba9e83c80ef3e5b551971
+WTI,futures_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,ovx,2122,b3e66d663fbe0dfa9bd923b8e7d14d2b3f7af52e7d91af8ef90a35fcb3c79743
+WTI,futures_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,ovx,2122,c67a929a1dddad604ecb991f509be7869944e56fdcaec4385d2539aaf3c5a958
+WTI,futures_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + term,valid,2000,ovx,2122,67beebf3f23edfa043a55d21a67b1ca55fd74274d8c6987ca1b568f5734efe5d
+WTI,futures_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + term,valid,2000,ovx,2122,9081825917b54636426fadde7d79e8b71c765bdc598b3319c6a3ec26b9ba482c
+WTI,joint,G,MS,V,MS-V-G,vix,valid,2000,joint,3575,610f6e4acf25db81be825a863a1c5f2aade894f295447524aad5401262465707
+WTI,joint,G,MS,GV,MS-GV-G,vix + gpr,valid,2000,joint,3575,50da5ce301e4cab269354824376ec1d6dcae2b55c43ea61f78ce07984ccb3828
+WTI,joint,G,MS,VF,MS-VF-G,vix + inventory_revised + production,valid,2000,joint,3575,21b9d24a8856e2b761b62e9b057401000f408cf51ced75ccf139654efd2f77cb
+WTI,joint,G,MS,GVF,MS-GVF-G,vix + gpr + inventory_revised + production,valid,2000,joint,3575,c953247f048f729cfcb0018e32fb6b346631861e0c079078cc418d8f35b5f299
+WTI,joint,T,MS,V,MS-V-T,vix,valid,2000,joint,3575,a0752c2d05deab1f8a9925c07ad70702c4edb2f746b41fe502806e23546a23d5
+WTI,joint,T,MS,GV,MS-GV-T,vix + gpr,valid,2000,joint,3575,8c37ebcaa48b652632f4371bcd152f2e7ae4bcff366ccfdd8586309d1a882c83
+WTI,joint,T,MS,VF,MS-VF-T,vix + inventory_revised + production,valid,2000,joint,3575,9d17fb8f73fdb4a9958a8a60a9cfb7cbc25147f2e1c965df17e3acd55ef85261
+WTI,joint,T,MS,GVF,MS-GVF-T,vix + gpr + inventory_revised + production,valid,2000,joint,3575,6eb2e0f2e76ecc0fcd8aa1b4185a788ffc8b35912e5ef7781862c206950b189c
+WTI,joint_ovx,G,MS,VO,MS-VO-G,vix + ovx,valid,2000,joint,2122,5902ea6af4863c5ddc53c1f61eaf57eb2174ffb9c1b9c1a44f40941036d3a29a
+WTI,joint_ovx,G,MS,GVO,MS-GVO-G,vix + gpr + ovx,valid,2000,joint,2122,56a5beb724a51b0bded59aaf346d551d152f602a779c725aca7d62d3f86ab0b0
+WTI,joint_ovx,G,MS,VOF,MS-VOF-G,vix + ovx + inventory_revised + production,valid,2000,joint,2122,e216893150ab87b198a635d09daa0eac6dc07b17701463b8d8653b6e48336fb1
+WTI,joint_ovx,G,MS,GVOF,MS-GVOF-G,vix + gpr + ovx + inventory_revised + production,valid,2000,joint,2122,d0856f42cad1d71d4ae9e153f63772065bff29f7878963bcd0cdb32f92ad0dc0
+WTI,joint_ovx,T,MS,VO,MS-VO-T,vix + ovx,valid,2000,joint,2122,b3e66d663fbe0dfa9bd923b8e7d14d2b3f7af52e7d91af8ef90a35fcb3c79743
+WTI,joint_ovx,T,MS,GVO,MS-GVO-T,vix + gpr + ovx,valid,2000,joint,2122,c67a929a1dddad604ecb991f509be7869944e56fdcaec4385d2539aaf3c5a958
+WTI,joint_ovx,T,MS,VOF,MS-VOF-T,vix + ovx + inventory_revised + production,valid,2000,joint,2122,dfcf8d5c68e2edf1839fad35c7ef2ec41df40ffc921a53f80f99c82454c2c525
+WTI,joint_ovx,T,MS,GVOF,MS-GVOF-T,vix + gpr + ovx + inventory_revised + production,valid,2000,joint,2122,bd35e3b31b3ddedc80dd27978ab340919986c4f5912926be2f1d9ebc2472918c
+WTI,vintage_matched_first,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,990,326f36b31bf3377d3d121bbe1c88604108d9e1773d5f4a50e3eeb474fd976851
+WTI,vintage_matched_first,T,MS,VF,MS-VF-T,vix + inventory_first,valid,2000,sensitivity,990,414c73ecc7b427da70c90c01117aabe430911daf2b2b4a5cbabaa9ca804863d2
+WTI,vintage_matched_first,T,MG,V,MG-V-T,vix,valid,2000,sensitivity,990,3926ebf64f676712f3f82c2db847a1a51cbef3883b2e43129a842887047fade6
+WTI,vintage_matched_first,T,MG,VF,MG-VF-T,vix + inventory_first,valid,2000,sensitivity,990,bdfaf33eab86731a0c620d885702d8fddf7a5314ed8d27c6db3be1f144554dc8
+WTI,vintage_matched_revised,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,990,326f36b31bf3377d3d121bbe1c88604108d9e1773d5f4a50e3eeb474fd976851
+WTI,vintage_matched_revised,T,MS,VF,MS-VF-T,vix + inventory_revised,valid,2000,sensitivity,990,c3b704e353b66b09d4db7855553c7269e7efec82af0e61baf1dc81ae49d93168
+WTI,vintage_matched_revised,T,MG,V,MG-V-T,vix,valid,2000,sensitivity,990,3926ebf64f676712f3f82c2db847a1a51cbef3883b2e43129a842887047fade6
+WTI,vintage_matched_revised,T,MG,VF,MG-VF-T,vix + inventory_revised,valid,2000,sensitivity,990,04e6d4581f78da39a0246a86450c6ea7c0010bcdce3e6d39bbd70009b3ce4bcf
+WTI,inventory_abs,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,990,326f36b31bf3377d3d121bbe1c88604108d9e1773d5f4a50e3eeb474fd976851
+WTI,inventory_abs,T,MS,VF,MS-VF-T,vix + inventory_abs,valid,2000,sensitivity,990,214eb4e1b90bf2a3b9d9babdf2110ba327b58bf7edbeae9407bd4003f9fbd41b
+WTI,inventory_pct,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,990,326f36b31bf3377d3d121bbe1c88604108d9e1773d5f4a50e3eeb474fd976851
+WTI,inventory_pct,T,MS,VF,MS-VF-T,vix + inventory_pct,valid,2000,sensitivity,990,b5e9bfd09d8f8b3e8421ffbb790a85c65f1e070c751d5d4bd1ff1fafb9186282
+WTI,us_mom,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3639,49c521ac37db7e19c4a183aeea4b6fc26e01d4ab788ed98b0aae838ea653b54f
+WTI,us_mom,T,MS,VF,MS-VF-T,vix + us_mom,valid,2000,sensitivity,3639,7a3de7660d11f65e5cacc0ffc507cdb5a785ee2b544b2c94ecf89572b17e3800
+WTI,world_yoy,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3526,0878c1f9ae90694a0fe264e0b5934ca1f722788f160a7228cff065e9421a7268
+WTI,world_yoy,T,MS,VF,MS-VF-T,vix + world_yoy,valid,2000,sensitivity,3526,68e14e007148920da931a26510875e1d3d11cf05b987d0b89bf0c0fa8e2ef2d9
+WTI,opec_yoy,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3526,0878c1f9ae90694a0fe264e0b5934ca1f722788f160a7228cff065e9421a7268
+WTI,opec_yoy,T,MS,VF,MS-VF-T,vix + opec_yoy,valid,2000,sensitivity,3526,f6f53d4ce548bcf3dda3c6061ac9e02a58ba5bedf462dc634bd997c42466b6ec
+WTI,term_pct,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3572,1f4eefadb4c497920a72ee2089ae736b4d8aac0600c092719e0f10bc14929516
+WTI,term_pct,T,MS,VF,MS-VF-T,vix + term_pct,valid,2000,sensitivity,3572,0bb7d746eab1432e247a7b0b5cf5fd8dea57359b9b7c51bd1727379fa3751d33
+WTI,contango,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3573,538ef4fb852b11b000dff6b0def6c692595ca9f66134d0f580149db3e004df90
+WTI,contango,T,MS,VF,MS-VF-T,vix + contango,valid,2000,sensitivity,3573,8b705213eff571e5306deb52eacc88e69cfe14260f5869d91c1e42692df5c9ed
+WTI,distillate,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3639,49c521ac37db7e19c4a183aeea4b6fc26e01d4ab788ed98b0aae838ea653b54f
+WTI,distillate,T,MS,VF,MS-VF-T,vix + distillate,valid,2000,sensitivity,3639,80170716c57d869870f79b78d0694bb1c5f6ba263e606c195e50dae17fab7d84
+WTI,refinery,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3639,49c521ac37db7e19c4a183aeea4b6fc26e01d4ab788ed98b0aae838ea653b54f
+WTI,refinery,T,MS,VF,MS-VF-T,vix + refinery,valid,2000,sensitivity,3639,3099755f98c9b7a4af136c393c7de3ab11171eeb1958afabf3788c3bd00e2ad5
+WTI,consumption,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3575,504860d22974918dbe90ef16f208eacf369dc16b8bb77b8482d511f750c4be64
+WTI,consumption,T,MS,VF,MS-VF-T,vix + consumption,valid,2000,sensitivity,3575,09188eef97184f2855dae6f5b5296cec32a773ac8bbb844cd3e47afbed6a6051
+WTI,inventory_delayed,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3624,2d8bc83a85201d312d38f8e208003dcb626d6575ee6057654a55e4b4d09c7950
+WTI,inventory_delayed,T,MS,VF,MS-VF-T,vix + inventory_delayed,valid,2000,sensitivity,3624,2b22db9660723f3455870a3b081deb9bbaee8e634249f2f2c4a316917602ec53
+WTI,inventory_delayed,T,MG,V,MG-V-T,vix,valid,2000,sensitivity,3624,abded340c28b36fdb388426ef165fe5b81ca946b70f15c3dfa4271f67f9ca2cb
+WTI,inventory_delayed,T,MG,VF,MG-VF-T,vix + inventory_delayed,valid,2000,sensitivity,3624,0c646549746ecb10135a06f962f61dfac16a07c4e86bb855d97a0d75f4be7cae
+WTI,production_delayed,T,MS,V,MS-V-T,vix,valid,2000,sensitivity,3556,51960d6b7e3d1f3944977cd9e308ba46ec648fb92099d878fef5b8733c5894a5
+WTI,production_delayed,T,MS,VF,MS-VF-T,vix + production_delayed,valid,2000,sensitivity,3556,cc60375665e1fd12721b77ca130c360cd9ce0be11764002226293b03672eb231
+WTI,production_delayed,T,MG,V,MG-V-T,vix,valid,2000,sensitivity,3556,beca1f3be6025edc2ec2ce9b4d1535fe2327afa100c159bf0e886d8b45e45f68
+WTI,production_delayed,T,MG,VF,MG-VF-T,vix + production_delayed,valid,2000,sensitivity,3556,a4fc32ebddcf2dd47d63b825b9670073fe3e57eca0381ad777b3038e35c99f7f
+WTI,revised_inventory_start2007,T,MS,V,MS-V-T,vix,valid,2007,sensitivity,2209,91f7cc382449967d108fe711cddf0199c770c6819ddffb668c754632bf7533bf
+WTI,revised_inventory_start2007,T,MS,VF,MS-VF-T,vix + inventory_revised,valid,2007,sensitivity,2209,676b252e3e1e714314712af1ffd1bbe0a6d7704915f7f53e28541debd0e040ab
+WTI,revised_inventory_start2007,T,MG,V,MG-V-T,vix,valid,2007,sensitivity,2209,eda513f7bd40a9717a9f08d79b8ab33ba26034ae607d47379648562313c721fb
+WTI,revised_inventory_start2007,T,MG,VF,MG-VF-T,vix + inventory_revised,valid,2007,sensitivity,2209,ebbe54424fce83166aca8fd5c974617d921efa5cd2181b91ab97e462a190cf6b
+WTI,production_start2007,T,MS,V,MS-V-T,vix,valid,2007,sensitivity,2209,91f7cc382449967d108fe711cddf0199c770c6819ddffb668c754632bf7533bf
+WTI,production_start2007,T,MS,VF,MS-VF-T,vix + production,valid,2007,sensitivity,2209,accd165032a589662029b3f7e450d14da50585e73e7317474da49d32c9d87f47
+WTI,production_start2007,T,MG,V,MG-V-T,vix,valid,2007,sensitivity,2209,eda513f7bd40a9717a9f08d79b8ab33ba26034ae607d47379648562313c721fb
+WTI,production_start2007,T,MG,VF,MG-VF-T,vix + production,valid,2007,sensitivity,2209,965b90448a5667658486659caa539a338ea8212a060336ab1163d3c733d124c4
+WTI,futures_start2007,T,MS,V,MS-V-T,vix,valid,2007,sensitivity,2207,dda8c3da9a12b93e4470c9bc8387edd3c7d0e6c98cad691317f81ef419ad054f
+WTI,futures_start2007,T,MS,VF,MS-VF-T,vix + term,valid,2007,sensitivity,2207,72c5bc8b4dd4613e1ecc5ba156d9f78d47a0a47321ef22b6617a58894170a5d1
+WTI,futures_start2007,T,MG,V,MG-V-T,vix,valid,2007,sensitivity,2207,a9bcea1e957e741cec0c3f06dc00d0d1f154b1d6d25e8b7470c9ba58bd093c0c
+WTI,futures_start2007,T,MG,VF,MG-VF-T,vix + term,valid,2007,sensitivity,2207,e42807a60bf24778011624b2f416ccb30c04244c0d75155c888dbb27b343dde2

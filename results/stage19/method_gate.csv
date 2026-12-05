@@ -1,0 +1,4 @@
+check,detail,status
+Four-covariate segmented likelihood and hidden path enumeration,maximum discrepancy 1.78e-15,pass
+Gaussian and standardized Student-t analytic gradients,maximum absolute finite-difference discrepancy 1.47e-09,pass
+"Zero-slope nesting, valid transitions and label exchange",maximum restricted likelihood discrepancy 0,pass
