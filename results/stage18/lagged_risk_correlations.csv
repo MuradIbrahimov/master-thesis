@@ -1,0 +1,477 @@
+period,oil,factor,design,method,n,start,end,correlation
+full,Brent,GPR,available by return-start date,pearson,6494,2000-01-05,2026-10-26,0.0823293065566
+full,Brent,GPR,available by return-start date,spearman,6494,2000-01-05,2026-10-26,0.0394806757972
+training,Brent,GPR,available by return-start date,pearson,3749,2000-01-05,2015-12-31,0.0765514938425
+training,Brent,GPR,available by return-start date,spearman,3749,2000-01-05,2015-12-31,0.0123089100355
+validation,Brent,GPR,available by return-start date,pearson,1020,2016-01-04,2019-12-31,-0.00993887031586
+validation,Brent,GPR,available by return-start date,spearman,1020,2016-01-04,2019-12-31,-0.0203481449856
+later,Brent,GPR,available by return-start date,pearson,1725,2020-01-02,2026-10-26,0.0784915058835
+later,Brent,GPR,available by return-start date,spearman,1725,2020-01-02,2026-10-26,0.0904352486799
+financial_crisis,Brent,GPR,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.00943700849222
+financial_crisis,Brent,GPR,available by return-start date,spearman,505,2008-01-02,2009-12-31,-0.0397085664002
+covid,Brent,GPR,available by return-start date,pearson,255,2020-01-02,2020-12-31,-0.0319182160911
+covid,Brent,GPR,available by return-start date,spearman,255,2020-01-02,2020-12-31,0.0356231362039
+energy_crisis,Brent,GPR,available by return-start date,pearson,252,2022-01-03,2022-12-30,0.281272699788
+energy_crisis,Brent,GPR,available by return-start date,spearman,252,2022-01-03,2022-12-30,0.154451040606
+full,Brent,GPR,same date descriptive,pearson,6495,2000-01-04,2026-10-26,0.0937649163215
+full,Brent,GPR,same date descriptive,spearman,6495,2000-01-04,2026-10-26,0.0470714444539
+training,Brent,GPR,same date descriptive,pearson,3750,2000-01-04,2015-12-31,0.0892601134629
+training,Brent,GPR,same date descriptive,spearman,3750,2000-01-04,2015-12-31,0.0136320564277
+validation,Brent,GPR,same date descriptive,pearson,1020,2016-01-04,2019-12-31,0.0563816095506
+validation,Brent,GPR,same date descriptive,spearman,1020,2016-01-04,2019-12-31,0.0305432738276
+later,Brent,GPR,same date descriptive,pearson,1725,2020-01-02,2026-10-26,0.0712183758179
+later,Brent,GPR,same date descriptive,spearman,1725,2020-01-02,2026-10-26,0.0710367467605
+financial_crisis,Brent,GPR,same date descriptive,pearson,505,2008-01-02,2009-12-31,-0.0762503598387
+financial_crisis,Brent,GPR,same date descriptive,spearman,505,2008-01-02,2009-12-31,-0.0695364998174
+covid,Brent,GPR,same date descriptive,pearson,255,2020-01-02,2020-12-31,-0.0744212925802
+covid,Brent,GPR,same date descriptive,spearman,255,2020-01-02,2020-12-31,-0.0437371155753
+energy_crisis,Brent,GPR,same date descriptive,pearson,252,2022-01-03,2022-12-30,0.276719849041
+energy_crisis,Brent,GPR,same date descriptive,spearman,252,2022-01-03,2022-12-30,0.16553539087
+full,Brent,AI GPR,available by return-start date,pearson,6494,2000-01-05,2026-10-26,0.0449127354399
+full,Brent,AI GPR,available by return-start date,spearman,6494,2000-01-05,2026-10-26,0.0103522150715
+training,Brent,AI GPR,available by return-start date,pearson,3749,2000-01-05,2015-12-31,0.0346511499543
+training,Brent,AI GPR,available by return-start date,spearman,3749,2000-01-05,2015-12-31,-0.0241611610105
+validation,Brent,AI GPR,available by return-start date,pearson,1020,2016-01-04,2019-12-31,0.00497264816471
+validation,Brent,AI GPR,available by return-start date,spearman,1020,2016-01-04,2019-12-31,-0.0270236519152
+later,Brent,AI GPR,available by return-start date,pearson,1725,2020-01-02,2026-10-26,0.0102994431456
+later,Brent,AI GPR,available by return-start date,spearman,1725,2020-01-02,2026-10-26,0.0559788024019
+financial_crisis,Brent,AI GPR,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.00893176587138
+financial_crisis,Brent,AI GPR,available by return-start date,spearman,505,2008-01-02,2009-12-31,-0.0685304282382
+covid,Brent,AI GPR,available by return-start date,pearson,255,2020-01-02,2020-12-31,-0.223108453216
+covid,Brent,AI GPR,available by return-start date,spearman,255,2020-01-02,2020-12-31,-0.348624487293
+energy_crisis,Brent,AI GPR,available by return-start date,pearson,252,2022-01-03,2022-12-30,0.356816258611
+energy_crisis,Brent,AI GPR,available by return-start date,spearman,252,2022-01-03,2022-12-30,0.208117253001
+full,Brent,AI GPR,same date descriptive,pearson,6495,2000-01-04,2026-10-26,0.0521450193467
+full,Brent,AI GPR,same date descriptive,spearman,6495,2000-01-04,2026-10-26,0.01624899318
+training,Brent,AI GPR,same date descriptive,pearson,3750,2000-01-04,2015-12-31,0.0263681444031
+training,Brent,AI GPR,same date descriptive,spearman,3750,2000-01-04,2015-12-31,-0.0286267286715
+validation,Brent,AI GPR,same date descriptive,pearson,1020,2016-01-04,2019-12-31,0.00783808189865
+validation,Brent,AI GPR,same date descriptive,spearman,1020,2016-01-04,2019-12-31,-0.00824130067418
+later,Brent,AI GPR,same date descriptive,pearson,1725,2020-01-02,2026-10-26,0.00861745027784
+later,Brent,AI GPR,same date descriptive,spearman,1725,2020-01-02,2026-10-26,0.0541620589969
+financial_crisis,Brent,AI GPR,same date descriptive,pearson,505,2008-01-02,2009-12-31,-0.0526037353255
+financial_crisis,Brent,AI GPR,same date descriptive,spearman,505,2008-01-02,2009-12-31,0.00944014359708
+covid,Brent,AI GPR,same date descriptive,pearson,255,2020-01-02,2020-12-31,-0.221546135775
+covid,Brent,AI GPR,same date descriptive,spearman,255,2020-01-02,2020-12-31,-0.287031450012
+energy_crisis,Brent,AI GPR,same date descriptive,pearson,252,2022-01-03,2022-12-30,0.385536424508
+energy_crisis,Brent,AI GPR,same date descriptive,spearman,252,2022-01-03,2022-12-30,0.235507522826
+full,Brent,Oil GPR,available by return-start date,pearson,6494,2000-01-05,2026-10-26,0.115164458114
+full,Brent,Oil GPR,available by return-start date,spearman,6494,2000-01-05,2026-10-26,-0.00103516494643
+training,Brent,Oil GPR,available by return-start date,pearson,3749,2000-01-05,2015-12-31,-0.0171656778107
+training,Brent,Oil GPR,available by return-start date,spearman,3749,2000-01-05,2015-12-31,-0.0589909214146
+validation,Brent,Oil GPR,available by return-start date,pearson,1020,2016-01-04,2019-12-31,-0.0380900946651
+validation,Brent,Oil GPR,available by return-start date,spearman,1020,2016-01-04,2019-12-31,-0.0480426268185
+later,Brent,Oil GPR,available by return-start date,pearson,1725,2020-01-02,2026-10-26,0.15565500177
+later,Brent,Oil GPR,available by return-start date,spearman,1725,2020-01-02,2026-10-26,0.11779891097
+financial_crisis,Brent,Oil GPR,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.0590963274173
+financial_crisis,Brent,Oil GPR,available by return-start date,spearman,505,2008-01-02,2009-12-31,-0.00347637421415
+covid,Brent,Oil GPR,available by return-start date,pearson,255,2020-01-02,2020-12-31,-0.0847296039134
+covid,Brent,Oil GPR,available by return-start date,spearman,255,2020-01-02,2020-12-31,-0.0676509970528
+energy_crisis,Brent,Oil GPR,available by return-start date,pearson,252,2022-01-03,2022-12-30,0.374093193647
+energy_crisis,Brent,Oil GPR,available by return-start date,spearman,252,2022-01-03,2022-12-30,0.219543580051
+full,Brent,Oil GPR,same date descriptive,pearson,6495,2000-01-04,2026-10-26,0.126772022507
+full,Brent,Oil GPR,same date descriptive,spearman,6495,2000-01-04,2026-10-26,0.00361770181152
+training,Brent,Oil GPR,same date descriptive,pearson,3750,2000-01-04,2015-12-31,-0.0522003122411
+training,Brent,Oil GPR,same date descriptive,spearman,3750,2000-01-04,2015-12-31,-0.0732518811223
+validation,Brent,Oil GPR,same date descriptive,pearson,1020,2016-01-04,2019-12-31,0.0376336828903
+validation,Brent,Oil GPR,same date descriptive,spearman,1020,2016-01-04,2019-12-31,-0.0100108252822
+later,Brent,Oil GPR,same date descriptive,pearson,1725,2020-01-02,2026-10-26,0.17119695359
+later,Brent,Oil GPR,same date descriptive,spearman,1725,2020-01-02,2026-10-26,0.132272783532
+financial_crisis,Brent,Oil GPR,same date descriptive,pearson,505,2008-01-02,2009-12-31,-0.0344076050445
+financial_crisis,Brent,Oil GPR,same date descriptive,spearman,505,2008-01-02,2009-12-31,0.00700066583825
+covid,Brent,Oil GPR,same date descriptive,pearson,255,2020-01-02,2020-12-31,-0.0977826950094
+covid,Brent,Oil GPR,same date descriptive,spearman,255,2020-01-02,2020-12-31,-0.154538710947
+energy_crisis,Brent,Oil GPR,same date descriptive,pearson,252,2022-01-03,2022-12-30,0.356017223294
+energy_crisis,Brent,Oil GPR,same date descriptive,spearman,252,2022-01-03,2022-12-30,0.17191307711
+full,Brent,Keyword GPR,available by return-start date,pearson,6494,2000-01-05,2026-10-26,0.0744621446059
+full,Brent,Keyword GPR,available by return-start date,spearman,6494,2000-01-05,2026-10-26,0.0479134249073
+training,Brent,Keyword GPR,available by return-start date,pearson,3749,2000-01-05,2015-12-31,0.0483922158841
+training,Brent,Keyword GPR,available by return-start date,spearman,3749,2000-01-05,2015-12-31,0.0233482889718
+validation,Brent,Keyword GPR,available by return-start date,pearson,1020,2016-01-04,2019-12-31,0.0137577581192
+validation,Brent,Keyword GPR,available by return-start date,spearman,1020,2016-01-04,2019-12-31,-0.000857365925837
+later,Brent,Keyword GPR,available by return-start date,pearson,1725,2020-01-02,2026-10-26,0.0854185114185
+later,Brent,Keyword GPR,available by return-start date,spearman,1725,2020-01-02,2026-10-26,0.103773788248
+financial_crisis,Brent,Keyword GPR,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.0491617870383
+financial_crisis,Brent,Keyword GPR,available by return-start date,spearman,505,2008-01-02,2009-12-31,-0.013547843949
+covid,Brent,Keyword GPR,available by return-start date,pearson,255,2020-01-02,2020-12-31,0.0533700383588
+covid,Brent,Keyword GPR,available by return-start date,spearman,255,2020-01-02,2020-12-31,0.059299228931
+energy_crisis,Brent,Keyword GPR,available by return-start date,pearson,252,2022-01-03,2022-12-30,0.24915073112
+energy_crisis,Brent,Keyword GPR,available by return-start date,spearman,252,2022-01-03,2022-12-30,0.170301355242
+full,Brent,Keyword GPR,same date descriptive,pearson,6495,2000-01-04,2026-10-26,0.0719404857657
+full,Brent,Keyword GPR,same date descriptive,spearman,6495,2000-01-04,2026-10-26,0.0314483073318
+training,Brent,Keyword GPR,same date descriptive,pearson,3750,2000-01-04,2015-12-31,0.0260517732778
+training,Brent,Keyword GPR,same date descriptive,spearman,3750,2000-01-04,2015-12-31,-0.0109907368207
+validation,Brent,Keyword GPR,same date descriptive,pearson,1020,2016-01-04,2019-12-31,0.0156795752454
+validation,Brent,Keyword GPR,same date descriptive,spearman,1020,2016-01-04,2019-12-31,0.0111198992374
+later,Brent,Keyword GPR,same date descriptive,pearson,1725,2020-01-02,2026-10-26,0.0764374076149
+later,Brent,Keyword GPR,same date descriptive,spearman,1725,2020-01-02,2026-10-26,0.0794761802955
+financial_crisis,Brent,Keyword GPR,same date descriptive,pearson,505,2008-01-02,2009-12-31,-0.110195911698
+financial_crisis,Brent,Keyword GPR,same date descriptive,spearman,505,2008-01-02,2009-12-31,-0.105379469928
+covid,Brent,Keyword GPR,same date descriptive,pearson,255,2020-01-02,2020-12-31,0.0530953614321
+covid,Brent,Keyword GPR,same date descriptive,spearman,255,2020-01-02,2020-12-31,0.0769438562252
+energy_crisis,Brent,Keyword GPR,same date descriptive,pearson,252,2022-01-03,2022-12-30,0.220384379464
+energy_crisis,Brent,Keyword GPR,same date descriptive,spearman,252,2022-01-03,2022-12-30,0.142361019333
+full,Brent,VIX,available by return-start date,pearson,6494,2000-01-05,2026-10-26,0.272305473969
+full,Brent,VIX,available by return-start date,spearman,6494,2000-01-05,2026-10-26,0.18843992516
+training,Brent,VIX,available by return-start date,pearson,3749,2000-01-05,2015-12-31,0.245497305422
+training,Brent,VIX,available by return-start date,spearman,3749,2000-01-05,2015-12-31,0.174049181975
+validation,Brent,VIX,available by return-start date,pearson,1020,2016-01-04,2019-12-31,0.23453590023
+validation,Brent,VIX,available by return-start date,spearman,1020,2016-01-04,2019-12-31,0.180671713334
+later,Brent,VIX,available by return-start date,pearson,1725,2020-01-02,2026-10-26,0.368926665614
+later,Brent,VIX,available by return-start date,spearman,1725,2020-01-02,2026-10-26,0.218156090178
+financial_crisis,Brent,VIX,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.345577426406
+financial_crisis,Brent,VIX,available by return-start date,spearman,505,2008-01-02,2009-12-31,0.253154558701
+covid,Brent,VIX,available by return-start date,pearson,255,2020-01-02,2020-12-31,0.428372274344
+covid,Brent,VIX,available by return-start date,spearman,255,2020-01-02,2020-12-31,0.406670100705
+energy_crisis,Brent,VIX,available by return-start date,pearson,252,2022-01-03,2022-12-30,0.116911177343
+energy_crisis,Brent,VIX,available by return-start date,spearman,252,2022-01-03,2022-12-30,0.0651160767788
+full,Brent,VIX,same date descriptive,pearson,6410,2000-01-04,2026-10-26,0.282383899171
+full,Brent,VIX,same date descriptive,spearman,6410,2000-01-04,2026-10-26,0.195190605132
+training,Brent,VIX,same date descriptive,pearson,3699,2000-01-04,2015-12-31,0.257194559488
+training,Brent,VIX,same date descriptive,spearman,3699,2000-01-04,2015-12-31,0.186428835389
+validation,Brent,VIX,same date descriptive,pearson,999,2016-01-04,2019-12-31,0.213255309759
+validation,Brent,VIX,same date descriptive,spearman,999,2016-01-04,2019-12-31,0.161775947823
+later,Brent,VIX,same date descriptive,pearson,1712,2020-01-02,2026-10-26,0.384994361093
+later,Brent,VIX,same date descriptive,spearman,1712,2020-01-02,2026-10-26,0.232232455366
+financial_crisis,Brent,VIX,same date descriptive,pearson,505,2008-01-02,2009-12-31,0.36511485728
+financial_crisis,Brent,VIX,same date descriptive,spearman,505,2008-01-02,2009-12-31,0.273229067644
+covid,Brent,VIX,same date descriptive,pearson,250,2020-01-02,2020-12-31,0.437791263286
+covid,Brent,VIX,same date descriptive,spearman,250,2020-01-02,2020-12-31,0.442485454298
+energy_crisis,Brent,VIX,same date descriptive,pearson,250,2022-01-03,2022-12-30,0.124082771379
+energy_crisis,Brent,VIX,same date descriptive,spearman,250,2022-01-03,2022-12-30,0.0626155503597
+full,Brent,OVX,available by return-start date,pearson,4919,2007-05-14,2026-10-26,0.468455914804
+full,Brent,OVX,available by return-start date,spearman,4919,2007-05-14,2026-10-26,0.330369587548
+training,Brent,OVX,available by return-start date,pearson,2174,2007-05-14,2015-12-31,0.434645745038
+training,Brent,OVX,available by return-start date,spearman,2174,2007-05-14,2015-12-31,0.329754288621
+validation,Brent,OVX,available by return-start date,pearson,1020,2016-01-04,2019-12-31,0.350057038817
+validation,Brent,OVX,available by return-start date,spearman,1020,2016-01-04,2019-12-31,0.229988113589
+later,Brent,OVX,available by return-start date,pearson,1725,2020-01-02,2026-10-26,0.482687130458
+later,Brent,OVX,available by return-start date,spearman,1725,2020-01-02,2026-10-26,0.342017016861
+financial_crisis,Brent,OVX,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.406940095688
+financial_crisis,Brent,OVX,available by return-start date,spearman,505,2008-01-02,2009-12-31,0.263210664891
+covid,Brent,OVX,available by return-start date,pearson,255,2020-01-02,2020-12-31,0.463686697477
+covid,Brent,OVX,available by return-start date,spearman,255,2020-01-02,2020-12-31,0.4260021071
+energy_crisis,Brent,OVX,available by return-start date,pearson,252,2022-01-03,2022-12-30,0.358703242348
+energy_crisis,Brent,OVX,available by return-start date,spearman,252,2022-01-03,2022-12-30,0.262768659601
+full,Brent,OVX,same date descriptive,pearson,4851,2007-05-10,2026-10-26,0.573525353074
+full,Brent,OVX,same date descriptive,spearman,4851,2007-05-10,2026-10-26,0.362743585764
+training,Brent,OVX,same date descriptive,pearson,2168,2007-05-10,2015-12-31,0.458095047628
+training,Brent,OVX,same date descriptive,spearman,2168,2007-05-10,2015-12-31,0.357788185736
+validation,Brent,OVX,same date descriptive,pearson,999,2016-01-04,2019-12-31,0.382144269892
+validation,Brent,OVX,same date descriptive,spearman,999,2016-01-04,2019-12-31,0.269932116735
+later,Brent,OVX,same date descriptive,pearson,1684,2020-01-02,2026-10-26,0.638320132295
+later,Brent,OVX,same date descriptive,spearman,1684,2020-01-02,2026-10-26,0.389669491362
+financial_crisis,Brent,OVX,same date descriptive,pearson,505,2008-01-02,2009-12-31,0.419647847349
+financial_crisis,Brent,OVX,same date descriptive,spearman,505,2008-01-02,2009-12-31,0.298244085603
+covid,Brent,OVX,same date descriptive,pearson,250,2020-01-02,2020-12-31,0.695501046701
+covid,Brent,OVX,same date descriptive,spearman,250,2020-01-02,2020-12-31,0.477586979875
+energy_crisis,Brent,OVX,same date descriptive,pearson,245,2022-01-03,2022-12-30,0.430813002756
+energy_crisis,Brent,OVX,same date descriptive,spearman,245,2022-01-03,2022-12-30,0.312328944863
+full,Brent,Broad dollar change,available by return-start date,pearson,5232,2006-01-06,2026-10-26,0.0204768844878
+full,Brent,Broad dollar change,available by return-start date,spearman,5232,2006-01-06,2026-10-26,0.0138087793405
+training,Brent,Broad dollar change,available by return-start date,pearson,2487,2006-01-06,2015-12-31,0.0545534801377
+training,Brent,Broad dollar change,available by return-start date,spearman,2487,2006-01-06,2015-12-31,0.0338644684369
+validation,Brent,Broad dollar change,available by return-start date,pearson,1020,2016-01-04,2019-12-31,0.00292555122825
+validation,Brent,Broad dollar change,available by return-start date,spearman,1020,2016-01-04,2019-12-31,-0.0257095423495
+later,Brent,Broad dollar change,available by return-start date,pearson,1725,2020-01-02,2026-10-26,0.00640112329677
+later,Brent,Broad dollar change,available by return-start date,spearman,1725,2020-01-02,2026-10-26,0.0116276442488
+financial_crisis,Brent,Broad dollar change,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.0437526928467
+financial_crisis,Brent,Broad dollar change,available by return-start date,spearman,505,2008-01-02,2009-12-31,0.0361885727606
+covid,Brent,Broad dollar change,available by return-start date,pearson,255,2020-01-02,2020-12-31,0.000775776842356
+covid,Brent,Broad dollar change,available by return-start date,spearman,255,2020-01-02,2020-12-31,0.0468791161393
+energy_crisis,Brent,Broad dollar change,available by return-start date,pearson,252,2022-01-03,2022-12-30,-0.0311720485099
+energy_crisis,Brent,Broad dollar change,available by return-start date,spearman,252,2022-01-03,2022-12-30,-0.0714002637305
+full,Brent,Broad dollar change,same date descriptive,pearson,5100,2006-01-03,2026-10-26,0.0296343410603
+full,Brent,Broad dollar change,same date descriptive,spearman,5100,2006-01-03,2026-10-26,0.0187923390932
+training,Brent,Broad dollar change,same date descriptive,pearson,2451,2006-01-03,2015-12-31,0.0195914776784
+training,Brent,Broad dollar change,same date descriptive,spearman,2451,2006-01-03,2015-12-31,0.0170918623621
+validation,Brent,Broad dollar change,same date descriptive,pearson,982,2016-01-04,2019-12-31,-0.00699260472934
+validation,Brent,Broad dollar change,same date descriptive,spearman,982,2016-01-04,2019-12-31,0.00717716504178
+later,Brent,Broad dollar change,same date descriptive,pearson,1667,2020-01-02,2026-10-26,0.0480475720182
+later,Brent,Broad dollar change,same date descriptive,spearman,1667,2020-01-02,2026-10-26,0.024884914583
+financial_crisis,Brent,Broad dollar change,same date descriptive,pearson,501,2008-01-02,2009-12-31,-0.0240715648266
+financial_crisis,Brent,Broad dollar change,same date descriptive,spearman,501,2008-01-02,2009-12-31,0.017313741121
+covid,Brent,Broad dollar change,same date descriptive,pearson,246,2020-01-02,2020-12-31,0.144680788743
+covid,Brent,Broad dollar change,same date descriptive,spearman,246,2020-01-02,2020-12-31,0.106862884978
+energy_crisis,Brent,Broad dollar change,same date descriptive,pearson,243,2022-01-03,2022-12-30,0.00836894389134
+energy_crisis,Brent,Broad dollar change,same date descriptive,spearman,243,2022-01-03,2022-12-30,0.000150536789101
+full,Brent,Legacy dollar change,available by return-start date,pearson,4776,2000-01-05,2020-01-10,0.034758115974
+full,Brent,Legacy dollar change,available by return-start date,spearman,4776,2000-01-05,2020-01-10,0.0238869016248
+training,Brent,Legacy dollar change,available by return-start date,pearson,3749,2000-01-05,2015-12-31,0.044619669199
+training,Brent,Legacy dollar change,available by return-start date,spearman,3749,2000-01-05,2015-12-31,0.0399357872351
+validation,Brent,Legacy dollar change,available by return-start date,pearson,1020,2016-01-04,2019-12-31,-0.0012082428864
+validation,Brent,Legacy dollar change,available by return-start date,spearman,1020,2016-01-04,2019-12-31,-0.0276699914795
+later,Brent,Legacy dollar change,available by return-start date,pearson,7,2020-01-02,2020-01-10,0.275952827811
+later,Brent,Legacy dollar change,available by return-start date,spearman,7,2020-01-02,2020-01-10,0.408248290464
+financial_crisis,Brent,Legacy dollar change,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.0403048243806
+financial_crisis,Brent,Legacy dollar change,available by return-start date,spearman,505,2008-01-02,2009-12-31,0.0376379929137
+covid,Brent,Legacy dollar change,available by return-start date,pearson,7,2020-01-02,2020-01-10,0.275952827811
+covid,Brent,Legacy dollar change,available by return-start date,spearman,7,2020-01-02,2020-01-10,0.408248290464
+energy_crisis,Brent,Legacy dollar change,available by return-start date,pearson,0,,,
+energy_crisis,Brent,Legacy dollar change,available by return-start date,spearman,0,,,
+full,Brent,Legacy dollar change,same date descriptive,pearson,4688,2000-01-04,2019-12-31,0.014097915077
+full,Brent,Legacy dollar change,same date descriptive,spearman,4688,2000-01-04,2019-12-31,0.0136257568503
+training,Brent,Legacy dollar change,same date descriptive,pearson,3705,2000-01-04,2015-12-31,0.0198346805845
+training,Brent,Legacy dollar change,same date descriptive,spearman,3705,2000-01-04,2015-12-31,0.0160196360272
+validation,Brent,Legacy dollar change,same date descriptive,pearson,983,2016-01-04,2019-12-31,-0.00774033645269
+validation,Brent,Legacy dollar change,same date descriptive,spearman,983,2016-01-04,2019-12-31,0.00710740908226
+later,Brent,Legacy dollar change,same date descriptive,pearson,0,,,
+later,Brent,Legacy dollar change,same date descriptive,spearman,0,,,
+financial_crisis,Brent,Legacy dollar change,same date descriptive,pearson,501,2008-01-02,2009-12-31,-0.0182879258559
+financial_crisis,Brent,Legacy dollar change,same date descriptive,spearman,501,2008-01-02,2009-12-31,0.0224461239967
+covid,Brent,Legacy dollar change,same date descriptive,pearson,0,,,
+covid,Brent,Legacy dollar change,same date descriptive,spearman,0,,,
+energy_crisis,Brent,Legacy dollar change,same date descriptive,pearson,0,,,
+energy_crisis,Brent,Legacy dollar change,same date descriptive,spearman,0,,,
+full,Brent,WTI term spread,available by return-start date,pearson,5779,2000-01-05,2024-04-05,0.26955384384
+full,Brent,WTI term spread,available by return-start date,spearman,5779,2000-01-05,2024-04-05,0.0428227994839
+training,Brent,WTI term spread,available by return-start date,pearson,3681,2000-01-05,2015-12-31,0.101500984819
+training,Brent,WTI term spread,available by return-start date,spearman,3681,2000-01-05,2015-12-31,0.0461882024783
+validation,Brent,WTI term spread,available by return-start date,pearson,1020,2016-01-04,2019-12-31,0.218653598061
+validation,Brent,WTI term spread,available by return-start date,spearman,1020,2016-01-04,2019-12-31,0.140677926484
+later,Brent,WTI term spread,available by return-start date,pearson,1078,2020-01-02,2024-04-05,0.45257195102
+later,Brent,WTI term spread,available by return-start date,spearman,1078,2020-01-02,2024-04-05,0.074614569031
+financial_crisis,Brent,WTI term spread,available by return-start date,pearson,505,2008-01-02,2009-12-31,0.260261523355
+financial_crisis,Brent,WTI term spread,available by return-start date,spearman,505,2008-01-02,2009-12-31,0.165685144746
+covid,Brent,WTI term spread,available by return-start date,pearson,255,2020-01-02,2020-12-31,0.528893713025
+covid,Brent,WTI term spread,available by return-start date,spearman,255,2020-01-02,2020-12-31,0.412736681757
+energy_crisis,Brent,WTI term spread,available by return-start date,pearson,252,2022-01-03,2022-12-30,-0.188845358653
+energy_crisis,Brent,WTI term spread,available by return-start date,spearman,252,2022-01-03,2022-12-30,-0.120717850575
+full,WTI,GPR,available by return-start date,pearson,6343,2000-01-05,2026-10-26,0.0811614425785
+full,WTI,GPR,available by return-start date,spearman,6343,2000-01-05,2026-10-26,0.0291145396414
+training,WTI,GPR,available by return-start date,pearson,3639,2000-01-05,2015-12-31,0.0913189398334
+training,WTI,GPR,available by return-start date,spearman,3639,2000-01-05,2015-12-31,0.0151475446406
+validation,WTI,GPR,available by return-start date,pearson,1001,2016-01-04,2019-12-31,-0.044056838422
+validation,WTI,GPR,available by return-start date,spearman,1001,2016-01-04,2019-12-31,-0.0333747296021
+later,WTI,GPR,available by return-start date,pearson,1703,2020-01-02,2026-10-26,0.067161337929
+later,WTI,GPR,available by return-start date,spearman,1703,2020-01-02,2026-10-26,0.0584942840359
+financial_crisis,WTI,GPR,available by return-start date,pearson,503,2008-01-02,2009-12-31,-0.0395112887398
+financial_crisis,WTI,GPR,available by return-start date,spearman,503,2008-01-02,2009-12-31,-0.0623146186135
+covid,WTI,GPR,available by return-start date,pearson,250,2020-01-02,2020-12-31,0.0152396337659
+covid,WTI,GPR,available by return-start date,spearman,250,2020-01-02,2020-12-31,0.114399171927
+energy_crisis,WTI,GPR,available by return-start date,pearson,251,2022-01-03,2022-12-30,0.280249972725
+energy_crisis,WTI,GPR,available by return-start date,spearman,251,2022-01-03,2022-12-30,0.104963523951
+full,WTI,GPR,same date descriptive,pearson,6344,2000-01-04,2026-10-26,0.0909076309674
+full,WTI,GPR,same date descriptive,spearman,6344,2000-01-04,2026-10-26,0.0358587886598
+training,WTI,GPR,same date descriptive,pearson,3640,2000-01-04,2015-12-31,0.105456165791
+training,WTI,GPR,same date descriptive,spearman,3640,2000-01-04,2015-12-31,0.021596436905
+validation,WTI,GPR,same date descriptive,pearson,1001,2016-01-04,2019-12-31,0.0271484029821
+validation,WTI,GPR,same date descriptive,spearman,1001,2016-01-04,2019-12-31,0.0109607217509
+later,WTI,GPR,same date descriptive,pearson,1703,2020-01-02,2026-10-26,0.0537551573737
+later,WTI,GPR,same date descriptive,spearman,1703,2020-01-02,2026-10-26,0.0443647669587
+financial_crisis,WTI,GPR,same date descriptive,pearson,503,2008-01-02,2009-12-31,-0.00698998218132
+financial_crisis,WTI,GPR,same date descriptive,spearman,503,2008-01-02,2009-12-31,-0.0197897776648
+covid,WTI,GPR,same date descriptive,pearson,250,2020-01-02,2020-12-31,-0.0534455645924
+covid,WTI,GPR,same date descriptive,spearman,250,2020-01-02,2020-12-31,-0.0503061307563
+energy_crisis,WTI,GPR,same date descriptive,pearson,251,2022-01-03,2022-12-30,0.238377066165
+energy_crisis,WTI,GPR,same date descriptive,spearman,251,2022-01-03,2022-12-30,0.133608272145
+full,WTI,AI GPR,available by return-start date,pearson,6343,2000-01-05,2026-10-26,0.0211287761356
+full,WTI,AI GPR,available by return-start date,spearman,6343,2000-01-05,2026-10-26,-0.0262747181674
+training,WTI,AI GPR,available by return-start date,pearson,3639,2000-01-05,2015-12-31,0.0320330013544
+training,WTI,AI GPR,available by return-start date,spearman,3639,2000-01-05,2015-12-31,-0.0486513473036
+validation,WTI,AI GPR,available by return-start date,pearson,1001,2016-01-04,2019-12-31,-0.0665415082451
+validation,WTI,AI GPR,available by return-start date,spearman,1001,2016-01-04,2019-12-31,-0.0678381215699
+later,WTI,AI GPR,available by return-start date,pearson,1703,2020-01-02,2026-10-26,-0.0139397484497
+later,WTI,AI GPR,available by return-start date,spearman,1703,2020-01-02,2026-10-26,0.00881288801184
+financial_crisis,WTI,AI GPR,available by return-start date,pearson,503,2008-01-02,2009-12-31,-0.124356284001
+financial_crisis,WTI,AI GPR,available by return-start date,spearman,503,2008-01-02,2009-12-31,-0.121611397838
+covid,WTI,AI GPR,available by return-start date,pearson,250,2020-01-02,2020-12-31,-0.241302417835
+covid,WTI,AI GPR,available by return-start date,spearman,250,2020-01-02,2020-12-31,-0.32482035205
+energy_crisis,WTI,AI GPR,available by return-start date,pearson,251,2022-01-03,2022-12-30,0.347043928355
+energy_crisis,WTI,AI GPR,available by return-start date,spearman,251,2022-01-03,2022-12-30,0.186321319843
+full,WTI,AI GPR,same date descriptive,pearson,6344,2000-01-04,2026-10-26,0.0400349279184
+full,WTI,AI GPR,same date descriptive,spearman,6344,2000-01-04,2026-10-26,0.00943574317284
+training,WTI,AI GPR,same date descriptive,pearson,3640,2000-01-04,2015-12-31,0.0589751719122
+training,WTI,AI GPR,same date descriptive,spearman,3640,2000-01-04,2015-12-31,-0.0122603447231
+validation,WTI,AI GPR,same date descriptive,pearson,1001,2016-01-04,2019-12-31,0.0150620408351
+validation,WTI,AI GPR,same date descriptive,spearman,1001,2016-01-04,2019-12-31,0.00442702772357
+later,WTI,AI GPR,same date descriptive,pearson,1703,2020-01-02,2026-10-26,-0.0250853958097
+later,WTI,AI GPR,same date descriptive,spearman,1703,2020-01-02,2026-10-26,0.0235531364758
+financial_crisis,WTI,AI GPR,same date descriptive,pearson,503,2008-01-02,2009-12-31,-0.042176752455
+financial_crisis,WTI,AI GPR,same date descriptive,spearman,503,2008-01-02,2009-12-31,-0.00588468253209
+covid,WTI,AI GPR,same date descriptive,pearson,250,2020-01-02,2020-12-31,-0.229010214496
+covid,WTI,AI GPR,same date descriptive,spearman,250,2020-01-02,2020-12-31,-0.288467837659
+energy_crisis,WTI,AI GPR,same date descriptive,pearson,251,2022-01-03,2022-12-30,0.334201421429
+energy_crisis,WTI,AI GPR,same date descriptive,spearman,251,2022-01-03,2022-12-30,0.174031427559
+full,WTI,Oil GPR,available by return-start date,pearson,6343,2000-01-05,2026-10-26,0.0916798904331
+full,WTI,Oil GPR,available by return-start date,spearman,6343,2000-01-05,2026-10-26,-0.00966339092903
+training,WTI,Oil GPR,available by return-start date,pearson,3639,2000-01-05,2015-12-31,-0.00626249263236
+training,WTI,Oil GPR,available by return-start date,spearman,3639,2000-01-05,2015-12-31,-0.0534932759579
+validation,WTI,Oil GPR,available by return-start date,pearson,1001,2016-01-04,2019-12-31,-0.0746393119383
+validation,WTI,Oil GPR,available by return-start date,spearman,1001,2016-01-04,2019-12-31,-0.0845066194629
+later,WTI,Oil GPR,available by return-start date,pearson,1703,2020-01-02,2026-10-26,0.133409202333
+later,WTI,Oil GPR,available by return-start date,spearman,1703,2020-01-02,2026-10-26,0.0937866593484
+financial_crisis,WTI,Oil GPR,available by return-start date,pearson,503,2008-01-02,2009-12-31,-0.0376742305599
+financial_crisis,WTI,Oil GPR,available by return-start date,spearman,503,2008-01-02,2009-12-31,-0.0151008249995
+covid,WTI,Oil GPR,available by return-start date,pearson,250,2020-01-02,2020-12-31,-0.0707166156819
+covid,WTI,Oil GPR,available by return-start date,spearman,250,2020-01-02,2020-12-31,-0.0863417915285
+energy_crisis,WTI,Oil GPR,available by return-start date,pearson,251,2022-01-03,2022-12-30,0.392332729433
+energy_crisis,WTI,Oil GPR,available by return-start date,spearman,251,2022-01-03,2022-12-30,0.272490304959
+full,WTI,Oil GPR,same date descriptive,pearson,6344,2000-01-04,2026-10-26,0.105039726017
+full,WTI,Oil GPR,same date descriptive,spearman,6344,2000-01-04,2026-10-26,0.0208579680951
+training,WTI,Oil GPR,same date descriptive,pearson,3640,2000-01-04,2015-12-31,0.013219674368
+training,WTI,Oil GPR,same date descriptive,spearman,3640,2000-01-04,2015-12-31,-0.0387277098041
+validation,WTI,Oil GPR,same date descriptive,pearson,1001,2016-01-04,2019-12-31,0.0471845707976
+validation,WTI,Oil GPR,same date descriptive,spearman,1001,2016-01-04,2019-12-31,0.00777239432182
+later,WTI,Oil GPR,same date descriptive,pearson,1703,2020-01-02,2026-10-26,0.130060277993
+later,WTI,Oil GPR,same date descriptive,spearman,1703,2020-01-02,2026-10-26,0.119049999861
+financial_crisis,WTI,Oil GPR,same date descriptive,pearson,503,2008-01-02,2009-12-31,-0.000662553972776
+financial_crisis,WTI,Oil GPR,same date descriptive,spearman,503,2008-01-02,2009-12-31,0.0121750370928
+covid,WTI,Oil GPR,same date descriptive,pearson,250,2020-01-02,2020-12-31,-0.0873117446925
+covid,WTI,Oil GPR,same date descriptive,spearman,250,2020-01-02,2020-12-31,-0.0808000462847
+energy_crisis,WTI,Oil GPR,same date descriptive,pearson,251,2022-01-03,2022-12-30,0.354081118662
+energy_crisis,WTI,Oil GPR,same date descriptive,spearman,251,2022-01-03,2022-12-30,0.211250210509
+full,WTI,Keyword GPR,available by return-start date,pearson,6343,2000-01-05,2026-10-26,0.0628561459384
+full,WTI,Keyword GPR,available by return-start date,spearman,6343,2000-01-05,2026-10-26,0.0262999246995
+training,WTI,Keyword GPR,available by return-start date,pearson,3639,2000-01-05,2015-12-31,0.0562651351634
+training,WTI,Keyword GPR,available by return-start date,spearman,3639,2000-01-05,2015-12-31,0.00463410194369
+validation,WTI,Keyword GPR,available by return-start date,pearson,1001,2016-01-04,2019-12-31,-0.0194577408978
+validation,WTI,Keyword GPR,available by return-start date,spearman,1001,2016-01-04,2019-12-31,-0.0251213653187
+later,WTI,Keyword GPR,available by return-start date,pearson,1703,2020-01-02,2026-10-26,0.059614914486
+later,WTI,Keyword GPR,available by return-start date,spearman,1703,2020-01-02,2026-10-26,0.0659918684378
+financial_crisis,WTI,Keyword GPR,available by return-start date,pearson,503,2008-01-02,2009-12-31,0.00877175211124
+financial_crisis,WTI,Keyword GPR,available by return-start date,spearman,503,2008-01-02,2009-12-31,0.00238651000222
+covid,WTI,Keyword GPR,available by return-start date,pearson,250,2020-01-02,2020-12-31,0.0664223208268
+covid,WTI,Keyword GPR,available by return-start date,spearman,250,2020-01-02,2020-12-31,0.124921733721
+energy_crisis,WTI,Keyword GPR,available by return-start date,pearson,251,2022-01-03,2022-12-30,0.279245004909
+energy_crisis,WTI,Keyword GPR,available by return-start date,spearman,251,2022-01-03,2022-12-30,0.187253839541
+full,WTI,Keyword GPR,same date descriptive,pearson,6344,2000-01-04,2026-10-26,0.0805325450065
+full,WTI,Keyword GPR,same date descriptive,spearman,6344,2000-01-04,2026-10-26,0.0377812799841
+training,WTI,Keyword GPR,same date descriptive,pearson,3640,2000-01-04,2015-12-31,0.0612240672622
+training,WTI,Keyword GPR,same date descriptive,spearman,3640,2000-01-04,2015-12-31,0.00119244917631
+validation,WTI,Keyword GPR,same date descriptive,pearson,1001,2016-01-04,2019-12-31,0.0379626939744
+validation,WTI,Keyword GPR,same date descriptive,spearman,1001,2016-01-04,2019-12-31,0.0247397281998
+later,WTI,Keyword GPR,same date descriptive,pearson,1703,2020-01-02,2026-10-26,0.070705325908
+later,WTI,Keyword GPR,same date descriptive,spearman,1703,2020-01-02,2026-10-26,0.0780263525709
+financial_crisis,WTI,Keyword GPR,same date descriptive,pearson,503,2008-01-02,2009-12-31,-0.00191650059674
+financial_crisis,WTI,Keyword GPR,same date descriptive,spearman,503,2008-01-02,2009-12-31,-0.0183517783439
+covid,WTI,Keyword GPR,same date descriptive,pearson,250,2020-01-02,2020-12-31,0.151554119671
+covid,WTI,Keyword GPR,same date descriptive,spearman,250,2020-01-02,2020-12-31,0.146513243457
+energy_crisis,WTI,Keyword GPR,same date descriptive,pearson,251,2022-01-03,2022-12-30,0.179853092337
+energy_crisis,WTI,Keyword GPR,same date descriptive,spearman,251,2022-01-03,2022-12-30,0.120784995377
+full,WTI,VIX,available by return-start date,pearson,6343,2000-01-05,2026-10-26,0.331427904402
+full,WTI,VIX,available by return-start date,spearman,6343,2000-01-05,2026-10-26,0.18923784599
+training,WTI,VIX,available by return-start date,pearson,3639,2000-01-05,2015-12-31,0.283378569305
+training,WTI,VIX,available by return-start date,spearman,3639,2000-01-05,2015-12-31,0.168291867399
+validation,WTI,VIX,available by return-start date,pearson,1001,2016-01-04,2019-12-31,0.25532778202
+validation,WTI,VIX,available by return-start date,spearman,1001,2016-01-04,2019-12-31,0.190025497684
+later,WTI,VIX,available by return-start date,pearson,1703,2020-01-02,2026-10-26,0.469387625934
+later,WTI,VIX,available by return-start date,spearman,1703,2020-01-02,2026-10-26,0.206117683197
+financial_crisis,WTI,VIX,available by return-start date,pearson,503,2008-01-02,2009-12-31,0.439001619654
+financial_crisis,WTI,VIX,available by return-start date,spearman,503,2008-01-02,2009-12-31,0.364922156159
+covid,WTI,VIX,available by return-start date,pearson,250,2020-01-02,2020-12-31,0.6065865594
+covid,WTI,VIX,available by return-start date,spearman,250,2020-01-02,2020-12-31,0.507837007449
+energy_crisis,WTI,VIX,available by return-start date,pearson,251,2022-01-03,2022-12-30,0.180023037752
+energy_crisis,WTI,VIX,available by return-start date,spearman,251,2022-01-03,2022-12-30,0.11752581779
+full,WTI,VIX,same date descriptive,pearson,6336,2000-01-04,2026-10-26,0.328920713215
+full,WTI,VIX,same date descriptive,spearman,6336,2000-01-04,2026-10-26,0.194826193848
+training,WTI,VIX,same date descriptive,pearson,3633,2000-01-04,2015-12-31,0.288318814425
+training,WTI,VIX,same date descriptive,spearman,3633,2000-01-04,2015-12-31,0.172220509068
+validation,WTI,VIX,same date descriptive,pearson,1000,2016-01-04,2019-12-31,0.263089289249
+validation,WTI,VIX,same date descriptive,spearman,1000,2016-01-04,2019-12-31,0.187205240482
+later,WTI,VIX,same date descriptive,pearson,1703,2020-01-02,2026-10-26,0.452700179037
+later,WTI,VIX,same date descriptive,spearman,1703,2020-01-02,2026-10-26,0.224067033078
+financial_crisis,WTI,VIX,same date descriptive,pearson,503,2008-01-02,2009-12-31,0.454733934847
+financial_crisis,WTI,VIX,same date descriptive,spearman,503,2008-01-02,2009-12-31,0.377902598697
+covid,WTI,VIX,same date descriptive,pearson,250,2020-01-02,2020-12-31,0.559184564149
+covid,WTI,VIX,same date descriptive,spearman,250,2020-01-02,2020-12-31,0.528705970946
+energy_crisis,WTI,VIX,same date descriptive,pearson,251,2022-01-03,2022-12-30,0.143472283672
+energy_crisis,WTI,VIX,same date descriptive,spearman,251,2022-01-03,2022-12-30,0.0796748380858
+full,WTI,OVX,available by return-start date,pearson,4826,2007-05-14,2026-10-26,0.542896135344
+full,WTI,OVX,available by return-start date,spearman,4826,2007-05-14,2026-10-26,0.350112913972
+training,WTI,OVX,available by return-start date,pearson,2122,2007-05-14,2015-12-31,0.494259341301
+training,WTI,OVX,available by return-start date,spearman,2122,2007-05-14,2015-12-31,0.377020054396
+validation,WTI,OVX,available by return-start date,pearson,1001,2016-01-04,2019-12-31,0.389619744004
+validation,WTI,OVX,available by return-start date,spearman,1001,2016-01-04,2019-12-31,0.275667928095
+later,WTI,OVX,available by return-start date,pearson,1703,2020-01-02,2026-10-26,0.582652195671
+later,WTI,OVX,available by return-start date,spearman,1703,2020-01-02,2026-10-26,0.316884172444
+financial_crisis,WTI,OVX,available by return-start date,pearson,503,2008-01-02,2009-12-31,0.478879452483
+financial_crisis,WTI,OVX,available by return-start date,spearman,503,2008-01-02,2009-12-31,0.350546027505
+covid,WTI,OVX,available by return-start date,pearson,250,2020-01-02,2020-12-31,0.64072874986
+covid,WTI,OVX,available by return-start date,spearman,250,2020-01-02,2020-12-31,0.518946984617
+energy_crisis,WTI,OVX,available by return-start date,pearson,251,2022-01-03,2022-12-30,0.374293757174
+energy_crisis,WTI,OVX,available by return-start date,spearman,251,2022-01-03,2022-12-30,0.258536192977
+full,WTI,OVX,same date descriptive,pearson,4825,2007-05-10,2026-10-26,0.586913968145
+full,WTI,OVX,same date descriptive,spearman,4825,2007-05-10,2026-10-26,0.388081252845
+training,WTI,OVX,same date descriptive,pearson,2122,2007-05-10,2015-12-31,0.52565173582
+training,WTI,OVX,same date descriptive,spearman,2122,2007-05-10,2015-12-31,0.410640679949
+validation,WTI,OVX,same date descriptive,pearson,1000,2016-01-04,2019-12-31,0.450697799852
+validation,WTI,OVX,same date descriptive,spearman,1000,2016-01-04,2019-12-31,0.318105970351
+later,WTI,OVX,same date descriptive,pearson,1703,2020-01-02,2026-10-26,0.637715579016
+later,WTI,OVX,same date descriptive,spearman,1703,2020-01-02,2026-10-26,0.371415523992
+financial_crisis,WTI,OVX,same date descriptive,pearson,503,2008-01-02,2009-12-31,0.506817331502
+financial_crisis,WTI,OVX,same date descriptive,spearman,503,2008-01-02,2009-12-31,0.389626331259
+covid,WTI,OVX,same date descriptive,pearson,250,2020-01-02,2020-12-31,0.715503247967
+covid,WTI,OVX,same date descriptive,spearman,250,2020-01-02,2020-12-31,0.588548959793
+energy_crisis,WTI,OVX,same date descriptive,pearson,251,2022-01-03,2022-12-30,0.431193381455
+energy_crisis,WTI,OVX,same date descriptive,spearman,251,2022-01-03,2022-12-30,0.304158800468
+full,WTI,Broad dollar change,available by return-start date,pearson,5136,2006-01-09,2026-10-26,0.0242033175939
+full,WTI,Broad dollar change,available by return-start date,spearman,5136,2006-01-09,2026-10-26,0.0192510164545
+training,WTI,Broad dollar change,available by return-start date,pearson,2432,2006-01-09,2015-12-31,0.032968644701
+training,WTI,Broad dollar change,available by return-start date,spearman,2432,2006-01-09,2015-12-31,0.0434868032897
+validation,WTI,Broad dollar change,available by return-start date,pearson,1001,2016-01-04,2019-12-31,-0.0271867497988
+validation,WTI,Broad dollar change,available by return-start date,spearman,1001,2016-01-04,2019-12-31,-0.0473958591309
+later,WTI,Broad dollar change,available by return-start date,pearson,1703,2020-01-02,2026-10-26,0.034181831734
+later,WTI,Broad dollar change,available by return-start date,spearman,1703,2020-01-02,2026-10-26,0.0280304750264
+financial_crisis,WTI,Broad dollar change,available by return-start date,pearson,503,2008-01-02,2009-12-31,0.043085852508
+financial_crisis,WTI,Broad dollar change,available by return-start date,spearman,503,2008-01-02,2009-12-31,0.0729614278215
+covid,WTI,Broad dollar change,available by return-start date,pearson,250,2020-01-02,2020-12-31,0.0272289012072
+covid,WTI,Broad dollar change,available by return-start date,spearman,250,2020-01-02,2020-12-31,0.0127732307062
+energy_crisis,WTI,Broad dollar change,available by return-start date,pearson,251,2022-01-03,2022-12-30,-0.00828763939593
+energy_crisis,WTI,Broad dollar change,available by return-start date,spearman,251,2022-01-03,2022-12-30,-0.0520851514634
+full,WTI,Broad dollar change,same date descriptive,pearson,5080,2006-01-03,2026-10-26,0.00925488266581
+full,WTI,Broad dollar change,same date descriptive,spearman,5080,2006-01-03,2026-10-26,0.0291287676928
+training,WTI,Broad dollar change,same date descriptive,pearson,2403,2006-01-03,2015-12-31,0.0394489552435
+training,WTI,Broad dollar change,same date descriptive,spearman,2403,2006-01-03,2015-12-31,0.0483202362703
+validation,WTI,Broad dollar change,same date descriptive,pearson,984,2016-01-04,2019-12-31,-0.00588503520519
+validation,WTI,Broad dollar change,same date descriptive,spearman,984,2016-01-04,2019-12-31,0.0225413863355
+later,WTI,Broad dollar change,same date descriptive,pearson,1693,2020-01-02,2026-10-26,-0.00895731114964
+later,WTI,Broad dollar change,same date descriptive,spearman,1693,2020-01-02,2026-10-26,0.00940338671974
+financial_crisis,WTI,Broad dollar change,same date descriptive,pearson,499,2008-01-02,2009-12-31,0.00951829374919
+financial_crisis,WTI,Broad dollar change,same date descriptive,spearman,499,2008-01-02,2009-12-31,0.0141296582688
+covid,WTI,Broad dollar change,same date descriptive,pearson,247,2020-01-02,2020-12-31,-0.0034349348277
+covid,WTI,Broad dollar change,same date descriptive,spearman,247,2020-01-02,2020-12-31,-0.0186291506171
+energy_crisis,WTI,Broad dollar change,same date descriptive,pearson,249,2022-01-03,2022-12-30,-0.0191723751643
+energy_crisis,WTI,Broad dollar change,same date descriptive,spearman,249,2022-01-03,2022-12-30,-0.0167357333227
+full,WTI,Legacy dollar change,available by return-start date,pearson,4647,2000-01-05,2020-01-10,0.00880245177792
+full,WTI,Legacy dollar change,available by return-start date,spearman,4647,2000-01-05,2020-01-10,0.00929727989776
+training,WTI,Legacy dollar change,available by return-start date,pearson,3639,2000-01-05,2015-12-31,0.0181603626407
+training,WTI,Legacy dollar change,available by return-start date,spearman,3639,2000-01-05,2015-12-31,0.0238638120813
+validation,WTI,Legacy dollar change,available by return-start date,pearson,1001,2016-01-04,2019-12-31,-0.0271717594492
+validation,WTI,Legacy dollar change,available by return-start date,spearman,1001,2016-01-04,2019-12-31,-0.0463178003737
+later,WTI,Legacy dollar change,available by return-start date,pearson,7,2020-01-02,2020-01-10,0.345989265562
+later,WTI,Legacy dollar change,available by return-start date,spearman,7,2020-01-02,2020-01-10,0.612372435696
+financial_crisis,WTI,Legacy dollar change,available by return-start date,pearson,503,2008-01-02,2009-12-31,0.0435694953921
+financial_crisis,WTI,Legacy dollar change,available by return-start date,spearman,503,2008-01-02,2009-12-31,0.0768921325141
+covid,WTI,Legacy dollar change,available by return-start date,pearson,7,2020-01-02,2020-01-10,0.345989265562
+covid,WTI,Legacy dollar change,available by return-start date,spearman,7,2020-01-02,2020-01-10,0.612372435696
+energy_crisis,WTI,Legacy dollar change,available by return-start date,pearson,0,,,
+energy_crisis,WTI,Legacy dollar change,available by return-start date,spearman,0,,,
+full,WTI,Legacy dollar change,same date descriptive,pearson,4591,2000-01-04,2019-12-31,0.0261777486888
+full,WTI,Legacy dollar change,same date descriptive,spearman,4591,2000-01-04,2019-12-31,0.0351870203922
+training,WTI,Legacy dollar change,same date descriptive,pearson,3606,2000-01-04,2015-12-31,0.0333917732743
+training,WTI,Legacy dollar change,same date descriptive,spearman,3606,2000-01-04,2015-12-31,0.037507779723
+validation,WTI,Legacy dollar change,same date descriptive,pearson,985,2016-01-04,2019-12-31,-0.00173463715938
+validation,WTI,Legacy dollar change,same date descriptive,spearman,985,2016-01-04,2019-12-31,0.0271472552884
+later,WTI,Legacy dollar change,same date descriptive,pearson,0,,,
+later,WTI,Legacy dollar change,same date descriptive,spearman,0,,,
+financial_crisis,WTI,Legacy dollar change,same date descriptive,pearson,499,2008-01-02,2009-12-31,0.00715504283035
+financial_crisis,WTI,Legacy dollar change,same date descriptive,spearman,499,2008-01-02,2009-12-31,0.0133912184306
+covid,WTI,Legacy dollar change,same date descriptive,pearson,0,,,
+covid,WTI,Legacy dollar change,same date descriptive,spearman,0,,,
+energy_crisis,WTI,Legacy dollar change,same date descriptive,pearson,0,,,
+energy_crisis,WTI,Legacy dollar change,same date descriptive,spearman,0,,,
+full,WTI,WTI term spread,available by return-start date,pearson,5640,2000-01-05,2024-04-05,0.257215075367
+full,WTI,WTI term spread,available by return-start date,spearman,5640,2000-01-05,2024-04-05,0.0539560049873
+training,WTI,WTI term spread,available by return-start date,pearson,3573,2000-01-05,2015-12-31,0.104208174767
+training,WTI,WTI term spread,available by return-start date,spearman,3573,2000-01-05,2015-12-31,0.0556464938806
+validation,WTI,WTI term spread,available by return-start date,pearson,1001,2016-01-04,2019-12-31,0.241125335386
+validation,WTI,WTI term spread,available by return-start date,spearman,1001,2016-01-04,2019-12-31,0.18684621153
+later,WTI,WTI term spread,available by return-start date,pearson,1066,2020-01-02,2024-04-05,0.4445103331
+later,WTI,WTI term spread,available by return-start date,spearman,1066,2020-01-02,2024-04-05,0.0620227504449
+financial_crisis,WTI,WTI term spread,available by return-start date,pearson,503,2008-01-02,2009-12-31,0.248693052445
+financial_crisis,WTI,WTI term spread,available by return-start date,spearman,503,2008-01-02,2009-12-31,0.175179929632
+covid,WTI,WTI term spread,available by return-start date,pearson,250,2020-01-02,2020-12-31,0.521008072004
+covid,WTI,WTI term spread,available by return-start date,spearman,250,2020-01-02,2020-12-31,0.414535431003
+energy_crisis,WTI,WTI term spread,available by return-start date,pearson,251,2022-01-03,2022-12-30,-0.217296151973
+energy_crisis,WTI,WTI term spread,available by return-start date,spearman,251,2022-01-03,2022-12-30,-0.132783594075

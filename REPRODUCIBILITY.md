@@ -85,3 +85,16 @@ python code/stage17/verify_data.py --rebuild --authorized ../master_thesis_autho
 ```
 
 Keep the raw snapshots and `data/stage17/raw/manifest.json` together for an exact replay. The collector reuses verified snapshots and can retry unavailable downloads with `--retry-unavailable`. Live downloads can contain revisions, and provider access can change. Coverage and remaining acquisition gaps are listed in the [Stage 17 report](results/stage17/REPORT.md).
+
+## Stage 18 correlations and figures
+
+Prepare the pinned Stage 17 inputs first. The Stage 18 scripts use the existing environment, the Stage 12 connectedness code and the saved Stage 5/6, 15 and 16 paths. Earlier outputs are read in place. Daily aligned inputs and plot sources that expose controlled observations stay in the ignored `data/stage18/` directory.
+
+```powershell
+python code/stage18/analyze.py
+python code/stage18/spillovers.py
+python code/stage18/plot.py
+python code/stage18/verify.py
+```
+
+The [Stage 18 report](results/stage18/REPORT.md) includes the matching rules, timing assumptions and date limits. The [figure index](results/stage18/figure_index.csv) records the source tables and file checksums.

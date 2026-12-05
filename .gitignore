@@ -46,3 +46,6 @@ data/stage13/OPECshocks_shared_Jun25.xlsx
 # Stage 17 local source snapshots and panels can include controlled data.
 /data/stage17/
 /results/stage17/source_failures_local.csv
+
+# Stage 18 local aligned inputs and figures that expose controlled observations.
+/data/stage18/

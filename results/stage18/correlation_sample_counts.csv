@@ -1,0 +1,1513 @@
+panel,period,alignment,transform,left,right,method,n,start,end
+market,full,native_same_end,signed,Brent,Brent,pearson,6495,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,Brent,Brent,pearson,6495,2000-01-04,2026-10-26
+market,full,all_exact_interval,signed,Brent,Brent,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Brent,WTI,pearson,6052,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,Brent,WTI,pearson,5571,2000-01-04,2026-10-26
+market,full,all_exact_interval,signed,Brent,WTI,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Brent,Henry Hub,pearson,5267,2000-01-10,2026-10-26
+market,full,pair_exact_interval,signed,Brent,Henry Hub,pearson,4854,2000-02-28,2026-10-26
+market,full,all_exact_interval,signed,Brent,Henry Hub,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Brent,Heating oil,pearson,6010,2000-01-05,2026-10-26
+market,full,pair_exact_interval,signed,Brent,Heating oil,pearson,5526,2000-01-06,2026-10-26
+market,full,all_exact_interval,signed,Brent,Heating oil,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Brent,XLE,pearson,6380,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,Brent,XLE,pearson,6035,2000-01-05,2026-10-26
+market,full,all_exact_interval,signed,Brent,XLE,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Brent,SPY,pearson,5616,2003-12-02,2026-10-26
+market,full,pair_exact_interval,signed,Brent,SPY,pearson,5421,2003-12-02,2026-10-26
+market,full,all_exact_interval,signed,Brent,SPY,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,WTI,WTI,pearson,6344,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,WTI,WTI,pearson,6344,2000-01-04,2026-10-26
+market,full,all_exact_interval,signed,WTI,WTI,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,WTI,Henry Hub,pearson,5258,2000-01-10,2026-10-26
+market,full,pair_exact_interval,signed,WTI,Henry Hub,pearson,4924,2000-02-28,2026-10-26
+market,full,all_exact_interval,signed,WTI,Henry Hub,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,WTI,Heating oil,pearson,6011,2000-01-05,2026-10-26
+market,full,pair_exact_interval,signed,WTI,Heating oil,pearson,5635,2000-01-06,2026-10-26
+market,full,all_exact_interval,signed,WTI,Heating oil,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,WTI,XLE,pearson,6336,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,WTI,XLE,pearson,6042,2000-01-05,2026-10-26
+market,full,all_exact_interval,signed,WTI,XLE,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,WTI,SPY,pearson,5539,2003-12-03,2026-10-26
+market,full,pair_exact_interval,signed,WTI,SPY,pearson,5372,2003-12-04,2026-10-26
+market,full,all_exact_interval,signed,WTI,SPY,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Henry Hub,Henry Hub,pearson,5387,2000-01-10,2026-10-26
+market,full,pair_exact_interval,signed,Henry Hub,Henry Hub,pearson,5387,2000-01-10,2026-10-26
+market,full,all_exact_interval,signed,Henry Hub,Henry Hub,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Henry Hub,Heating oil,pearson,5258,2000-01-13,2026-10-26
+market,full,pair_exact_interval,signed,Henry Hub,Heating oil,pearson,4953,2000-02-25,2026-10-26
+market,full,all_exact_interval,signed,Henry Hub,Heating oil,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Henry Hub,XLE,pearson,5370,2000-01-10,2026-10-26
+market,full,pair_exact_interval,signed,Henry Hub,XLE,pearson,5006,2000-01-14,2026-10-26
+market,full,all_exact_interval,signed,Henry Hub,XLE,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Henry Hub,SPY,pearson,5076,2003-12-04,2026-10-26
+market,full,pair_exact_interval,signed,Henry Hub,SPY,pearson,4885,2003-12-05,2026-10-26
+market,full,all_exact_interval,signed,Henry Hub,SPY,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Heating oil,Heating oil,pearson,6260,2000-01-05,2026-10-26
+market,full,pair_exact_interval,signed,Heating oil,Heating oil,pearson,6260,2000-01-05,2026-10-26
+market,full,all_exact_interval,signed,Heating oil,Heating oil,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Heating oil,XLE,pearson,6254,2000-01-05,2026-10-26
+market,full,pair_exact_interval,signed,Heating oil,XLE,pearson,5969,2000-01-06,2026-10-26
+market,full,all_exact_interval,signed,Heating oil,XLE,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Heating oil,SPY,pearson,5530,2003-12-02,2026-10-26
+market,full,pair_exact_interval,signed,Heating oil,SPY,pearson,5378,2003-12-03,2026-10-26
+market,full,all_exact_interval,signed,Heating oil,SPY,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,XLE,XLE,pearson,6669,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,XLE,XLE,pearson,6669,2000-01-04,2026-10-26
+market,full,all_exact_interval,signed,XLE,XLE,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,XLE,SPY,pearson,5730,2003-12-02,2026-10-26
+market,full,pair_exact_interval,signed,XLE,SPY,pearson,5728,2003-12-02,2026-10-26
+market,full,all_exact_interval,signed,XLE,SPY,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,SPY,SPY,pearson,5732,2003-12-02,2026-10-26
+market,full,pair_exact_interval,signed,SPY,SPY,pearson,5732,2003-12-02,2026-10-26
+market,full,all_exact_interval,signed,SPY,SPY,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,WTI,Brent,pearson,6052,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,WTI,Brent,pearson,5571,2000-01-04,2026-10-26
+market,full,all_exact_interval,signed,WTI,Brent,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Henry Hub,Brent,pearson,5267,2000-01-10,2026-10-26
+market,full,pair_exact_interval,signed,Henry Hub,Brent,pearson,4854,2000-02-28,2026-10-26
+market,full,all_exact_interval,signed,Henry Hub,Brent,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Heating oil,Brent,pearson,6010,2000-01-05,2026-10-26
+market,full,pair_exact_interval,signed,Heating oil,Brent,pearson,5526,2000-01-06,2026-10-26
+market,full,all_exact_interval,signed,Heating oil,Brent,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,XLE,Brent,pearson,6380,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,XLE,Brent,pearson,6035,2000-01-05,2026-10-26
+market,full,all_exact_interval,signed,XLE,Brent,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,SPY,Brent,pearson,5616,2003-12-02,2026-10-26
+market,full,pair_exact_interval,signed,SPY,Brent,pearson,5421,2003-12-02,2026-10-26
+market,full,all_exact_interval,signed,SPY,Brent,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Henry Hub,WTI,pearson,5258,2000-01-10,2026-10-26
+market,full,pair_exact_interval,signed,Henry Hub,WTI,pearson,4924,2000-02-28,2026-10-26
+market,full,all_exact_interval,signed,Henry Hub,WTI,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Heating oil,WTI,pearson,6011,2000-01-05,2026-10-26
+market,full,pair_exact_interval,signed,Heating oil,WTI,pearson,5635,2000-01-06,2026-10-26
+market,full,all_exact_interval,signed,Heating oil,WTI,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,XLE,WTI,pearson,6336,2000-01-04,2026-10-26
+market,full,pair_exact_interval,signed,XLE,WTI,pearson,6042,2000-01-05,2026-10-26
+market,full,all_exact_interval,signed,XLE,WTI,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,SPY,WTI,pearson,5539,2003-12-03,2026-10-26
+market,full,pair_exact_interval,signed,SPY,WTI,pearson,5372,2003-12-04,2026-10-26
+market,full,all_exact_interval,signed,SPY,WTI,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,Heating oil,Henry Hub,pearson,5258,2000-01-13,2026-10-26
+market,full,pair_exact_interval,signed,Heating oil,Henry Hub,pearson,4953,2000-02-25,2026-10-26
+market,full,all_exact_interval,signed,Heating oil,Henry Hub,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,XLE,Henry Hub,pearson,5370,2000-01-10,2026-10-26
+market,full,pair_exact_interval,signed,XLE,Henry Hub,pearson,5006,2000-01-14,2026-10-26
+market,full,all_exact_interval,signed,XLE,Henry Hub,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,SPY,Henry Hub,pearson,5076,2003-12-04,2026-10-26
+market,full,pair_exact_interval,signed,SPY,Henry Hub,pearson,4885,2003-12-05,2026-10-26
+market,full,all_exact_interval,signed,SPY,Henry Hub,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,XLE,Heating oil,pearson,6254,2000-01-05,2026-10-26
+market,full,pair_exact_interval,signed,XLE,Heating oil,pearson,5969,2000-01-06,2026-10-26
+market,full,all_exact_interval,signed,XLE,Heating oil,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,SPY,Heating oil,pearson,5530,2003-12-02,2026-10-26
+market,full,pair_exact_interval,signed,SPY,Heating oil,pearson,5378,2003-12-03,2026-10-26
+market,full,all_exact_interval,signed,SPY,Heating oil,pearson,4649,2004-09-14,2026-10-26
+market,full,native_same_end,signed,SPY,XLE,pearson,5730,2003-12-02,2026-10-26
+market,full,pair_exact_interval,signed,SPY,XLE,pearson,5728,2003-12-02,2026-10-26
+market,full,all_exact_interval,signed,SPY,XLE,pearson,4649,2004-09-14,2026-10-26
+risk,full,native_same_end,signed,Brent |r|,Brent |r|,pearson,6495,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,Brent |r|,Brent |r|,pearson,6495,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,Brent |r|,Brent |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,Brent |r|,WTI |r|,pearson,6052,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,Brent |r|,WTI |r|,pearson,5571,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,Brent |r|,WTI |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,Brent |r|,XLE |r|,pearson,6380,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,Brent |r|,XLE |r|,pearson,6035,2000-01-05,2026-10-26
+risk,full,all_exact_interval,signed,Brent |r|,XLE |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,Brent |r|,GPR,pearson,6495,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,Brent |r|,GPR,pearson,6495,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,Brent |r|,GPR,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,Brent |r|,VIX,pearson,6410,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,Brent |r|,VIX,pearson,6410,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,Brent |r|,VIX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,Brent |r|,OVX,pearson,4851,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,Brent |r|,OVX,pearson,4851,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,Brent |r|,OVX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,WTI |r|,WTI |r|,pearson,6344,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,WTI |r|,WTI |r|,pearson,6344,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,WTI |r|,WTI |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,WTI |r|,XLE |r|,pearson,6336,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,WTI |r|,XLE |r|,pearson,6042,2000-01-05,2026-10-26
+risk,full,all_exact_interval,signed,WTI |r|,XLE |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,WTI |r|,GPR,pearson,6344,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,WTI |r|,GPR,pearson,6344,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,WTI |r|,GPR,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,WTI |r|,VIX,pearson,6336,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,WTI |r|,VIX,pearson,6336,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,WTI |r|,VIX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,WTI |r|,OVX,pearson,4825,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,WTI |r|,OVX,pearson,4825,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,WTI |r|,OVX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,XLE |r|,XLE |r|,pearson,6669,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,XLE |r|,XLE |r|,pearson,6669,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,XLE |r|,XLE |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,XLE |r|,GPR,pearson,6669,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,XLE |r|,GPR,pearson,6669,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,XLE |r|,GPR,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,XLE |r|,VIX,pearson,6669,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,XLE |r|,VIX,pearson,6669,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,XLE |r|,VIX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,XLE |r|,OVX,pearson,4893,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,XLE |r|,OVX,pearson,4893,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,XLE |r|,OVX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,GPR,GPR,pearson,6787,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,GPR,GPR,pearson,6787,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,GPR,GPR,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,GPR,VIX,pearson,6699,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,GPR,VIX,pearson,6699,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,GPR,VIX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,GPR,OVX,pearson,4894,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,GPR,OVX,pearson,4894,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,GPR,OVX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,VIX,VIX,pearson,6699,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,VIX,VIX,pearson,6699,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,VIX,VIX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,VIX,OVX,pearson,4893,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,VIX,OVX,pearson,4893,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,VIX,OVX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,OVX,OVX,pearson,4894,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,OVX,OVX,pearson,4894,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,OVX,OVX,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,WTI |r|,Brent |r|,pearson,6052,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,WTI |r|,Brent |r|,pearson,5571,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,WTI |r|,Brent |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,XLE |r|,Brent |r|,pearson,6380,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,XLE |r|,Brent |r|,pearson,6035,2000-01-05,2026-10-26
+risk,full,all_exact_interval,signed,XLE |r|,Brent |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,GPR,Brent |r|,pearson,6495,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,GPR,Brent |r|,pearson,6495,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,GPR,Brent |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,VIX,Brent |r|,pearson,6410,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,VIX,Brent |r|,pearson,6410,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,VIX,Brent |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,OVX,Brent |r|,pearson,4851,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,OVX,Brent |r|,pearson,4851,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,OVX,Brent |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,XLE |r|,WTI |r|,pearson,6336,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,XLE |r|,WTI |r|,pearson,6042,2000-01-05,2026-10-26
+risk,full,all_exact_interval,signed,XLE |r|,WTI |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,GPR,WTI |r|,pearson,6344,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,GPR,WTI |r|,pearson,6344,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,GPR,WTI |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,VIX,WTI |r|,pearson,6336,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,VIX,WTI |r|,pearson,6336,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,VIX,WTI |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,OVX,WTI |r|,pearson,4825,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,OVX,WTI |r|,pearson,4825,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,OVX,WTI |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,GPR,XLE |r|,pearson,6669,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,GPR,XLE |r|,pearson,6669,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,GPR,XLE |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,VIX,XLE |r|,pearson,6669,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,VIX,XLE |r|,pearson,6669,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,VIX,XLE |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,OVX,XLE |r|,pearson,4893,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,OVX,XLE |r|,pearson,4893,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,OVX,XLE |r|,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,VIX,GPR,pearson,6699,2000-01-04,2026-10-26
+risk,full,pair_exact_interval,signed,VIX,GPR,pearson,6699,2000-01-04,2026-10-26
+risk,full,all_exact_interval,signed,VIX,GPR,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,OVX,GPR,pearson,4894,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,OVX,GPR,pearson,4894,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,OVX,GPR,pearson,4631,2007-05-10,2026-10-26
+risk,full,native_same_end,signed,OVX,VIX,pearson,4893,2007-05-10,2026-10-26
+risk,full,pair_exact_interval,signed,OVX,VIX,pearson,4893,2007-05-10,2026-10-26
+risk,full,all_exact_interval,signed,OVX,VIX,pearson,4631,2007-05-10,2026-10-26
+market,training,native_same_end,signed,Brent,Brent,pearson,3750,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,Brent,Brent,pearson,3750,2000-01-04,2015-12-31
+market,training,all_exact_interval,signed,Brent,Brent,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Brent,WTI,pearson,3383,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,Brent,WTI,pearson,3004,2000-01-04,2015-12-31
+market,training,all_exact_interval,signed,Brent,WTI,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Brent,Henry Hub,pearson,2585,2000-01-10,2015-12-31
+market,training,pair_exact_interval,signed,Brent,Henry Hub,pearson,2268,2000-02-28,2015-12-31
+market,training,all_exact_interval,signed,Brent,Henry Hub,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Brent,Heating oil,pearson,3341,2000-01-05,2015-12-31
+market,training,pair_exact_interval,signed,Brent,Heating oil,pearson,2960,2000-01-06,2015-12-31
+market,training,all_exact_interval,signed,Brent,Heating oil,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Brent,XLE,pearson,3698,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,Brent,XLE,pearson,3450,2000-01-05,2015-12-31
+market,training,all_exact_interval,signed,Brent,XLE,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Brent,SPY,pearson,2934,2003-12-02,2015-12-31
+market,training,pair_exact_interval,signed,Brent,SPY,pearson,2836,2003-12-02,2015-12-31
+market,training,all_exact_interval,signed,Brent,SPY,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,WTI,WTI,pearson,3640,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,WTI,WTI,pearson,3640,2000-01-04,2015-12-31
+market,training,all_exact_interval,signed,WTI,WTI,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,WTI,Henry Hub,pearson,2559,2000-01-10,2015-12-31
+market,training,pair_exact_interval,signed,WTI,Henry Hub,pearson,2251,2000-02-28,2015-12-31
+market,training,all_exact_interval,signed,WTI,Henry Hub,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,WTI,Heating oil,pearson,3310,2000-01-05,2015-12-31
+market,training,pair_exact_interval,signed,WTI,Heating oil,pearson,2938,2000-01-06,2015-12-31
+market,training,all_exact_interval,signed,WTI,Heating oil,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,WTI,XLE,pearson,3633,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,WTI,XLE,pearson,3354,2000-01-05,2015-12-31
+market,training,all_exact_interval,signed,WTI,XLE,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,WTI,SPY,pearson,2836,2003-12-03,2015-12-31
+market,training,pair_exact_interval,signed,WTI,SPY,pearson,2684,2003-12-04,2015-12-31
+market,training,all_exact_interval,signed,WTI,SPY,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Henry Hub,Henry Hub,pearson,2671,2000-01-10,2015-12-31
+market,training,pair_exact_interval,signed,Henry Hub,Henry Hub,pearson,2671,2000-01-10,2015-12-31
+market,training,all_exact_interval,signed,Henry Hub,Henry Hub,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Henry Hub,Heating oil,pearson,2558,2000-01-13,2015-12-31
+market,training,pair_exact_interval,signed,Henry Hub,Heating oil,pearson,2279,2000-02-25,2015-12-31
+market,training,all_exact_interval,signed,Henry Hub,Heating oil,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Henry Hub,XLE,pearson,2666,2000-01-10,2015-12-31
+market,training,pair_exact_interval,signed,Henry Hub,XLE,pearson,2336,2000-01-14,2015-12-31
+market,training,all_exact_interval,signed,Henry Hub,XLE,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Henry Hub,SPY,pearson,2372,2003-12-04,2015-12-31
+market,training,pair_exact_interval,signed,Henry Hub,SPY,pearson,2215,2003-12-05,2015-12-31
+market,training,all_exact_interval,signed,Henry Hub,SPY,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Heating oil,Heating oil,pearson,3556,2000-01-05,2015-12-31
+market,training,pair_exact_interval,signed,Heating oil,Heating oil,pearson,3556,2000-01-05,2015-12-31
+market,training,all_exact_interval,signed,Heating oil,Heating oil,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Heating oil,XLE,pearson,3551,2000-01-05,2015-12-31
+market,training,pair_exact_interval,signed,Heating oil,XLE,pearson,3283,2000-01-06,2015-12-31
+market,training,all_exact_interval,signed,Heating oil,XLE,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Heating oil,SPY,pearson,2827,2003-12-02,2015-12-31
+market,training,pair_exact_interval,signed,Heating oil,SPY,pearson,2692,2003-12-03,2015-12-31
+market,training,all_exact_interval,signed,Heating oil,SPY,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,XLE,XLE,pearson,3952,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,XLE,XLE,pearson,3952,2000-01-04,2015-12-31
+market,training,all_exact_interval,signed,XLE,XLE,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,XLE,SPY,pearson,3013,2003-12-02,2015-12-31
+market,training,pair_exact_interval,signed,XLE,SPY,pearson,3011,2003-12-02,2015-12-31
+market,training,all_exact_interval,signed,XLE,SPY,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,SPY,SPY,pearson,3015,2003-12-02,2015-12-31
+market,training,pair_exact_interval,signed,SPY,SPY,pearson,3015,2003-12-02,2015-12-31
+market,training,all_exact_interval,signed,SPY,SPY,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,WTI,Brent,pearson,3383,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,WTI,Brent,pearson,3004,2000-01-04,2015-12-31
+market,training,all_exact_interval,signed,WTI,Brent,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Henry Hub,Brent,pearson,2585,2000-01-10,2015-12-31
+market,training,pair_exact_interval,signed,Henry Hub,Brent,pearson,2268,2000-02-28,2015-12-31
+market,training,all_exact_interval,signed,Henry Hub,Brent,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Heating oil,Brent,pearson,3341,2000-01-05,2015-12-31
+market,training,pair_exact_interval,signed,Heating oil,Brent,pearson,2960,2000-01-06,2015-12-31
+market,training,all_exact_interval,signed,Heating oil,Brent,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,XLE,Brent,pearson,3698,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,XLE,Brent,pearson,3450,2000-01-05,2015-12-31
+market,training,all_exact_interval,signed,XLE,Brent,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,SPY,Brent,pearson,2934,2003-12-02,2015-12-31
+market,training,pair_exact_interval,signed,SPY,Brent,pearson,2836,2003-12-02,2015-12-31
+market,training,all_exact_interval,signed,SPY,Brent,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Henry Hub,WTI,pearson,2559,2000-01-10,2015-12-31
+market,training,pair_exact_interval,signed,Henry Hub,WTI,pearson,2251,2000-02-28,2015-12-31
+market,training,all_exact_interval,signed,Henry Hub,WTI,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Heating oil,WTI,pearson,3310,2000-01-05,2015-12-31
+market,training,pair_exact_interval,signed,Heating oil,WTI,pearson,2938,2000-01-06,2015-12-31
+market,training,all_exact_interval,signed,Heating oil,WTI,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,XLE,WTI,pearson,3633,2000-01-04,2015-12-31
+market,training,pair_exact_interval,signed,XLE,WTI,pearson,3354,2000-01-05,2015-12-31
+market,training,all_exact_interval,signed,XLE,WTI,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,SPY,WTI,pearson,2836,2003-12-03,2015-12-31
+market,training,pair_exact_interval,signed,SPY,WTI,pearson,2684,2003-12-04,2015-12-31
+market,training,all_exact_interval,signed,SPY,WTI,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,Heating oil,Henry Hub,pearson,2558,2000-01-13,2015-12-31
+market,training,pair_exact_interval,signed,Heating oil,Henry Hub,pearson,2279,2000-02-25,2015-12-31
+market,training,all_exact_interval,signed,Heating oil,Henry Hub,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,XLE,Henry Hub,pearson,2666,2000-01-10,2015-12-31
+market,training,pair_exact_interval,signed,XLE,Henry Hub,pearson,2336,2000-01-14,2015-12-31
+market,training,all_exact_interval,signed,XLE,Henry Hub,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,SPY,Henry Hub,pearson,2372,2003-12-04,2015-12-31
+market,training,pair_exact_interval,signed,SPY,Henry Hub,pearson,2215,2003-12-05,2015-12-31
+market,training,all_exact_interval,signed,SPY,Henry Hub,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,XLE,Heating oil,pearson,3551,2000-01-05,2015-12-31
+market,training,pair_exact_interval,signed,XLE,Heating oil,pearson,3283,2000-01-06,2015-12-31
+market,training,all_exact_interval,signed,XLE,Heating oil,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,SPY,Heating oil,pearson,2827,2003-12-02,2015-12-31
+market,training,pair_exact_interval,signed,SPY,Heating oil,pearson,2692,2003-12-03,2015-12-31
+market,training,all_exact_interval,signed,SPY,Heating oil,pearson,2101,2004-09-14,2015-12-31
+market,training,native_same_end,signed,SPY,XLE,pearson,3013,2003-12-02,2015-12-31
+market,training,pair_exact_interval,signed,SPY,XLE,pearson,3011,2003-12-02,2015-12-31
+market,training,all_exact_interval,signed,SPY,XLE,pearson,2101,2004-09-14,2015-12-31
+risk,training,native_same_end,signed,Brent |r|,Brent |r|,pearson,3750,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,Brent |r|,Brent |r|,pearson,3750,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,Brent |r|,Brent |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,Brent |r|,WTI |r|,pearson,3383,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,Brent |r|,WTI |r|,pearson,3004,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,Brent |r|,WTI |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,Brent |r|,XLE |r|,pearson,3698,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,Brent |r|,XLE |r|,pearson,3450,2000-01-05,2015-12-31
+risk,training,all_exact_interval,signed,Brent |r|,XLE |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,Brent |r|,GPR,pearson,3750,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,Brent |r|,GPR,pearson,3750,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,Brent |r|,GPR,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,Brent |r|,VIX,pearson,3699,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,Brent |r|,VIX,pearson,3699,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,Brent |r|,VIX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,Brent |r|,OVX,pearson,2168,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,Brent |r|,OVX,pearson,2168,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,Brent |r|,OVX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,WTI |r|,WTI |r|,pearson,3640,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,WTI |r|,WTI |r|,pearson,3640,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,WTI |r|,WTI |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,WTI |r|,XLE |r|,pearson,3633,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,WTI |r|,XLE |r|,pearson,3354,2000-01-05,2015-12-31
+risk,training,all_exact_interval,signed,WTI |r|,XLE |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,WTI |r|,GPR,pearson,3640,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,WTI |r|,GPR,pearson,3640,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,WTI |r|,GPR,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,WTI |r|,VIX,pearson,3633,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,WTI |r|,VIX,pearson,3633,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,WTI |r|,VIX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,WTI |r|,OVX,pearson,2122,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,WTI |r|,OVX,pearson,2122,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,WTI |r|,OVX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,XLE |r|,XLE |r|,pearson,3952,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,XLE |r|,XLE |r|,pearson,3952,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,XLE |r|,XLE |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,XLE |r|,GPR,pearson,3952,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,XLE |r|,GPR,pearson,3952,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,XLE |r|,GPR,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,XLE |r|,VIX,pearson,3952,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,XLE |r|,VIX,pearson,3952,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,XLE |r|,VIX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,XLE |r|,OVX,pearson,2176,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,XLE |r|,OVX,pearson,2176,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,XLE |r|,OVX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,GPR,GPR,pearson,4007,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,GPR,GPR,pearson,4007,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,GPR,GPR,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,GPR,VIX,pearson,3953,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,GPR,VIX,pearson,3953,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,GPR,VIX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,GPR,OVX,pearson,2176,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,GPR,OVX,pearson,2176,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,GPR,OVX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,VIX,VIX,pearson,3953,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,VIX,VIX,pearson,3953,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,VIX,VIX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,VIX,OVX,pearson,2176,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,VIX,OVX,pearson,2176,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,VIX,OVX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,OVX,OVX,pearson,2176,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,OVX,OVX,pearson,2176,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,OVX,OVX,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,WTI |r|,Brent |r|,pearson,3383,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,WTI |r|,Brent |r|,pearson,3004,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,WTI |r|,Brent |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,XLE |r|,Brent |r|,pearson,3698,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,XLE |r|,Brent |r|,pearson,3450,2000-01-05,2015-12-31
+risk,training,all_exact_interval,signed,XLE |r|,Brent |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,GPR,Brent |r|,pearson,3750,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,GPR,Brent |r|,pearson,3750,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,GPR,Brent |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,VIX,Brent |r|,pearson,3699,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,VIX,Brent |r|,pearson,3699,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,VIX,Brent |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,OVX,Brent |r|,pearson,2168,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,OVX,Brent |r|,pearson,2168,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,OVX,Brent |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,XLE |r|,WTI |r|,pearson,3633,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,XLE |r|,WTI |r|,pearson,3354,2000-01-05,2015-12-31
+risk,training,all_exact_interval,signed,XLE |r|,WTI |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,GPR,WTI |r|,pearson,3640,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,GPR,WTI |r|,pearson,3640,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,GPR,WTI |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,VIX,WTI |r|,pearson,3633,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,VIX,WTI |r|,pearson,3633,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,VIX,WTI |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,OVX,WTI |r|,pearson,2122,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,OVX,WTI |r|,pearson,2122,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,OVX,WTI |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,GPR,XLE |r|,pearson,3952,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,GPR,XLE |r|,pearson,3952,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,GPR,XLE |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,VIX,XLE |r|,pearson,3952,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,VIX,XLE |r|,pearson,3952,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,VIX,XLE |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,OVX,XLE |r|,pearson,2176,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,OVX,XLE |r|,pearson,2176,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,OVX,XLE |r|,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,VIX,GPR,pearson,3953,2000-01-04,2015-12-31
+risk,training,pair_exact_interval,signed,VIX,GPR,pearson,3953,2000-01-04,2015-12-31
+risk,training,all_exact_interval,signed,VIX,GPR,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,OVX,GPR,pearson,2176,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,OVX,GPR,pearson,2176,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,OVX,GPR,pearson,2067,2007-05-10,2015-12-31
+risk,training,native_same_end,signed,OVX,VIX,pearson,2176,2007-05-10,2015-12-31
+risk,training,pair_exact_interval,signed,OVX,VIX,pearson,2176,2007-05-10,2015-12-31
+risk,training,all_exact_interval,signed,OVX,VIX,pearson,2067,2007-05-10,2015-12-31
+market,validation,native_same_end,signed,Brent,Brent,pearson,1020,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Brent,Brent,pearson,1020,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Brent,Brent,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Brent,WTI,pearson,996,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Brent,WTI,pearson,970,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Brent,WTI,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Brent,Henry Hub,pearson,1006,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Brent,Henry Hub,pearson,983,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,Brent,Henry Hub,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Brent,Heating oil,pearson,995,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Brent,Heating oil,pearson,969,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Brent,Heating oil,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Brent,XLE,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Brent,XLE,pearson,972,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Brent,XLE,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Brent,SPY,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Brent,SPY,pearson,972,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Brent,SPY,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,WTI,WTI,pearson,1001,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,WTI,WTI,pearson,1001,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,WTI,WTI,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,WTI,Henry Hub,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,WTI,Henry Hub,pearson,982,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,WTI,Henry Hub,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,WTI,Heating oil,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,WTI,Heating oil,pearson,999,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,WTI,Heating oil,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,WTI,XLE,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,WTI,XLE,pearson,993,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,WTI,XLE,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,WTI,SPY,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,WTI,SPY,pearson,993,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,WTI,SPY,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Henry Hub,Henry Hub,pearson,1011,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Henry Hub,Henry Hub,pearson,1011,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Henry Hub,Henry Hub,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Henry Hub,Heating oil,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Henry Hub,Heating oil,pearson,980,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,Henry Hub,Heating oil,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Henry Hub,XLE,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Henry Hub,XLE,pearson,976,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,Henry Hub,XLE,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Henry Hub,SPY,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Henry Hub,SPY,pearson,976,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,Henry Hub,SPY,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Heating oil,Heating oil,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Heating oil,Heating oil,pearson,1000,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Heating oil,Heating oil,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Heating oil,XLE,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Heating oil,XLE,pearson,991,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Heating oil,XLE,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Heating oil,SPY,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Heating oil,SPY,pearson,991,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Heating oil,SPY,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,XLE,XLE,pearson,1004,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,XLE,XLE,pearson,1004,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,XLE,XLE,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,XLE,SPY,pearson,1004,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,XLE,SPY,pearson,1004,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,XLE,SPY,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,SPY,SPY,pearson,1004,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,SPY,SPY,pearson,1004,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,SPY,SPY,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,WTI,Brent,pearson,996,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,WTI,Brent,pearson,970,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,WTI,Brent,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Henry Hub,Brent,pearson,1006,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Henry Hub,Brent,pearson,983,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,Henry Hub,Brent,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Heating oil,Brent,pearson,995,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Heating oil,Brent,pearson,969,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Heating oil,Brent,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,XLE,Brent,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,XLE,Brent,pearson,972,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,XLE,Brent,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,SPY,Brent,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,SPY,Brent,pearson,972,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,SPY,Brent,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Henry Hub,WTI,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Henry Hub,WTI,pearson,982,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,Henry Hub,WTI,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Heating oil,WTI,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Heating oil,WTI,pearson,999,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,Heating oil,WTI,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,XLE,WTI,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,XLE,WTI,pearson,993,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,XLE,WTI,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,SPY,WTI,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,SPY,WTI,pearson,993,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,SPY,WTI,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,Heating oil,Henry Hub,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,Heating oil,Henry Hub,pearson,980,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,Heating oil,Henry Hub,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,XLE,Henry Hub,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,XLE,Henry Hub,pearson,976,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,XLE,Henry Hub,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,SPY,Henry Hub,pearson,1000,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,SPY,Henry Hub,pearson,976,2016-01-05,2019-12-31
+market,validation,all_exact_interval,signed,SPY,Henry Hub,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,XLE,Heating oil,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,XLE,Heating oil,pearson,991,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,XLE,Heating oil,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,SPY,Heating oil,pearson,999,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,SPY,Heating oil,pearson,991,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,SPY,Heating oil,pearson,958,2016-01-05,2019-12-31
+market,validation,native_same_end,signed,SPY,XLE,pearson,1004,2016-01-04,2019-12-31
+market,validation,pair_exact_interval,signed,SPY,XLE,pearson,1004,2016-01-04,2019-12-31
+market,validation,all_exact_interval,signed,SPY,XLE,pearson,958,2016-01-05,2019-12-31
+risk,validation,native_same_end,signed,Brent |r|,Brent |r|,pearson,1020,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,Brent |r|,Brent |r|,pearson,1020,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,Brent |r|,Brent |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,Brent |r|,WTI |r|,pearson,996,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,Brent |r|,WTI |r|,pearson,970,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,Brent |r|,WTI |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,Brent |r|,XLE |r|,pearson,999,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,Brent |r|,XLE |r|,pearson,972,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,Brent |r|,XLE |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,Brent |r|,GPR,pearson,1020,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,Brent |r|,GPR,pearson,1020,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,Brent |r|,GPR,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,Brent |r|,VIX,pearson,999,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,Brent |r|,VIX,pearson,999,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,Brent |r|,VIX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,Brent |r|,OVX,pearson,999,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,Brent |r|,OVX,pearson,999,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,Brent |r|,OVX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,WTI |r|,WTI |r|,pearson,1001,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,WTI |r|,WTI |r|,pearson,1001,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,WTI |r|,WTI |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,WTI |r|,XLE |r|,pearson,1000,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,WTI |r|,XLE |r|,pearson,993,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,WTI |r|,XLE |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,WTI |r|,GPR,pearson,1001,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,WTI |r|,GPR,pearson,1001,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,WTI |r|,GPR,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,WTI |r|,VIX,pearson,1000,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,WTI |r|,VIX,pearson,1000,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,WTI |r|,VIX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,WTI |r|,OVX,pearson,1000,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,WTI |r|,OVX,pearson,1000,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,WTI |r|,OVX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,XLE |r|,XLE |r|,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,XLE |r|,XLE |r|,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,XLE |r|,XLE |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,XLE |r|,GPR,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,XLE |r|,GPR,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,XLE |r|,GPR,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,XLE |r|,VIX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,XLE |r|,VIX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,XLE |r|,VIX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,XLE |r|,OVX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,XLE |r|,OVX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,XLE |r|,OVX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,GPR,GPR,pearson,1025,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,GPR,GPR,pearson,1025,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,GPR,GPR,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,GPR,VIX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,GPR,VIX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,GPR,VIX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,GPR,OVX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,GPR,OVX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,GPR,OVX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,VIX,VIX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,VIX,VIX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,VIX,VIX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,VIX,OVX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,VIX,OVX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,VIX,OVX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,OVX,OVX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,OVX,OVX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,OVX,OVX,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,WTI |r|,Brent |r|,pearson,996,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,WTI |r|,Brent |r|,pearson,970,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,WTI |r|,Brent |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,XLE |r|,Brent |r|,pearson,999,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,XLE |r|,Brent |r|,pearson,972,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,XLE |r|,Brent |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,GPR,Brent |r|,pearson,1020,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,GPR,Brent |r|,pearson,1020,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,GPR,Brent |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,VIX,Brent |r|,pearson,999,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,VIX,Brent |r|,pearson,999,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,VIX,Brent |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,OVX,Brent |r|,pearson,999,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,OVX,Brent |r|,pearson,999,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,OVX,Brent |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,XLE |r|,WTI |r|,pearson,1000,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,XLE |r|,WTI |r|,pearson,993,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,XLE |r|,WTI |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,GPR,WTI |r|,pearson,1001,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,GPR,WTI |r|,pearson,1001,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,GPR,WTI |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,VIX,WTI |r|,pearson,1000,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,VIX,WTI |r|,pearson,1000,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,VIX,WTI |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,OVX,WTI |r|,pearson,1000,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,OVX,WTI |r|,pearson,1000,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,OVX,WTI |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,GPR,XLE |r|,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,GPR,XLE |r|,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,GPR,XLE |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,VIX,XLE |r|,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,VIX,XLE |r|,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,VIX,XLE |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,OVX,XLE |r|,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,OVX,XLE |r|,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,OVX,XLE |r|,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,VIX,GPR,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,VIX,GPR,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,VIX,GPR,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,OVX,GPR,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,OVX,GPR,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,OVX,GPR,pearson,967,2016-01-04,2019-12-31
+risk,validation,native_same_end,signed,OVX,VIX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,pair_exact_interval,signed,OVX,VIX,pearson,1004,2016-01-04,2019-12-31
+risk,validation,all_exact_interval,signed,OVX,VIX,pearson,967,2016-01-04,2019-12-31
+market,later,native_same_end,signed,Brent,Brent,pearson,1725,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Brent,Brent,pearson,1725,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Brent,Brent,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Brent,WTI,pearson,1673,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Brent,WTI,pearson,1597,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Brent,WTI,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Brent,Henry Hub,pearson,1676,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Brent,Henry Hub,pearson,1603,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Brent,Henry Hub,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Brent,Heating oil,pearson,1674,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Brent,Heating oil,pearson,1597,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Brent,Heating oil,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Brent,XLE,pearson,1683,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Brent,XLE,pearson,1613,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Brent,XLE,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Brent,SPY,pearson,1683,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Brent,SPY,pearson,1613,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Brent,SPY,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,WTI,WTI,pearson,1703,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,WTI,WTI,pearson,1703,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,WTI,WTI,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,WTI,Henry Hub,pearson,1699,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,WTI,Henry Hub,pearson,1691,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,WTI,Henry Hub,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,WTI,Heating oil,pearson,1701,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,WTI,Heating oil,pearson,1698,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,WTI,Heating oil,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,WTI,XLE,pearson,1703,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,WTI,XLE,pearson,1695,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,WTI,XLE,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,WTI,SPY,pearson,1703,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,WTI,SPY,pearson,1695,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,WTI,SPY,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Henry Hub,Henry Hub,pearson,1705,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Henry Hub,Henry Hub,pearson,1705,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Henry Hub,Henry Hub,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Henry Hub,Heating oil,pearson,1701,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Henry Hub,Heating oil,pearson,1694,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Henry Hub,Heating oil,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Henry Hub,XLE,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Henry Hub,XLE,pearson,1694,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Henry Hub,XLE,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Henry Hub,SPY,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Henry Hub,SPY,pearson,1694,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Henry Hub,SPY,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Heating oil,Heating oil,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Heating oil,Heating oil,pearson,1704,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Heating oil,Heating oil,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Heating oil,XLE,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Heating oil,XLE,pearson,1695,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Heating oil,XLE,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Heating oil,SPY,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Heating oil,SPY,pearson,1695,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Heating oil,SPY,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,XLE,XLE,pearson,1713,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,XLE,XLE,pearson,1713,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,XLE,XLE,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,XLE,SPY,pearson,1713,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,XLE,SPY,pearson,1713,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,XLE,SPY,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,SPY,SPY,pearson,1713,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,SPY,SPY,pearson,1713,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,SPY,SPY,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,WTI,Brent,pearson,1673,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,WTI,Brent,pearson,1597,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,WTI,Brent,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Henry Hub,Brent,pearson,1676,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Henry Hub,Brent,pearson,1603,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Henry Hub,Brent,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Heating oil,Brent,pearson,1674,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Heating oil,Brent,pearson,1597,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Heating oil,Brent,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,XLE,Brent,pearson,1683,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,XLE,Brent,pearson,1613,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,XLE,Brent,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,SPY,Brent,pearson,1683,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,SPY,Brent,pearson,1613,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,SPY,Brent,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Henry Hub,WTI,pearson,1699,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Henry Hub,WTI,pearson,1691,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Henry Hub,WTI,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Heating oil,WTI,pearson,1701,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Heating oil,WTI,pearson,1698,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Heating oil,WTI,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,XLE,WTI,pearson,1703,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,XLE,WTI,pearson,1695,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,XLE,WTI,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,SPY,WTI,pearson,1703,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,SPY,WTI,pearson,1695,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,SPY,WTI,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,Heating oil,Henry Hub,pearson,1701,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,Heating oil,Henry Hub,pearson,1694,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,Heating oil,Henry Hub,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,XLE,Henry Hub,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,XLE,Henry Hub,pearson,1694,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,XLE,Henry Hub,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,SPY,Henry Hub,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,SPY,Henry Hub,pearson,1694,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,SPY,Henry Hub,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,XLE,Heating oil,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,XLE,Heating oil,pearson,1695,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,XLE,Heating oil,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,SPY,Heating oil,pearson,1704,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,SPY,Heating oil,pearson,1695,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,SPY,Heating oil,pearson,1590,2020-01-02,2026-10-26
+market,later,native_same_end,signed,SPY,XLE,pearson,1713,2020-01-02,2026-10-26
+market,later,pair_exact_interval,signed,SPY,XLE,pearson,1713,2020-01-02,2026-10-26
+market,later,all_exact_interval,signed,SPY,XLE,pearson,1590,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,Brent |r|,Brent |r|,pearson,1725,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,Brent |r|,Brent |r|,pearson,1725,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,Brent |r|,Brent |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,Brent |r|,WTI |r|,pearson,1673,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,Brent |r|,WTI |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,Brent |r|,WTI |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,Brent |r|,XLE |r|,pearson,1683,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,Brent |r|,XLE |r|,pearson,1613,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,Brent |r|,XLE |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,Brent |r|,GPR,pearson,1725,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,Brent |r|,GPR,pearson,1725,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,Brent |r|,GPR,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,Brent |r|,VIX,pearson,1712,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,Brent |r|,VIX,pearson,1712,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,Brent |r|,VIX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,Brent |r|,OVX,pearson,1684,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,Brent |r|,OVX,pearson,1684,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,Brent |r|,OVX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,WTI |r|,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,WTI |r|,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,WTI |r|,WTI |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,WTI |r|,XLE |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,WTI |r|,XLE |r|,pearson,1695,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,WTI |r|,XLE |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,WTI |r|,GPR,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,WTI |r|,GPR,pearson,1703,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,WTI |r|,GPR,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,WTI |r|,VIX,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,WTI |r|,VIX,pearson,1703,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,WTI |r|,VIX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,WTI |r|,OVX,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,WTI |r|,OVX,pearson,1703,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,WTI |r|,OVX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,XLE |r|,XLE |r|,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,XLE |r|,XLE |r|,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,XLE |r|,XLE |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,XLE |r|,GPR,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,XLE |r|,GPR,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,XLE |r|,GPR,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,XLE |r|,VIX,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,XLE |r|,VIX,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,XLE |r|,VIX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,XLE |r|,OVX,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,XLE |r|,OVX,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,XLE |r|,OVX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,GPR,GPR,pearson,1755,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,GPR,GPR,pearson,1755,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,GPR,GPR,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,GPR,VIX,pearson,1742,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,GPR,VIX,pearson,1742,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,GPR,VIX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,GPR,OVX,pearson,1714,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,GPR,OVX,pearson,1714,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,GPR,OVX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,VIX,VIX,pearson,1742,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,VIX,VIX,pearson,1742,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,VIX,VIX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,VIX,OVX,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,VIX,OVX,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,VIX,OVX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,OVX,OVX,pearson,1714,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,OVX,OVX,pearson,1714,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,OVX,OVX,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,WTI |r|,Brent |r|,pearson,1673,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,WTI |r|,Brent |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,WTI |r|,Brent |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,XLE |r|,Brent |r|,pearson,1683,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,XLE |r|,Brent |r|,pearson,1613,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,XLE |r|,Brent |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,GPR,Brent |r|,pearson,1725,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,GPR,Brent |r|,pearson,1725,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,GPR,Brent |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,VIX,Brent |r|,pearson,1712,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,VIX,Brent |r|,pearson,1712,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,VIX,Brent |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,OVX,Brent |r|,pearson,1684,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,OVX,Brent |r|,pearson,1684,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,OVX,Brent |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,XLE |r|,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,XLE |r|,WTI |r|,pearson,1695,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,XLE |r|,WTI |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,GPR,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,GPR,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,GPR,WTI |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,VIX,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,VIX,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,VIX,WTI |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,OVX,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,OVX,WTI |r|,pearson,1703,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,OVX,WTI |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,GPR,XLE |r|,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,GPR,XLE |r|,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,GPR,XLE |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,VIX,XLE |r|,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,VIX,XLE |r|,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,VIX,XLE |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,OVX,XLE |r|,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,OVX,XLE |r|,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,OVX,XLE |r|,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,VIX,GPR,pearson,1742,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,VIX,GPR,pearson,1742,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,VIX,GPR,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,OVX,GPR,pearson,1714,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,OVX,GPR,pearson,1714,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,OVX,GPR,pearson,1597,2020-01-02,2026-10-26
+risk,later,native_same_end,signed,OVX,VIX,pearson,1713,2020-01-02,2026-10-26
+risk,later,pair_exact_interval,signed,OVX,VIX,pearson,1713,2020-01-02,2026-10-26
+risk,later,all_exact_interval,signed,OVX,VIX,pearson,1597,2020-01-02,2026-10-26
+market,financial_crisis,native_same_end,signed,Brent,Brent,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Brent,Brent,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Brent,Brent,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Brent,WTI,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Brent,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Brent,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Brent,Henry Hub,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Brent,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Brent,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Brent,Heating oil,pearson,504,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Brent,Heating oil,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Brent,Heating oil,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Brent,XLE,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Brent,XLE,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Brent,XLE,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Brent,SPY,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Brent,SPY,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Brent,SPY,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,WTI,WTI,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,WTI,WTI,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,WTI,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,WTI,Henry Hub,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,WTI,Henry Hub,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,WTI,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,WTI,Heating oil,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,WTI,Heating oil,pearson,502,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,WTI,Heating oil,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,WTI,XLE,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,WTI,XLE,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,WTI,XLE,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,WTI,SPY,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,WTI,SPY,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,WTI,SPY,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Henry Hub,Henry Hub,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Henry Hub,Henry Hub,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Henry Hub,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Henry Hub,Heating oil,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Henry Hub,Heating oil,pearson,502,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Henry Hub,Heating oil,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Henry Hub,XLE,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Henry Hub,XLE,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Henry Hub,XLE,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Henry Hub,SPY,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Henry Hub,SPY,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Henry Hub,SPY,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Heating oil,Heating oil,pearson,504,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Heating oil,Heating oil,pearson,504,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Heating oil,Heating oil,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Heating oil,XLE,pearson,504,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Heating oil,XLE,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Heating oil,XLE,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Heating oil,SPY,pearson,504,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Heating oil,SPY,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Heating oil,SPY,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,XLE,XLE,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,XLE,XLE,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,XLE,XLE,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,XLE,SPY,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,XLE,SPY,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,XLE,SPY,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,SPY,SPY,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,SPY,SPY,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,SPY,SPY,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,WTI,Brent,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,WTI,Brent,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,WTI,Brent,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Henry Hub,Brent,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Henry Hub,Brent,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Henry Hub,Brent,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Heating oil,Brent,pearson,504,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Heating oil,Brent,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Heating oil,Brent,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,XLE,Brent,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,XLE,Brent,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,XLE,Brent,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,SPY,Brent,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,SPY,Brent,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,SPY,Brent,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Henry Hub,WTI,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Henry Hub,WTI,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Henry Hub,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Heating oil,WTI,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Heating oil,WTI,pearson,502,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Heating oil,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,XLE,WTI,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,XLE,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,XLE,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,SPY,WTI,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,SPY,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,SPY,WTI,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,Heating oil,Henry Hub,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,Heating oil,Henry Hub,pearson,502,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,Heating oil,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,XLE,Henry Hub,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,XLE,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,XLE,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,SPY,Henry Hub,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,SPY,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,SPY,Henry Hub,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,XLE,Heating oil,pearson,504,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,XLE,Heating oil,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,XLE,Heating oil,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,SPY,Heating oil,pearson,504,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,SPY,Heating oil,pearson,503,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,SPY,Heating oil,pearson,501,2008-01-02,2009-12-31
+market,financial_crisis,native_same_end,signed,SPY,XLE,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,pair_exact_interval,signed,SPY,XLE,pearson,505,2008-01-02,2009-12-31
+market,financial_crisis,all_exact_interval,signed,SPY,XLE,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,Brent |r|,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,Brent |r|,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,Brent |r|,Brent |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,Brent |r|,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,Brent |r|,WTI |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,Brent |r|,WTI |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,Brent |r|,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,Brent |r|,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,Brent |r|,XLE |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,Brent |r|,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,Brent |r|,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,Brent |r|,GPR,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,Brent |r|,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,Brent |r|,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,Brent |r|,VIX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,Brent |r|,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,Brent |r|,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,Brent |r|,OVX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,WTI |r|,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,WTI |r|,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,WTI |r|,WTI |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,WTI |r|,XLE |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,WTI |r|,XLE |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,WTI |r|,XLE |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,WTI |r|,GPR,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,WTI |r|,GPR,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,WTI |r|,GPR,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,WTI |r|,VIX,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,WTI |r|,VIX,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,WTI |r|,VIX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,WTI |r|,OVX,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,WTI |r|,OVX,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,WTI |r|,OVX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,XLE |r|,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,XLE |r|,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,XLE |r|,XLE |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,XLE |r|,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,XLE |r|,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,XLE |r|,GPR,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,XLE |r|,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,XLE |r|,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,XLE |r|,VIX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,XLE |r|,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,XLE |r|,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,XLE |r|,OVX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,GPR,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,GPR,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,GPR,GPR,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,GPR,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,GPR,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,GPR,VIX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,GPR,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,GPR,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,GPR,OVX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,VIX,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,VIX,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,VIX,VIX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,VIX,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,VIX,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,VIX,OVX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,OVX,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,OVX,OVX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,OVX,OVX,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,WTI |r|,Brent |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,WTI |r|,Brent |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,WTI |r|,Brent |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,XLE |r|,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,XLE |r|,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,XLE |r|,Brent |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,GPR,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,GPR,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,GPR,Brent |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,VIX,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,VIX,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,VIX,Brent |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,OVX,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,OVX,Brent |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,OVX,Brent |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,XLE |r|,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,XLE |r|,WTI |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,XLE |r|,WTI |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,GPR,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,GPR,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,GPR,WTI |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,VIX,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,VIX,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,VIX,WTI |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,OVX,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,OVX,WTI |r|,pearson,503,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,OVX,WTI |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,GPR,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,GPR,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,GPR,XLE |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,VIX,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,VIX,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,VIX,XLE |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,OVX,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,OVX,XLE |r|,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,OVX,XLE |r|,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,VIX,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,VIX,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,VIX,GPR,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,OVX,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,OVX,GPR,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,OVX,GPR,pearson,501,2008-01-02,2009-12-31
+risk,financial_crisis,native_same_end,signed,OVX,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,pair_exact_interval,signed,OVX,VIX,pearson,505,2008-01-02,2009-12-31
+risk,financial_crisis,all_exact_interval,signed,OVX,VIX,pearson,501,2008-01-02,2009-12-31
+market,covid,native_same_end,signed,Brent,Brent,pearson,255,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Brent,Brent,pearson,255,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Brent,Brent,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Brent,WTI,pearson,247,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Brent,WTI,pearson,239,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Brent,WTI,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Brent,Henry Hub,pearson,249,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Brent,Henry Hub,pearson,241,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Brent,Henry Hub,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Brent,Heating oil,pearson,249,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Brent,Heating oil,pearson,241,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Brent,Heating oil,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Brent,XLE,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Brent,XLE,pearson,242,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Brent,XLE,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Brent,SPY,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Brent,SPY,pearson,242,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Brent,SPY,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,WTI,WTI,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,WTI,WTI,pearson,250,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,WTI,WTI,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,WTI,Henry Hub,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,WTI,Henry Hub,pearson,250,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,WTI,Henry Hub,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,WTI,Heating oil,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,WTI,Heating oil,pearson,250,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,WTI,Heating oil,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,WTI,XLE,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,WTI,XLE,pearson,249,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,WTI,XLE,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,WTI,SPY,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,WTI,SPY,pearson,249,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,WTI,SPY,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Henry Hub,Henry Hub,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Henry Hub,Henry Hub,pearson,252,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Henry Hub,Henry Hub,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Henry Hub,Heating oil,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Henry Hub,Heating oil,pearson,252,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Henry Hub,Heating oil,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Henry Hub,XLE,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Henry Hub,XLE,pearson,251,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Henry Hub,XLE,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Henry Hub,SPY,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Henry Hub,SPY,pearson,251,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Henry Hub,SPY,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Heating oil,Heating oil,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Heating oil,Heating oil,pearson,252,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Heating oil,Heating oil,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Heating oil,XLE,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Heating oil,XLE,pearson,251,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Heating oil,XLE,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Heating oil,SPY,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Heating oil,SPY,pearson,251,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Heating oil,SPY,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,XLE,XLE,pearson,253,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,XLE,XLE,pearson,253,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,XLE,XLE,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,XLE,SPY,pearson,253,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,XLE,SPY,pearson,253,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,XLE,SPY,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,SPY,SPY,pearson,253,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,SPY,SPY,pearson,253,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,SPY,SPY,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,WTI,Brent,pearson,247,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,WTI,Brent,pearson,239,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,WTI,Brent,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Henry Hub,Brent,pearson,249,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Henry Hub,Brent,pearson,241,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Henry Hub,Brent,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Heating oil,Brent,pearson,249,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Heating oil,Brent,pearson,241,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Heating oil,Brent,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,XLE,Brent,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,XLE,Brent,pearson,242,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,XLE,Brent,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,SPY,Brent,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,SPY,Brent,pearson,242,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,SPY,Brent,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Henry Hub,WTI,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Henry Hub,WTI,pearson,250,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Henry Hub,WTI,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Heating oil,WTI,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Heating oil,WTI,pearson,250,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Heating oil,WTI,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,XLE,WTI,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,XLE,WTI,pearson,249,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,XLE,WTI,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,SPY,WTI,pearson,250,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,SPY,WTI,pearson,249,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,SPY,WTI,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,Heating oil,Henry Hub,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,Heating oil,Henry Hub,pearson,252,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,Heating oil,Henry Hub,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,XLE,Henry Hub,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,XLE,Henry Hub,pearson,251,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,XLE,Henry Hub,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,SPY,Henry Hub,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,SPY,Henry Hub,pearson,251,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,SPY,Henry Hub,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,XLE,Heating oil,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,XLE,Heating oil,pearson,251,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,XLE,Heating oil,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,SPY,Heating oil,pearson,252,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,SPY,Heating oil,pearson,251,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,SPY,Heating oil,pearson,239,2020-01-02,2020-12-31
+market,covid,native_same_end,signed,SPY,XLE,pearson,253,2020-01-02,2020-12-31
+market,covid,pair_exact_interval,signed,SPY,XLE,pearson,253,2020-01-02,2020-12-31
+market,covid,all_exact_interval,signed,SPY,XLE,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,Brent |r|,Brent |r|,pearson,255,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,Brent |r|,Brent |r|,pearson,255,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,Brent |r|,Brent |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,Brent |r|,WTI |r|,pearson,247,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,Brent |r|,WTI |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,Brent |r|,WTI |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,Brent |r|,XLE |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,Brent |r|,XLE |r|,pearson,242,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,Brent |r|,XLE |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,Brent |r|,GPR,pearson,255,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,Brent |r|,GPR,pearson,255,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,Brent |r|,GPR,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,Brent |r|,VIX,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,Brent |r|,VIX,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,Brent |r|,VIX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,Brent |r|,OVX,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,Brent |r|,OVX,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,Brent |r|,OVX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,WTI |r|,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,WTI |r|,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,WTI |r|,WTI |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,WTI |r|,XLE |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,WTI |r|,XLE |r|,pearson,249,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,WTI |r|,XLE |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,WTI |r|,GPR,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,WTI |r|,GPR,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,WTI |r|,GPR,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,WTI |r|,VIX,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,WTI |r|,VIX,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,WTI |r|,VIX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,WTI |r|,OVX,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,WTI |r|,OVX,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,WTI |r|,OVX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,XLE |r|,XLE |r|,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,XLE |r|,XLE |r|,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,XLE |r|,XLE |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,XLE |r|,GPR,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,XLE |r|,GPR,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,XLE |r|,GPR,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,XLE |r|,VIX,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,XLE |r|,VIX,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,XLE |r|,VIX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,XLE |r|,OVX,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,XLE |r|,OVX,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,XLE |r|,OVX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,GPR,GPR,pearson,258,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,GPR,GPR,pearson,258,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,GPR,GPR,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,GPR,VIX,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,GPR,VIX,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,GPR,VIX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,GPR,OVX,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,GPR,OVX,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,GPR,OVX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,VIX,VIX,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,VIX,VIX,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,VIX,VIX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,VIX,OVX,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,VIX,OVX,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,VIX,OVX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,OVX,OVX,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,OVX,OVX,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,OVX,OVX,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,WTI |r|,Brent |r|,pearson,247,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,WTI |r|,Brent |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,WTI |r|,Brent |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,XLE |r|,Brent |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,XLE |r|,Brent |r|,pearson,242,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,XLE |r|,Brent |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,GPR,Brent |r|,pearson,255,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,GPR,Brent |r|,pearson,255,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,GPR,Brent |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,VIX,Brent |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,VIX,Brent |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,VIX,Brent |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,OVX,Brent |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,OVX,Brent |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,OVX,Brent |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,XLE |r|,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,XLE |r|,WTI |r|,pearson,249,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,XLE |r|,WTI |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,GPR,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,GPR,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,GPR,WTI |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,VIX,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,VIX,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,VIX,WTI |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,OVX,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,OVX,WTI |r|,pearson,250,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,OVX,WTI |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,GPR,XLE |r|,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,GPR,XLE |r|,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,GPR,XLE |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,VIX,XLE |r|,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,VIX,XLE |r|,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,VIX,XLE |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,OVX,XLE |r|,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,OVX,XLE |r|,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,OVX,XLE |r|,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,VIX,GPR,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,VIX,GPR,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,VIX,GPR,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,OVX,GPR,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,OVX,GPR,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,OVX,GPR,pearson,239,2020-01-02,2020-12-31
+risk,covid,native_same_end,signed,OVX,VIX,pearson,253,2020-01-02,2020-12-31
+risk,covid,pair_exact_interval,signed,OVX,VIX,pearson,253,2020-01-02,2020-12-31
+risk,covid,all_exact_interval,signed,OVX,VIX,pearson,239,2020-01-02,2020-12-31
+market,energy_crisis,native_same_end,signed,Brent,Brent,pearson,252,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Brent,Brent,pearson,252,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Brent,Brent,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Brent,WTI,pearson,245,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Brent,WTI,pearson,232,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Brent,WTI,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Brent,Henry Hub,pearson,244,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Brent,Henry Hub,pearson,230,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Brent,Henry Hub,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Brent,Heating oil,pearson,243,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Brent,Heating oil,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Brent,Heating oil,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Brent,XLE,pearson,245,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Brent,XLE,pearson,232,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Brent,XLE,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Brent,SPY,pearson,245,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Brent,SPY,pearson,232,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Brent,SPY,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,WTI,WTI,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,WTI,WTI,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,WTI,WTI,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,WTI,Henry Hub,pearson,250,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,WTI,Henry Hub,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,WTI,Henry Hub,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,WTI,Heating oil,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,WTI,Heating oil,pearson,247,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,WTI,Heating oil,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,WTI,XLE,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,WTI,XLE,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,WTI,XLE,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,WTI,SPY,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,WTI,SPY,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,WTI,SPY,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Henry Hub,Henry Hub,pearson,250,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Henry Hub,Henry Hub,pearson,250,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Henry Hub,Henry Hub,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Henry Hub,Heating oil,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Henry Hub,Heating oil,pearson,248,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Henry Hub,Heating oil,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Henry Hub,XLE,pearson,250,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Henry Hub,XLE,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Henry Hub,XLE,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Henry Hub,SPY,pearson,250,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Henry Hub,SPY,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Henry Hub,SPY,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Heating oil,Heating oil,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Heating oil,Heating oil,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Heating oil,Heating oil,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Heating oil,XLE,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Heating oil,XLE,pearson,247,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Heating oil,XLE,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Heating oil,SPY,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Heating oil,SPY,pearson,247,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Heating oil,SPY,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,XLE,XLE,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,XLE,XLE,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,XLE,XLE,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,XLE,SPY,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,XLE,SPY,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,XLE,SPY,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,SPY,SPY,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,SPY,SPY,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,SPY,SPY,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,WTI,Brent,pearson,245,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,WTI,Brent,pearson,232,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,WTI,Brent,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Henry Hub,Brent,pearson,244,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Henry Hub,Brent,pearson,230,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Henry Hub,Brent,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Heating oil,Brent,pearson,243,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Heating oil,Brent,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Heating oil,Brent,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,XLE,Brent,pearson,245,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,XLE,Brent,pearson,232,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,XLE,Brent,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,SPY,Brent,pearson,245,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,SPY,Brent,pearson,232,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,SPY,Brent,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Henry Hub,WTI,pearson,250,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Henry Hub,WTI,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Henry Hub,WTI,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Heating oil,WTI,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Heating oil,WTI,pearson,247,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Heating oil,WTI,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,XLE,WTI,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,XLE,WTI,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,XLE,WTI,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,SPY,WTI,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,SPY,WTI,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,SPY,WTI,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,Heating oil,Henry Hub,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,Heating oil,Henry Hub,pearson,248,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,Heating oil,Henry Hub,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,XLE,Henry Hub,pearson,250,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,XLE,Henry Hub,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,XLE,Henry Hub,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,SPY,Henry Hub,pearson,250,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,SPY,Henry Hub,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,SPY,Henry Hub,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,XLE,Heating oil,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,XLE,Heating oil,pearson,247,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,XLE,Heating oil,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,SPY,Heating oil,pearson,249,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,SPY,Heating oil,pearson,247,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,SPY,Heating oil,pearson,228,2022-01-03,2022-12-30
+market,energy_crisis,native_same_end,signed,SPY,XLE,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,pair_exact_interval,signed,SPY,XLE,pearson,251,2022-01-03,2022-12-30
+market,energy_crisis,all_exact_interval,signed,SPY,XLE,pearson,228,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,Brent |r|,Brent |r|,pearson,252,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,Brent |r|,Brent |r|,pearson,252,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,Brent |r|,Brent |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,Brent |r|,WTI |r|,pearson,245,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,Brent |r|,WTI |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,Brent |r|,WTI |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,Brent |r|,XLE |r|,pearson,245,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,Brent |r|,XLE |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,Brent |r|,XLE |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,Brent |r|,GPR,pearson,252,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,Brent |r|,GPR,pearson,252,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,Brent |r|,GPR,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,Brent |r|,VIX,pearson,250,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,Brent |r|,VIX,pearson,250,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,Brent |r|,VIX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,Brent |r|,OVX,pearson,245,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,Brent |r|,OVX,pearson,245,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,Brent |r|,OVX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,WTI |r|,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,WTI |r|,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,WTI |r|,WTI |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,WTI |r|,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,WTI |r|,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,WTI |r|,XLE |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,WTI |r|,GPR,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,WTI |r|,GPR,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,WTI |r|,GPR,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,WTI |r|,VIX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,WTI |r|,VIX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,WTI |r|,VIX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,WTI |r|,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,WTI |r|,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,WTI |r|,OVX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,XLE |r|,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,XLE |r|,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,XLE |r|,XLE |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,XLE |r|,GPR,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,XLE |r|,GPR,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,XLE |r|,GPR,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,XLE |r|,VIX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,XLE |r|,VIX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,XLE |r|,VIX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,XLE |r|,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,XLE |r|,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,XLE |r|,OVX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,GPR,GPR,pearson,258,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,GPR,GPR,pearson,258,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,GPR,GPR,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,GPR,VIX,pearson,256,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,GPR,VIX,pearson,256,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,GPR,VIX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,GPR,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,GPR,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,GPR,OVX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,VIX,VIX,pearson,256,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,VIX,VIX,pearson,256,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,VIX,VIX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,VIX,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,VIX,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,VIX,OVX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,OVX,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,OVX,OVX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,OVX,OVX,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,WTI |r|,Brent |r|,pearson,245,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,WTI |r|,Brent |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,WTI |r|,Brent |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,XLE |r|,Brent |r|,pearson,245,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,XLE |r|,Brent |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,XLE |r|,Brent |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,GPR,Brent |r|,pearson,252,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,GPR,Brent |r|,pearson,252,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,GPR,Brent |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,VIX,Brent |r|,pearson,250,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,VIX,Brent |r|,pearson,250,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,VIX,Brent |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,OVX,Brent |r|,pearson,245,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,OVX,Brent |r|,pearson,245,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,OVX,Brent |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,XLE |r|,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,XLE |r|,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,XLE |r|,WTI |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,GPR,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,GPR,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,GPR,WTI |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,VIX,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,VIX,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,VIX,WTI |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,OVX,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,OVX,WTI |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,OVX,WTI |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,GPR,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,GPR,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,GPR,XLE |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,VIX,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,VIX,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,VIX,XLE |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,OVX,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,OVX,XLE |r|,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,OVX,XLE |r|,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,VIX,GPR,pearson,256,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,VIX,GPR,pearson,256,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,VIX,GPR,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,OVX,GPR,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,OVX,GPR,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,OVX,GPR,pearson,232,2022-01-03,2022-12-30
+risk,energy_crisis,native_same_end,signed,OVX,VIX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,pair_exact_interval,signed,OVX,VIX,pearson,251,2022-01-03,2022-12-30
+risk,energy_crisis,all_exact_interval,signed,OVX,VIX,pearson,232,2022-01-03,2022-12-30

@@ -1,0 +1,865 @@
+panel,period,alignment,transform,left,right,method,n,start,end,correlation
+market,full,native_same_end,signed,Brent,Brent,pearson,6495,2000-01-04,2026-10-26,1
+market,full,native_same_end,signed,Brent,Brent,spearman,6495,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,signed,Brent,Brent,pearson,6495,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,signed,Brent,Brent,spearman,6495,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,signed,Brent,Brent,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,signed,Brent,Brent,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,signed,Brent,WTI,pearson,6052,2000-01-04,2026-10-26,0.620592805749
+market,full,native_same_end,signed,Brent,WTI,spearman,6052,2000-01-04,2026-10-26,0.638398730325
+market,full,pair_exact_interval,signed,Brent,WTI,pearson,5571,2000-01-04,2026-10-26,0.64364684952
+market,full,pair_exact_interval,signed,Brent,WTI,spearman,5571,2000-01-04,2026-10-26,0.657206186168
+market,full,all_exact_interval,signed,Brent,WTI,pearson,4649,2004-09-14,2026-10-26,0.657169901036
+market,full,all_exact_interval,signed,Brent,WTI,spearman,4649,2004-09-14,2026-10-26,0.682888074107
+market,full,native_same_end,signed,Brent,Henry Hub,pearson,5267,2000-01-10,2026-10-26,0.0447206173335
+market,full,native_same_end,signed,Brent,Henry Hub,spearman,5267,2000-01-10,2026-10-26,0.0838000308566
+market,full,pair_exact_interval,signed,Brent,Henry Hub,pearson,4854,2000-02-28,2026-10-26,0.0547064940557
+market,full,pair_exact_interval,signed,Brent,Henry Hub,spearman,4854,2000-02-28,2026-10-26,0.0894819637439
+market,full,all_exact_interval,signed,Brent,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0635534368049
+market,full,all_exact_interval,signed,Brent,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0853572627329
+market,full,native_same_end,signed,Brent,Heating oil,pearson,6010,2000-01-05,2026-10-26,0.503450621863
+market,full,native_same_end,signed,Brent,Heating oil,spearman,6010,2000-01-05,2026-10-26,0.558874113391
+market,full,pair_exact_interval,signed,Brent,Heating oil,pearson,5526,2000-01-06,2026-10-26,0.550099248662
+market,full,pair_exact_interval,signed,Brent,Heating oil,spearman,5526,2000-01-06,2026-10-26,0.579685396775
+market,full,all_exact_interval,signed,Brent,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.579411131965
+market,full,all_exact_interval,signed,Brent,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.603154423801
+market,full,native_same_end,signed,Brent,XLE,pearson,6380,2000-01-04,2026-10-26,0.406780702101
+market,full,native_same_end,signed,Brent,XLE,spearman,6380,2000-01-04,2026-10-26,0.40806983452
+market,full,pair_exact_interval,signed,Brent,XLE,pearson,6035,2000-01-05,2026-10-26,0.416570462954
+market,full,pair_exact_interval,signed,Brent,XLE,spearman,6035,2000-01-05,2026-10-26,0.416391670558
+market,full,all_exact_interval,signed,Brent,XLE,pearson,4649,2004-09-14,2026-10-26,0.458795006666
+market,full,all_exact_interval,signed,Brent,XLE,spearman,4649,2004-09-14,2026-10-26,0.455244247163
+market,full,native_same_end,signed,Brent,SPY,pearson,5616,2003-12-02,2026-10-26,0.187274054044
+market,full,native_same_end,signed,Brent,SPY,spearman,5616,2003-12-02,2026-10-26,0.136987063003
+market,full,pair_exact_interval,signed,Brent,SPY,pearson,5421,2003-12-02,2026-10-26,0.189980342048
+market,full,pair_exact_interval,signed,Brent,SPY,spearman,5421,2003-12-02,2026-10-26,0.141946693048
+market,full,all_exact_interval,signed,Brent,SPY,pearson,4649,2004-09-14,2026-10-26,0.201029756182
+market,full,all_exact_interval,signed,Brent,SPY,spearman,4649,2004-09-14,2026-10-26,0.165550688166
+market,full,native_same_end,signed,WTI,WTI,pearson,6344,2000-01-04,2026-10-26,1
+market,full,native_same_end,signed,WTI,WTI,spearman,6344,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,signed,WTI,WTI,pearson,6344,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,signed,WTI,WTI,spearman,6344,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,signed,WTI,WTI,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,signed,WTI,WTI,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,signed,WTI,Henry Hub,pearson,5258,2000-01-10,2026-10-26,0.044636629763
+market,full,native_same_end,signed,WTI,Henry Hub,spearman,5258,2000-01-10,2026-10-26,0.0422421321877
+market,full,pair_exact_interval,signed,WTI,Henry Hub,pearson,4924,2000-02-28,2026-10-26,0.0399463173263
+market,full,pair_exact_interval,signed,WTI,Henry Hub,spearman,4924,2000-02-28,2026-10-26,0.0400225182707
+market,full,all_exact_interval,signed,WTI,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0381587876704
+market,full,all_exact_interval,signed,WTI,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0360656336381
+market,full,native_same_end,signed,WTI,Heating oil,pearson,6011,2000-01-05,2026-10-26,0.582194365861
+market,full,native_same_end,signed,WTI,Heating oil,spearman,6011,2000-01-05,2026-10-26,0.711030206994
+market,full,pair_exact_interval,signed,WTI,Heating oil,pearson,5635,2000-01-06,2026-10-26,0.624920660864
+market,full,pair_exact_interval,signed,WTI,Heating oil,spearman,5635,2000-01-06,2026-10-26,0.73165452904
+market,full,all_exact_interval,signed,WTI,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.633543767552
+market,full,all_exact_interval,signed,WTI,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.730005815882
+market,full,native_same_end,signed,WTI,XLE,pearson,6336,2000-01-04,2026-10-26,0.464693077368
+market,full,native_same_end,signed,WTI,XLE,spearman,6336,2000-01-04,2026-10-26,0.507901670555
+market,full,pair_exact_interval,signed,WTI,XLE,pearson,6042,2000-01-05,2026-10-26,0.478675869686
+market,full,pair_exact_interval,signed,WTI,XLE,spearman,6042,2000-01-05,2026-10-26,0.521410383773
+market,full,all_exact_interval,signed,WTI,XLE,pearson,4649,2004-09-14,2026-10-26,0.502675564901
+market,full,all_exact_interval,signed,WTI,XLE,spearman,4649,2004-09-14,2026-10-26,0.565330578111
+market,full,native_same_end,signed,WTI,SPY,pearson,5539,2003-12-03,2026-10-26,0.206667617731
+market,full,native_same_end,signed,WTI,SPY,spearman,5539,2003-12-03,2026-10-26,0.18581492395
+market,full,pair_exact_interval,signed,WTI,SPY,pearson,5372,2003-12-04,2026-10-26,0.211202454527
+market,full,pair_exact_interval,signed,WTI,SPY,spearman,5372,2003-12-04,2026-10-26,0.19173577147
+market,full,all_exact_interval,signed,WTI,SPY,pearson,4649,2004-09-14,2026-10-26,0.227721447201
+market,full,all_exact_interval,signed,WTI,SPY,spearman,4649,2004-09-14,2026-10-26,0.21985270927
+market,full,native_same_end,signed,Henry Hub,Henry Hub,pearson,5387,2000-01-10,2026-10-26,1
+market,full,native_same_end,signed,Henry Hub,Henry Hub,spearman,5387,2000-01-10,2026-10-26,1
+market,full,pair_exact_interval,signed,Henry Hub,Henry Hub,pearson,5387,2000-01-10,2026-10-26,1
+market,full,pair_exact_interval,signed,Henry Hub,Henry Hub,spearman,5387,2000-01-10,2026-10-26,1
+market,full,all_exact_interval,signed,Henry Hub,Henry Hub,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,signed,Henry Hub,Henry Hub,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,signed,Henry Hub,Heating oil,pearson,5258,2000-01-13,2026-10-26,0.0482429690225
+market,full,native_same_end,signed,Henry Hub,Heating oil,spearman,5258,2000-01-13,2026-10-26,0.0572034131401
+market,full,pair_exact_interval,signed,Henry Hub,Heating oil,pearson,4953,2000-02-25,2026-10-26,0.043652696479
+market,full,pair_exact_interval,signed,Henry Hub,Heating oil,spearman,4953,2000-02-25,2026-10-26,0.0525138036801
+market,full,all_exact_interval,signed,Henry Hub,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.0439022173223
+market,full,all_exact_interval,signed,Henry Hub,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.0472157609831
+market,full,native_same_end,signed,Henry Hub,XLE,pearson,5370,2000-01-10,2026-10-26,0.0484781182623
+market,full,native_same_end,signed,Henry Hub,XLE,spearman,5370,2000-01-10,2026-10-26,0.0564202747672
+market,full,pair_exact_interval,signed,Henry Hub,XLE,pearson,5006,2000-01-14,2026-10-26,0.0476854264546
+market,full,pair_exact_interval,signed,Henry Hub,XLE,spearman,5006,2000-01-14,2026-10-26,0.0494485458862
+market,full,all_exact_interval,signed,Henry Hub,XLE,pearson,4649,2004-09-14,2026-10-26,0.0448709158608
+market,full,all_exact_interval,signed,Henry Hub,XLE,spearman,4649,2004-09-14,2026-10-26,0.0463346063208
+market,full,native_same_end,signed,Henry Hub,SPY,pearson,5076,2003-12-04,2026-10-26,0.017405022134
+market,full,native_same_end,signed,Henry Hub,SPY,spearman,5076,2003-12-04,2026-10-26,-0.00262358314971
+market,full,pair_exact_interval,signed,Henry Hub,SPY,pearson,4885,2003-12-05,2026-10-26,0.0211320325605
+market,full,pair_exact_interval,signed,Henry Hub,SPY,spearman,4885,2003-12-05,2026-10-26,-0.000918064824418
+market,full,all_exact_interval,signed,Henry Hub,SPY,pearson,4649,2004-09-14,2026-10-26,0.0311031497234
+market,full,all_exact_interval,signed,Henry Hub,SPY,spearman,4649,2004-09-14,2026-10-26,0.00681473026944
+market,full,native_same_end,signed,Heating oil,Heating oil,pearson,6260,2000-01-05,2026-10-26,1
+market,full,native_same_end,signed,Heating oil,Heating oil,spearman,6260,2000-01-05,2026-10-26,1
+market,full,pair_exact_interval,signed,Heating oil,Heating oil,pearson,6260,2000-01-05,2026-10-26,1
+market,full,pair_exact_interval,signed,Heating oil,Heating oil,spearman,6260,2000-01-05,2026-10-26,1
+market,full,all_exact_interval,signed,Heating oil,Heating oil,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,signed,Heating oil,Heating oil,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,signed,Heating oil,XLE,pearson,6254,2000-01-05,2026-10-26,0.42539672616
+market,full,native_same_end,signed,Heating oil,XLE,spearman,6254,2000-01-05,2026-10-26,0.474213899942
+market,full,pair_exact_interval,signed,Heating oil,XLE,pearson,5969,2000-01-06,2026-10-26,0.454870902403
+market,full,pair_exact_interval,signed,Heating oil,XLE,spearman,5969,2000-01-06,2026-10-26,0.483404680769
+market,full,all_exact_interval,signed,Heating oil,XLE,pearson,4649,2004-09-14,2026-10-26,0.50267503276
+market,full,all_exact_interval,signed,Heating oil,XLE,spearman,4649,2004-09-14,2026-10-26,0.522770664234
+market,full,native_same_end,signed,Heating oil,SPY,pearson,5530,2003-12-02,2026-10-26,0.226905563545
+market,full,native_same_end,signed,Heating oil,SPY,spearman,5530,2003-12-02,2026-10-26,0.177324067966
+market,full,pair_exact_interval,signed,Heating oil,SPY,pearson,5378,2003-12-03,2026-10-26,0.231666618782
+market,full,pair_exact_interval,signed,Heating oil,SPY,spearman,5378,2003-12-03,2026-10-26,0.182206376119
+market,full,all_exact_interval,signed,Heating oil,SPY,pearson,4649,2004-09-14,2026-10-26,0.253933558966
+market,full,all_exact_interval,signed,Heating oil,SPY,spearman,4649,2004-09-14,2026-10-26,0.211077691992
+market,full,native_same_end,signed,XLE,XLE,pearson,6669,2000-01-04,2026-10-26,1
+market,full,native_same_end,signed,XLE,XLE,spearman,6669,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,signed,XLE,XLE,pearson,6669,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,signed,XLE,XLE,spearman,6669,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,signed,XLE,XLE,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,signed,XLE,XLE,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,signed,XLE,SPY,pearson,5730,2003-12-02,2026-10-26,0.700622077336
+market,full,native_same_end,signed,XLE,SPY,spearman,5730,2003-12-02,2026-10-26,0.570217407264
+market,full,pair_exact_interval,signed,XLE,SPY,pearson,5728,2003-12-02,2026-10-26,0.700617194426
+market,full,pair_exact_interval,signed,XLE,SPY,spearman,5728,2003-12-02,2026-10-26,0.570220031088
+market,full,all_exact_interval,signed,XLE,SPY,pearson,4649,2004-09-14,2026-10-26,0.718841735607
+market,full,all_exact_interval,signed,XLE,SPY,spearman,4649,2004-09-14,2026-10-26,0.586612754201
+market,full,native_same_end,signed,SPY,SPY,pearson,5732,2003-12-02,2026-10-26,1
+market,full,native_same_end,signed,SPY,SPY,spearman,5732,2003-12-02,2026-10-26,1
+market,full,pair_exact_interval,signed,SPY,SPY,pearson,5732,2003-12-02,2026-10-26,1
+market,full,pair_exact_interval,signed,SPY,SPY,spearman,5732,2003-12-02,2026-10-26,1
+market,full,all_exact_interval,signed,SPY,SPY,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,signed,SPY,SPY,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,absolute,Brent,Brent,pearson,6495,2000-01-04,2026-10-26,1
+market,full,native_same_end,absolute,Brent,Brent,spearman,6495,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,absolute,Brent,Brent,pearson,6495,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,absolute,Brent,Brent,spearman,6495,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,absolute,Brent,Brent,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,absolute,Brent,Brent,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,absolute,Brent,WTI,pearson,6052,2000-01-04,2026-10-26,0.617245022112
+market,full,native_same_end,absolute,Brent,WTI,spearman,6052,2000-01-04,2026-10-26,0.450718254938
+market,full,pair_exact_interval,absolute,Brent,WTI,pearson,5571,2000-01-04,2026-10-26,0.646375822132
+market,full,pair_exact_interval,absolute,Brent,WTI,spearman,5571,2000-01-04,2026-10-26,0.464083367258
+market,full,all_exact_interval,absolute,Brent,WTI,pearson,4649,2004-09-14,2026-10-26,0.680348971364
+market,full,all_exact_interval,absolute,Brent,WTI,spearman,4649,2004-09-14,2026-10-26,0.496767688151
+market,full,native_same_end,absolute,Brent,Henry Hub,pearson,5267,2000-01-10,2026-10-26,0.0233869198165
+market,full,native_same_end,absolute,Brent,Henry Hub,spearman,5267,2000-01-10,2026-10-26,0.0745434287351
+market,full,pair_exact_interval,absolute,Brent,Henry Hub,pearson,4854,2000-02-28,2026-10-26,0.0324857423196
+market,full,pair_exact_interval,absolute,Brent,Henry Hub,spearman,4854,2000-02-28,2026-10-26,0.0749156901978
+market,full,all_exact_interval,absolute,Brent,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0313280951008
+market,full,all_exact_interval,absolute,Brent,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0753707713494
+market,full,native_same_end,absolute,Brent,Heating oil,pearson,6010,2000-01-05,2026-10-26,0.378938290286
+market,full,native_same_end,absolute,Brent,Heating oil,spearman,6010,2000-01-05,2026-10-26,0.360847166649
+market,full,pair_exact_interval,absolute,Brent,Heating oil,pearson,5526,2000-01-06,2026-10-26,0.433288742522
+market,full,pair_exact_interval,absolute,Brent,Heating oil,spearman,5526,2000-01-06,2026-10-26,0.378366129653
+market,full,all_exact_interval,absolute,Brent,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.457884005823
+market,full,all_exact_interval,absolute,Brent,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.397853132508
+market,full,native_same_end,absolute,Brent,XLE,pearson,6380,2000-01-04,2026-10-26,0.297145237359
+market,full,native_same_end,absolute,Brent,XLE,spearman,6380,2000-01-04,2026-10-26,0.221018731265
+market,full,pair_exact_interval,absolute,Brent,XLE,pearson,6035,2000-01-05,2026-10-26,0.309278597503
+market,full,pair_exact_interval,absolute,Brent,XLE,spearman,6035,2000-01-05,2026-10-26,0.228184420999
+market,full,all_exact_interval,absolute,Brent,XLE,pearson,4649,2004-09-14,2026-10-26,0.368033040761
+market,full,all_exact_interval,absolute,Brent,XLE,spearman,4649,2004-09-14,2026-10-26,0.272389009852
+market,full,native_same_end,absolute,Brent,SPY,pearson,5616,2003-12-02,2026-10-26,0.242318918411
+market,full,native_same_end,absolute,Brent,SPY,spearman,5616,2003-12-02,2026-10-26,0.149105702755
+market,full,pair_exact_interval,absolute,Brent,SPY,pearson,5421,2003-12-02,2026-10-26,0.247474366705
+market,full,pair_exact_interval,absolute,Brent,SPY,spearman,5421,2003-12-02,2026-10-26,0.158269601512
+market,full,all_exact_interval,absolute,Brent,SPY,pearson,4649,2004-09-14,2026-10-26,0.265818785331
+market,full,all_exact_interval,absolute,Brent,SPY,spearman,4649,2004-09-14,2026-10-26,0.175875119808
+market,full,native_same_end,absolute,WTI,WTI,pearson,6344,2000-01-04,2026-10-26,1
+market,full,native_same_end,absolute,WTI,WTI,spearman,6344,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,absolute,WTI,WTI,pearson,6344,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,absolute,WTI,WTI,spearman,6344,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,absolute,WTI,WTI,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,absolute,WTI,WTI,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,absolute,WTI,Henry Hub,pearson,5258,2000-01-10,2026-10-26,0.0259763777909
+market,full,native_same_end,absolute,WTI,Henry Hub,spearman,5258,2000-01-10,2026-10-26,0.045806177904
+market,full,pair_exact_interval,absolute,WTI,Henry Hub,pearson,4924,2000-02-28,2026-10-26,0.0167770210282
+market,full,pair_exact_interval,absolute,WTI,Henry Hub,spearman,4924,2000-02-28,2026-10-26,0.0452320696367
+market,full,all_exact_interval,absolute,WTI,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0210516840678
+market,full,all_exact_interval,absolute,WTI,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0461297623504
+market,full,native_same_end,absolute,WTI,Heating oil,pearson,6011,2000-01-05,2026-10-26,0.442657614129
+market,full,native_same_end,absolute,WTI,Heating oil,spearman,6011,2000-01-05,2026-10-26,0.509797087038
+market,full,pair_exact_interval,absolute,WTI,Heating oil,pearson,5635,2000-01-06,2026-10-26,0.493101099523
+market,full,pair_exact_interval,absolute,WTI,Heating oil,spearman,5635,2000-01-06,2026-10-26,0.529600326591
+market,full,all_exact_interval,absolute,WTI,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.520623272684
+market,full,all_exact_interval,absolute,WTI,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.531667222958
+market,full,native_same_end,absolute,WTI,XLE,pearson,6336,2000-01-04,2026-10-26,0.371666149538
+market,full,native_same_end,absolute,WTI,XLE,spearman,6336,2000-01-04,2026-10-26,0.284801932029
+market,full,pair_exact_interval,absolute,WTI,XLE,pearson,6042,2000-01-05,2026-10-26,0.392054490675
+market,full,pair_exact_interval,absolute,WTI,XLE,spearman,6042,2000-01-05,2026-10-26,0.29993354994
+market,full,all_exact_interval,absolute,WTI,XLE,pearson,4649,2004-09-14,2026-10-26,0.431799500468
+market,full,all_exact_interval,absolute,WTI,XLE,spearman,4649,2004-09-14,2026-10-26,0.348151630865
+market,full,native_same_end,absolute,WTI,SPY,pearson,5539,2003-12-03,2026-10-26,0.305195607477
+market,full,native_same_end,absolute,WTI,SPY,spearman,5539,2003-12-03,2026-10-26,0.18284379623
+market,full,pair_exact_interval,absolute,WTI,SPY,pearson,5372,2003-12-04,2026-10-26,0.309301722887
+market,full,pair_exact_interval,absolute,WTI,SPY,spearman,5372,2003-12-04,2026-10-26,0.186868676823
+market,full,all_exact_interval,absolute,WTI,SPY,pearson,4649,2004-09-14,2026-10-26,0.319809098643
+market,full,all_exact_interval,absolute,WTI,SPY,spearman,4649,2004-09-14,2026-10-26,0.206618817546
+market,full,native_same_end,absolute,Henry Hub,Henry Hub,pearson,5387,2000-01-10,2026-10-26,1
+market,full,native_same_end,absolute,Henry Hub,Henry Hub,spearman,5387,2000-01-10,2026-10-26,1
+market,full,pair_exact_interval,absolute,Henry Hub,Henry Hub,pearson,5387,2000-01-10,2026-10-26,1
+market,full,pair_exact_interval,absolute,Henry Hub,Henry Hub,spearman,5387,2000-01-10,2026-10-26,1
+market,full,all_exact_interval,absolute,Henry Hub,Henry Hub,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,absolute,Henry Hub,Henry Hub,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,absolute,Henry Hub,Heating oil,pearson,5258,2000-01-13,2026-10-26,0.0483974046823
+market,full,native_same_end,absolute,Henry Hub,Heating oil,spearman,5258,2000-01-13,2026-10-26,0.103735436941
+market,full,pair_exact_interval,absolute,Henry Hub,Heating oil,pearson,4953,2000-02-25,2026-10-26,0.0428839588174
+market,full,pair_exact_interval,absolute,Henry Hub,Heating oil,spearman,4953,2000-02-25,2026-10-26,0.0959596950432
+market,full,all_exact_interval,absolute,Henry Hub,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.0396248946861
+market,full,all_exact_interval,absolute,Henry Hub,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.092107081605
+market,full,native_same_end,absolute,Henry Hub,XLE,pearson,5370,2000-01-10,2026-10-26,0.0233746741693
+market,full,native_same_end,absolute,Henry Hub,XLE,spearman,5370,2000-01-10,2026-10-26,0.0541017895411
+market,full,pair_exact_interval,absolute,Henry Hub,XLE,pearson,5006,2000-01-14,2026-10-26,0.0247381654417
+market,full,pair_exact_interval,absolute,Henry Hub,XLE,spearman,5006,2000-01-14,2026-10-26,0.0521451940515
+market,full,all_exact_interval,absolute,Henry Hub,XLE,pearson,4649,2004-09-14,2026-10-26,0.0249130325267
+market,full,all_exact_interval,absolute,Henry Hub,XLE,spearman,4649,2004-09-14,2026-10-26,0.0535804302817
+market,full,native_same_end,absolute,Henry Hub,SPY,pearson,5076,2003-12-04,2026-10-26,0.000713602341799
+market,full,native_same_end,absolute,Henry Hub,SPY,spearman,5076,2003-12-04,2026-10-26,0.0631682524769
+market,full,pair_exact_interval,absolute,Henry Hub,SPY,pearson,4885,2003-12-05,2026-10-26,0.00824135607272
+market,full,pair_exact_interval,absolute,Henry Hub,SPY,spearman,4885,2003-12-05,2026-10-26,0.0694167613489
+market,full,all_exact_interval,absolute,Henry Hub,SPY,pearson,4649,2004-09-14,2026-10-26,0.0113564292617
+market,full,all_exact_interval,absolute,Henry Hub,SPY,spearman,4649,2004-09-14,2026-10-26,0.0693172461694
+market,full,native_same_end,absolute,Heating oil,Heating oil,pearson,6260,2000-01-05,2026-10-26,1
+market,full,native_same_end,absolute,Heating oil,Heating oil,spearman,6260,2000-01-05,2026-10-26,1
+market,full,pair_exact_interval,absolute,Heating oil,Heating oil,pearson,6260,2000-01-05,2026-10-26,1
+market,full,pair_exact_interval,absolute,Heating oil,Heating oil,spearman,6260,2000-01-05,2026-10-26,1
+market,full,all_exact_interval,absolute,Heating oil,Heating oil,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,absolute,Heating oil,Heating oil,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,absolute,Heating oil,XLE,pearson,6254,2000-01-05,2026-10-26,0.275652133518
+market,full,native_same_end,absolute,Heating oil,XLE,spearman,6254,2000-01-05,2026-10-26,0.260723744209
+market,full,pair_exact_interval,absolute,Heating oil,XLE,pearson,5969,2000-01-06,2026-10-26,0.314603996453
+market,full,pair_exact_interval,absolute,Heating oil,XLE,spearman,5969,2000-01-06,2026-10-26,0.269676563118
+market,full,all_exact_interval,absolute,Heating oil,XLE,pearson,4649,2004-09-14,2026-10-26,0.359604267149
+market,full,all_exact_interval,absolute,Heating oil,XLE,spearman,4649,2004-09-14,2026-10-26,0.303241582105
+market,full,native_same_end,absolute,Heating oil,SPY,pearson,5530,2003-12-02,2026-10-26,0.236100284341
+market,full,native_same_end,absolute,Heating oil,SPY,spearman,5530,2003-12-02,2026-10-26,0.15537379538
+market,full,pair_exact_interval,absolute,Heating oil,SPY,pearson,5378,2003-12-03,2026-10-26,0.243602786225
+market,full,pair_exact_interval,absolute,Heating oil,SPY,spearman,5378,2003-12-03,2026-10-26,0.159015324126
+market,full,all_exact_interval,absolute,Heating oil,SPY,pearson,4649,2004-09-14,2026-10-26,0.263289232427
+market,full,all_exact_interval,absolute,Heating oil,SPY,spearman,4649,2004-09-14,2026-10-26,0.179135378432
+market,full,native_same_end,absolute,XLE,XLE,pearson,6669,2000-01-04,2026-10-26,1
+market,full,native_same_end,absolute,XLE,XLE,spearman,6669,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,absolute,XLE,XLE,pearson,6669,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,absolute,XLE,XLE,spearman,6669,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,absolute,XLE,XLE,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,absolute,XLE,XLE,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,absolute,XLE,SPY,pearson,5730,2003-12-02,2026-10-26,0.664647385901
+market,full,native_same_end,absolute,XLE,SPY,spearman,5730,2003-12-02,2026-10-26,0.387002559625
+market,full,pair_exact_interval,absolute,XLE,SPY,pearson,5728,2003-12-02,2026-10-26,0.664594122227
+market,full,pair_exact_interval,absolute,XLE,SPY,spearman,5728,2003-12-02,2026-10-26,0.386745330832
+market,full,all_exact_interval,absolute,XLE,SPY,pearson,4649,2004-09-14,2026-10-26,0.691014403252
+market,full,all_exact_interval,absolute,XLE,SPY,spearman,4649,2004-09-14,2026-10-26,0.431105174131
+market,full,native_same_end,absolute,SPY,SPY,pearson,5732,2003-12-02,2026-10-26,1
+market,full,native_same_end,absolute,SPY,SPY,spearman,5732,2003-12-02,2026-10-26,1
+market,full,pair_exact_interval,absolute,SPY,SPY,pearson,5732,2003-12-02,2026-10-26,1
+market,full,pair_exact_interval,absolute,SPY,SPY,spearman,5732,2003-12-02,2026-10-26,1
+market,full,all_exact_interval,absolute,SPY,SPY,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,absolute,SPY,SPY,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,squared,Brent,Brent,pearson,6495,2000-01-04,2026-10-26,1
+market,full,native_same_end,squared,Brent,Brent,spearman,6495,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,squared,Brent,Brent,pearson,6495,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,squared,Brent,Brent,spearman,6495,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,squared,Brent,Brent,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,squared,Brent,Brent,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,squared,Brent,WTI,pearson,6052,2000-01-04,2026-10-26,0.750088734478
+market,full,native_same_end,squared,Brent,WTI,spearman,6052,2000-01-04,2026-10-26,0.450718254938
+market,full,pair_exact_interval,squared,Brent,WTI,pearson,5571,2000-01-04,2026-10-26,0.769220916646
+market,full,pair_exact_interval,squared,Brent,WTI,spearman,5571,2000-01-04,2026-10-26,0.464083367258
+market,full,all_exact_interval,squared,Brent,WTI,pearson,4649,2004-09-14,2026-10-26,0.77677609346
+market,full,all_exact_interval,squared,Brent,WTI,spearman,4649,2004-09-14,2026-10-26,0.496767688151
+market,full,native_same_end,squared,Brent,Henry Hub,pearson,5267,2000-01-10,2026-10-26,-0.00178338640699
+market,full,native_same_end,squared,Brent,Henry Hub,spearman,5267,2000-01-10,2026-10-26,0.0745434287351
+market,full,pair_exact_interval,squared,Brent,Henry Hub,pearson,4854,2000-02-28,2026-10-26,-0.000269729480217
+market,full,pair_exact_interval,squared,Brent,Henry Hub,spearman,4854,2000-02-28,2026-10-26,0.0749156901978
+market,full,all_exact_interval,squared,Brent,Henry Hub,pearson,4649,2004-09-14,2026-10-26,-0.00103404316742
+market,full,all_exact_interval,squared,Brent,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0753707713494
+market,full,native_same_end,squared,Brent,Heating oil,pearson,6010,2000-01-05,2026-10-26,0.145102731789
+market,full,native_same_end,squared,Brent,Heating oil,spearman,6010,2000-01-05,2026-10-26,0.360847166649
+market,full,pair_exact_interval,squared,Brent,Heating oil,pearson,5526,2000-01-06,2026-10-26,0.225514452348
+market,full,pair_exact_interval,squared,Brent,Heating oil,spearman,5526,2000-01-06,2026-10-26,0.378366129653
+market,full,all_exact_interval,squared,Brent,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.232716601199
+market,full,all_exact_interval,squared,Brent,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.397853132508
+market,full,native_same_end,squared,Brent,XLE,pearson,6380,2000-01-04,2026-10-26,0.150099147179
+market,full,native_same_end,squared,Brent,XLE,spearman,6380,2000-01-04,2026-10-26,0.221018731265
+market,full,pair_exact_interval,squared,Brent,XLE,pearson,6035,2000-01-05,2026-10-26,0.150796684496
+market,full,pair_exact_interval,squared,Brent,XLE,spearman,6035,2000-01-05,2026-10-26,0.228184420999
+market,full,all_exact_interval,squared,Brent,XLE,pearson,4649,2004-09-14,2026-10-26,0.289056264637
+market,full,all_exact_interval,squared,Brent,XLE,spearman,4649,2004-09-14,2026-10-26,0.272389009852
+market,full,native_same_end,squared,Brent,SPY,pearson,5616,2003-12-02,2026-10-26,0.100456910745
+market,full,native_same_end,squared,Brent,SPY,spearman,5616,2003-12-02,2026-10-26,0.149105702755
+market,full,pair_exact_interval,squared,Brent,SPY,pearson,5421,2003-12-02,2026-10-26,0.100277810813
+market,full,pair_exact_interval,squared,Brent,SPY,spearman,5421,2003-12-02,2026-10-26,0.158269601512
+market,full,all_exact_interval,squared,Brent,SPY,pearson,4649,2004-09-14,2026-10-26,0.157861959485
+market,full,all_exact_interval,squared,Brent,SPY,spearman,4649,2004-09-14,2026-10-26,0.175875119808
+market,full,native_same_end,squared,WTI,WTI,pearson,6344,2000-01-04,2026-10-26,1
+market,full,native_same_end,squared,WTI,WTI,spearman,6344,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,squared,WTI,WTI,pearson,6344,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,squared,WTI,WTI,spearman,6344,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,squared,WTI,WTI,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,squared,WTI,WTI,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,squared,WTI,Henry Hub,pearson,5258,2000-01-10,2026-10-26,6.29292191605e-06
+market,full,native_same_end,squared,WTI,Henry Hub,spearman,5258,2000-01-10,2026-10-26,0.045806177904
+market,full,pair_exact_interval,squared,WTI,Henry Hub,pearson,4924,2000-02-28,2026-10-26,-0.0049868430957
+market,full,pair_exact_interval,squared,WTI,Henry Hub,spearman,4924,2000-02-28,2026-10-26,0.0452320696367
+market,full,all_exact_interval,squared,WTI,Henry Hub,pearson,4649,2004-09-14,2026-10-26,-0.00396999860718
+market,full,all_exact_interval,squared,WTI,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0461297623504
+market,full,native_same_end,squared,WTI,Heating oil,pearson,6011,2000-01-05,2026-10-26,0.118022535004
+market,full,native_same_end,squared,WTI,Heating oil,spearman,6011,2000-01-05,2026-10-26,0.509797087038
+market,full,pair_exact_interval,squared,WTI,Heating oil,pearson,5635,2000-01-06,2026-10-26,0.174802521169
+market,full,pair_exact_interval,squared,WTI,Heating oil,spearman,5635,2000-01-06,2026-10-26,0.529600326591
+market,full,all_exact_interval,squared,WTI,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.247663709209
+market,full,all_exact_interval,squared,WTI,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.531667222958
+market,full,native_same_end,squared,WTI,XLE,pearson,6336,2000-01-04,2026-10-26,0.286910401687
+market,full,native_same_end,squared,WTI,XLE,spearman,6336,2000-01-04,2026-10-26,0.284801932029
+market,full,pair_exact_interval,squared,WTI,XLE,pearson,6042,2000-01-05,2026-10-26,0.295624800667
+market,full,pair_exact_interval,squared,WTI,XLE,spearman,6042,2000-01-05,2026-10-26,0.29993354994
+market,full,all_exact_interval,squared,WTI,XLE,pearson,4649,2004-09-14,2026-10-26,0.299630129154
+market,full,all_exact_interval,squared,WTI,XLE,spearman,4649,2004-09-14,2026-10-26,0.348151630865
+market,full,native_same_end,squared,WTI,SPY,pearson,5539,2003-12-03,2026-10-26,0.171847478187
+market,full,native_same_end,squared,WTI,SPY,spearman,5539,2003-12-03,2026-10-26,0.18284379623
+market,full,pair_exact_interval,squared,WTI,SPY,pearson,5372,2003-12-04,2026-10-26,0.172069740972
+market,full,pair_exact_interval,squared,WTI,SPY,spearman,5372,2003-12-04,2026-10-26,0.186868676823
+market,full,all_exact_interval,squared,WTI,SPY,pearson,4649,2004-09-14,2026-10-26,0.170657388407
+market,full,all_exact_interval,squared,WTI,SPY,spearman,4649,2004-09-14,2026-10-26,0.206618817546
+market,full,native_same_end,squared,Henry Hub,Henry Hub,pearson,5387,2000-01-10,2026-10-26,1
+market,full,native_same_end,squared,Henry Hub,Henry Hub,spearman,5387,2000-01-10,2026-10-26,1
+market,full,pair_exact_interval,squared,Henry Hub,Henry Hub,pearson,5387,2000-01-10,2026-10-26,1
+market,full,pair_exact_interval,squared,Henry Hub,Henry Hub,spearman,5387,2000-01-10,2026-10-26,1
+market,full,all_exact_interval,squared,Henry Hub,Henry Hub,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,squared,Henry Hub,Henry Hub,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,squared,Henry Hub,Heating oil,pearson,5258,2000-01-13,2026-10-26,-0.00160795404532
+market,full,native_same_end,squared,Henry Hub,Heating oil,spearman,5258,2000-01-13,2026-10-26,0.103735436941
+market,full,pair_exact_interval,squared,Henry Hub,Heating oil,pearson,4953,2000-02-25,2026-10-26,-0.00180766522063
+market,full,pair_exact_interval,squared,Henry Hub,Heating oil,spearman,4953,2000-02-25,2026-10-26,0.0959596950432
+market,full,all_exact_interval,squared,Henry Hub,Heating oil,pearson,4649,2004-09-14,2026-10-26,-0.00114747595117
+market,full,all_exact_interval,squared,Henry Hub,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.092107081605
+market,full,native_same_end,squared,Henry Hub,XLE,pearson,5370,2000-01-10,2026-10-26,-0.0043241838853
+market,full,native_same_end,squared,Henry Hub,XLE,spearman,5370,2000-01-10,2026-10-26,0.0541017895411
+market,full,pair_exact_interval,squared,Henry Hub,XLE,pearson,5006,2000-01-14,2026-10-26,-0.00363088027635
+market,full,pair_exact_interval,squared,Henry Hub,XLE,spearman,5006,2000-01-14,2026-10-26,0.0521451940515
+market,full,all_exact_interval,squared,Henry Hub,XLE,pearson,4649,2004-09-14,2026-10-26,-0.00507084504691
+market,full,all_exact_interval,squared,Henry Hub,XLE,spearman,4649,2004-09-14,2026-10-26,0.0535804302817
+market,full,native_same_end,squared,Henry Hub,SPY,pearson,5076,2003-12-04,2026-10-26,-0.00993694660683
+market,full,native_same_end,squared,Henry Hub,SPY,spearman,5076,2003-12-04,2026-10-26,0.0631682524769
+market,full,pair_exact_interval,squared,Henry Hub,SPY,pearson,4885,2003-12-05,2026-10-26,-0.00895355261839
+market,full,pair_exact_interval,squared,Henry Hub,SPY,spearman,4885,2003-12-05,2026-10-26,0.0694167613489
+market,full,all_exact_interval,squared,Henry Hub,SPY,pearson,4649,2004-09-14,2026-10-26,-0.00794755839426
+market,full,all_exact_interval,squared,Henry Hub,SPY,spearman,4649,2004-09-14,2026-10-26,0.0693172461694
+market,full,native_same_end,squared,Heating oil,Heating oil,pearson,6260,2000-01-05,2026-10-26,1
+market,full,native_same_end,squared,Heating oil,Heating oil,spearman,6260,2000-01-05,2026-10-26,1
+market,full,pair_exact_interval,squared,Heating oil,Heating oil,pearson,6260,2000-01-05,2026-10-26,1
+market,full,pair_exact_interval,squared,Heating oil,Heating oil,spearman,6260,2000-01-05,2026-10-26,1
+market,full,all_exact_interval,squared,Heating oil,Heating oil,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,squared,Heating oil,Heating oil,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,squared,Heating oil,XLE,pearson,6254,2000-01-05,2026-10-26,0.108849751798
+market,full,native_same_end,squared,Heating oil,XLE,spearman,6254,2000-01-05,2026-10-26,0.260723744209
+market,full,pair_exact_interval,squared,Heating oil,XLE,pearson,5969,2000-01-06,2026-10-26,0.172046747553
+market,full,pair_exact_interval,squared,Heating oil,XLE,spearman,5969,2000-01-06,2026-10-26,0.269676563118
+market,full,all_exact_interval,squared,Heating oil,XLE,pearson,4649,2004-09-14,2026-10-26,0.252404019169
+market,full,all_exact_interval,squared,Heating oil,XLE,spearman,4649,2004-09-14,2026-10-26,0.303241582105
+market,full,native_same_end,squared,Heating oil,SPY,pearson,5530,2003-12-02,2026-10-26,0.174356120533
+market,full,native_same_end,squared,Heating oil,SPY,spearman,5530,2003-12-02,2026-10-26,0.15537379538
+market,full,pair_exact_interval,squared,Heating oil,SPY,pearson,5378,2003-12-03,2026-10-26,0.176292793722
+market,full,pair_exact_interval,squared,Heating oil,SPY,spearman,5378,2003-12-03,2026-10-26,0.159015324126
+market,full,all_exact_interval,squared,Heating oil,SPY,pearson,4649,2004-09-14,2026-10-26,0.181704134506
+market,full,all_exact_interval,squared,Heating oil,SPY,spearman,4649,2004-09-14,2026-10-26,0.179135378432
+market,full,native_same_end,squared,XLE,XLE,pearson,6669,2000-01-04,2026-10-26,1
+market,full,native_same_end,squared,XLE,XLE,spearman,6669,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,squared,XLE,XLE,pearson,6669,2000-01-04,2026-10-26,1
+market,full,pair_exact_interval,squared,XLE,XLE,spearman,6669,2000-01-04,2026-10-26,1
+market,full,all_exact_interval,squared,XLE,XLE,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,squared,XLE,XLE,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,squared,XLE,SPY,pearson,5730,2003-12-02,2026-10-26,0.756466312967
+market,full,native_same_end,squared,XLE,SPY,spearman,5730,2003-12-02,2026-10-26,0.387002559625
+market,full,pair_exact_interval,squared,XLE,SPY,pearson,5728,2003-12-02,2026-10-26,0.756461366836
+market,full,pair_exact_interval,squared,XLE,SPY,spearman,5728,2003-12-02,2026-10-26,0.386745330832
+market,full,all_exact_interval,squared,XLE,SPY,pearson,4649,2004-09-14,2026-10-26,0.759034459613
+market,full,all_exact_interval,squared,XLE,SPY,spearman,4649,2004-09-14,2026-10-26,0.431105174131
+market,full,native_same_end,squared,SPY,SPY,pearson,5732,2003-12-02,2026-10-26,1
+market,full,native_same_end,squared,SPY,SPY,spearman,5732,2003-12-02,2026-10-26,1
+market,full,pair_exact_interval,squared,SPY,SPY,pearson,5732,2003-12-02,2026-10-26,1
+market,full,pair_exact_interval,squared,SPY,SPY,spearman,5732,2003-12-02,2026-10-26,1
+market,full,all_exact_interval,squared,SPY,SPY,pearson,4649,2004-09-14,2026-10-26,1
+market,full,all_exact_interval,squared,SPY,SPY,spearman,4649,2004-09-14,2026-10-26,1
+market,full,native_same_end,signed,WTI,Brent,pearson,6052,2000-01-04,2026-10-26,0.620592805749
+market,full,native_same_end,signed,WTI,Brent,spearman,6052,2000-01-04,2026-10-26,0.638398730325
+market,full,pair_exact_interval,signed,WTI,Brent,pearson,5571,2000-01-04,2026-10-26,0.64364684952
+market,full,pair_exact_interval,signed,WTI,Brent,spearman,5571,2000-01-04,2026-10-26,0.657206186168
+market,full,all_exact_interval,signed,WTI,Brent,pearson,4649,2004-09-14,2026-10-26,0.657169901036
+market,full,all_exact_interval,signed,WTI,Brent,spearman,4649,2004-09-14,2026-10-26,0.682888074107
+market,full,native_same_end,signed,Henry Hub,Brent,pearson,5267,2000-01-10,2026-10-26,0.0447206173335
+market,full,native_same_end,signed,Henry Hub,Brent,spearman,5267,2000-01-10,2026-10-26,0.0838000308566
+market,full,pair_exact_interval,signed,Henry Hub,Brent,pearson,4854,2000-02-28,2026-10-26,0.0547064940557
+market,full,pair_exact_interval,signed,Henry Hub,Brent,spearman,4854,2000-02-28,2026-10-26,0.0894819637439
+market,full,all_exact_interval,signed,Henry Hub,Brent,pearson,4649,2004-09-14,2026-10-26,0.0635534368049
+market,full,all_exact_interval,signed,Henry Hub,Brent,spearman,4649,2004-09-14,2026-10-26,0.0853572627329
+market,full,native_same_end,signed,Heating oil,Brent,pearson,6010,2000-01-05,2026-10-26,0.503450621863
+market,full,native_same_end,signed,Heating oil,Brent,spearman,6010,2000-01-05,2026-10-26,0.558874113391
+market,full,pair_exact_interval,signed,Heating oil,Brent,pearson,5526,2000-01-06,2026-10-26,0.550099248662
+market,full,pair_exact_interval,signed,Heating oil,Brent,spearman,5526,2000-01-06,2026-10-26,0.579685396775
+market,full,all_exact_interval,signed,Heating oil,Brent,pearson,4649,2004-09-14,2026-10-26,0.579411131965
+market,full,all_exact_interval,signed,Heating oil,Brent,spearman,4649,2004-09-14,2026-10-26,0.603154423801
+market,full,native_same_end,signed,XLE,Brent,pearson,6380,2000-01-04,2026-10-26,0.406780702101
+market,full,native_same_end,signed,XLE,Brent,spearman,6380,2000-01-04,2026-10-26,0.40806983452
+market,full,pair_exact_interval,signed,XLE,Brent,pearson,6035,2000-01-05,2026-10-26,0.416570462954
+market,full,pair_exact_interval,signed,XLE,Brent,spearman,6035,2000-01-05,2026-10-26,0.416391670558
+market,full,all_exact_interval,signed,XLE,Brent,pearson,4649,2004-09-14,2026-10-26,0.458795006666
+market,full,all_exact_interval,signed,XLE,Brent,spearman,4649,2004-09-14,2026-10-26,0.455244247163
+market,full,native_same_end,signed,SPY,Brent,pearson,5616,2003-12-02,2026-10-26,0.187274054044
+market,full,native_same_end,signed,SPY,Brent,spearman,5616,2003-12-02,2026-10-26,0.136987063003
+market,full,pair_exact_interval,signed,SPY,Brent,pearson,5421,2003-12-02,2026-10-26,0.189980342048
+market,full,pair_exact_interval,signed,SPY,Brent,spearman,5421,2003-12-02,2026-10-26,0.141946693048
+market,full,all_exact_interval,signed,SPY,Brent,pearson,4649,2004-09-14,2026-10-26,0.201029756182
+market,full,all_exact_interval,signed,SPY,Brent,spearman,4649,2004-09-14,2026-10-26,0.165550688166
+market,full,native_same_end,signed,Henry Hub,WTI,pearson,5258,2000-01-10,2026-10-26,0.044636629763
+market,full,native_same_end,signed,Henry Hub,WTI,spearman,5258,2000-01-10,2026-10-26,0.0422421321877
+market,full,pair_exact_interval,signed,Henry Hub,WTI,pearson,4924,2000-02-28,2026-10-26,0.0399463173263
+market,full,pair_exact_interval,signed,Henry Hub,WTI,spearman,4924,2000-02-28,2026-10-26,0.0400225182707
+market,full,all_exact_interval,signed,Henry Hub,WTI,pearson,4649,2004-09-14,2026-10-26,0.0381587876704
+market,full,all_exact_interval,signed,Henry Hub,WTI,spearman,4649,2004-09-14,2026-10-26,0.0360656336381
+market,full,native_same_end,signed,Heating oil,WTI,pearson,6011,2000-01-05,2026-10-26,0.582194365861
+market,full,native_same_end,signed,Heating oil,WTI,spearman,6011,2000-01-05,2026-10-26,0.711030206994
+market,full,pair_exact_interval,signed,Heating oil,WTI,pearson,5635,2000-01-06,2026-10-26,0.624920660864
+market,full,pair_exact_interval,signed,Heating oil,WTI,spearman,5635,2000-01-06,2026-10-26,0.73165452904
+market,full,all_exact_interval,signed,Heating oil,WTI,pearson,4649,2004-09-14,2026-10-26,0.633543767552
+market,full,all_exact_interval,signed,Heating oil,WTI,spearman,4649,2004-09-14,2026-10-26,0.730005815882
+market,full,native_same_end,signed,XLE,WTI,pearson,6336,2000-01-04,2026-10-26,0.464693077368
+market,full,native_same_end,signed,XLE,WTI,spearman,6336,2000-01-04,2026-10-26,0.507901670555
+market,full,pair_exact_interval,signed,XLE,WTI,pearson,6042,2000-01-05,2026-10-26,0.478675869686
+market,full,pair_exact_interval,signed,XLE,WTI,spearman,6042,2000-01-05,2026-10-26,0.521410383773
+market,full,all_exact_interval,signed,XLE,WTI,pearson,4649,2004-09-14,2026-10-26,0.502675564901
+market,full,all_exact_interval,signed,XLE,WTI,spearman,4649,2004-09-14,2026-10-26,0.565330578111
+market,full,native_same_end,signed,SPY,WTI,pearson,5539,2003-12-03,2026-10-26,0.206667617731
+market,full,native_same_end,signed,SPY,WTI,spearman,5539,2003-12-03,2026-10-26,0.18581492395
+market,full,pair_exact_interval,signed,SPY,WTI,pearson,5372,2003-12-04,2026-10-26,0.211202454527
+market,full,pair_exact_interval,signed,SPY,WTI,spearman,5372,2003-12-04,2026-10-26,0.19173577147
+market,full,all_exact_interval,signed,SPY,WTI,pearson,4649,2004-09-14,2026-10-26,0.227721447201
+market,full,all_exact_interval,signed,SPY,WTI,spearman,4649,2004-09-14,2026-10-26,0.21985270927
+market,full,native_same_end,signed,Heating oil,Henry Hub,pearson,5258,2000-01-13,2026-10-26,0.0482429690225
+market,full,native_same_end,signed,Heating oil,Henry Hub,spearman,5258,2000-01-13,2026-10-26,0.0572034131401
+market,full,pair_exact_interval,signed,Heating oil,Henry Hub,pearson,4953,2000-02-25,2026-10-26,0.043652696479
+market,full,pair_exact_interval,signed,Heating oil,Henry Hub,spearman,4953,2000-02-25,2026-10-26,0.0525138036801
+market,full,all_exact_interval,signed,Heating oil,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0439022173223
+market,full,all_exact_interval,signed,Heating oil,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0472157609831
+market,full,native_same_end,signed,XLE,Henry Hub,pearson,5370,2000-01-10,2026-10-26,0.0484781182623
+market,full,native_same_end,signed,XLE,Henry Hub,spearman,5370,2000-01-10,2026-10-26,0.0564202747672
+market,full,pair_exact_interval,signed,XLE,Henry Hub,pearson,5006,2000-01-14,2026-10-26,0.0476854264546
+market,full,pair_exact_interval,signed,XLE,Henry Hub,spearman,5006,2000-01-14,2026-10-26,0.0494485458862
+market,full,all_exact_interval,signed,XLE,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0448709158608
+market,full,all_exact_interval,signed,XLE,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0463346063208
+market,full,native_same_end,signed,SPY,Henry Hub,pearson,5076,2003-12-04,2026-10-26,0.017405022134
+market,full,native_same_end,signed,SPY,Henry Hub,spearman,5076,2003-12-04,2026-10-26,-0.00262358314971
+market,full,pair_exact_interval,signed,SPY,Henry Hub,pearson,4885,2003-12-05,2026-10-26,0.0211320325605
+market,full,pair_exact_interval,signed,SPY,Henry Hub,spearman,4885,2003-12-05,2026-10-26,-0.000918064824418
+market,full,all_exact_interval,signed,SPY,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0311031497234
+market,full,all_exact_interval,signed,SPY,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.00681473026944
+market,full,native_same_end,signed,XLE,Heating oil,pearson,6254,2000-01-05,2026-10-26,0.42539672616
+market,full,native_same_end,signed,XLE,Heating oil,spearman,6254,2000-01-05,2026-10-26,0.474213899942
+market,full,pair_exact_interval,signed,XLE,Heating oil,pearson,5969,2000-01-06,2026-10-26,0.454870902403
+market,full,pair_exact_interval,signed,XLE,Heating oil,spearman,5969,2000-01-06,2026-10-26,0.483404680769
+market,full,all_exact_interval,signed,XLE,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.50267503276
+market,full,all_exact_interval,signed,XLE,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.522770664234
+market,full,native_same_end,signed,SPY,Heating oil,pearson,5530,2003-12-02,2026-10-26,0.226905563545
+market,full,native_same_end,signed,SPY,Heating oil,spearman,5530,2003-12-02,2026-10-26,0.177324067966
+market,full,pair_exact_interval,signed,SPY,Heating oil,pearson,5378,2003-12-03,2026-10-26,0.231666618782
+market,full,pair_exact_interval,signed,SPY,Heating oil,spearman,5378,2003-12-03,2026-10-26,0.182206376119
+market,full,all_exact_interval,signed,SPY,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.253933558966
+market,full,all_exact_interval,signed,SPY,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.211077691992
+market,full,native_same_end,signed,SPY,XLE,pearson,5730,2003-12-02,2026-10-26,0.700622077336
+market,full,native_same_end,signed,SPY,XLE,spearman,5730,2003-12-02,2026-10-26,0.570217407264
+market,full,pair_exact_interval,signed,SPY,XLE,pearson,5728,2003-12-02,2026-10-26,0.700617194426
+market,full,pair_exact_interval,signed,SPY,XLE,spearman,5728,2003-12-02,2026-10-26,0.570220031088
+market,full,all_exact_interval,signed,SPY,XLE,pearson,4649,2004-09-14,2026-10-26,0.718841735607
+market,full,all_exact_interval,signed,SPY,XLE,spearman,4649,2004-09-14,2026-10-26,0.586612754201
+market,full,native_same_end,absolute,WTI,Brent,pearson,6052,2000-01-04,2026-10-26,0.617245022112
+market,full,native_same_end,absolute,WTI,Brent,spearman,6052,2000-01-04,2026-10-26,0.450718254938
+market,full,pair_exact_interval,absolute,WTI,Brent,pearson,5571,2000-01-04,2026-10-26,0.646375822132
+market,full,pair_exact_interval,absolute,WTI,Brent,spearman,5571,2000-01-04,2026-10-26,0.464083367258
+market,full,all_exact_interval,absolute,WTI,Brent,pearson,4649,2004-09-14,2026-10-26,0.680348971364
+market,full,all_exact_interval,absolute,WTI,Brent,spearman,4649,2004-09-14,2026-10-26,0.496767688151
+market,full,native_same_end,absolute,Henry Hub,Brent,pearson,5267,2000-01-10,2026-10-26,0.0233869198165
+market,full,native_same_end,absolute,Henry Hub,Brent,spearman,5267,2000-01-10,2026-10-26,0.0745434287351
+market,full,pair_exact_interval,absolute,Henry Hub,Brent,pearson,4854,2000-02-28,2026-10-26,0.0324857423196
+market,full,pair_exact_interval,absolute,Henry Hub,Brent,spearman,4854,2000-02-28,2026-10-26,0.0749156901978
+market,full,all_exact_interval,absolute,Henry Hub,Brent,pearson,4649,2004-09-14,2026-10-26,0.0313280951008
+market,full,all_exact_interval,absolute,Henry Hub,Brent,spearman,4649,2004-09-14,2026-10-26,0.0753707713494
+market,full,native_same_end,absolute,Heating oil,Brent,pearson,6010,2000-01-05,2026-10-26,0.378938290286
+market,full,native_same_end,absolute,Heating oil,Brent,spearman,6010,2000-01-05,2026-10-26,0.360847166649
+market,full,pair_exact_interval,absolute,Heating oil,Brent,pearson,5526,2000-01-06,2026-10-26,0.433288742522
+market,full,pair_exact_interval,absolute,Heating oil,Brent,spearman,5526,2000-01-06,2026-10-26,0.378366129653
+market,full,all_exact_interval,absolute,Heating oil,Brent,pearson,4649,2004-09-14,2026-10-26,0.457884005823
+market,full,all_exact_interval,absolute,Heating oil,Brent,spearman,4649,2004-09-14,2026-10-26,0.397853132508
+market,full,native_same_end,absolute,XLE,Brent,pearson,6380,2000-01-04,2026-10-26,0.297145237359
+market,full,native_same_end,absolute,XLE,Brent,spearman,6380,2000-01-04,2026-10-26,0.221018731265
+market,full,pair_exact_interval,absolute,XLE,Brent,pearson,6035,2000-01-05,2026-10-26,0.309278597503
+market,full,pair_exact_interval,absolute,XLE,Brent,spearman,6035,2000-01-05,2026-10-26,0.228184420999
+market,full,all_exact_interval,absolute,XLE,Brent,pearson,4649,2004-09-14,2026-10-26,0.368033040761
+market,full,all_exact_interval,absolute,XLE,Brent,spearman,4649,2004-09-14,2026-10-26,0.272389009852
+market,full,native_same_end,absolute,SPY,Brent,pearson,5616,2003-12-02,2026-10-26,0.242318918411
+market,full,native_same_end,absolute,SPY,Brent,spearman,5616,2003-12-02,2026-10-26,0.149105702755
+market,full,pair_exact_interval,absolute,SPY,Brent,pearson,5421,2003-12-02,2026-10-26,0.247474366705
+market,full,pair_exact_interval,absolute,SPY,Brent,spearman,5421,2003-12-02,2026-10-26,0.158269601512
+market,full,all_exact_interval,absolute,SPY,Brent,pearson,4649,2004-09-14,2026-10-26,0.265818785331
+market,full,all_exact_interval,absolute,SPY,Brent,spearman,4649,2004-09-14,2026-10-26,0.175875119808
+market,full,native_same_end,absolute,Henry Hub,WTI,pearson,5258,2000-01-10,2026-10-26,0.0259763777909
+market,full,native_same_end,absolute,Henry Hub,WTI,spearman,5258,2000-01-10,2026-10-26,0.045806177904
+market,full,pair_exact_interval,absolute,Henry Hub,WTI,pearson,4924,2000-02-28,2026-10-26,0.0167770210282
+market,full,pair_exact_interval,absolute,Henry Hub,WTI,spearman,4924,2000-02-28,2026-10-26,0.0452320696367
+market,full,all_exact_interval,absolute,Henry Hub,WTI,pearson,4649,2004-09-14,2026-10-26,0.0210516840678
+market,full,all_exact_interval,absolute,Henry Hub,WTI,spearman,4649,2004-09-14,2026-10-26,0.0461297623504
+market,full,native_same_end,absolute,Heating oil,WTI,pearson,6011,2000-01-05,2026-10-26,0.442657614129
+market,full,native_same_end,absolute,Heating oil,WTI,spearman,6011,2000-01-05,2026-10-26,0.509797087038
+market,full,pair_exact_interval,absolute,Heating oil,WTI,pearson,5635,2000-01-06,2026-10-26,0.493101099523
+market,full,pair_exact_interval,absolute,Heating oil,WTI,spearman,5635,2000-01-06,2026-10-26,0.529600326591
+market,full,all_exact_interval,absolute,Heating oil,WTI,pearson,4649,2004-09-14,2026-10-26,0.520623272684
+market,full,all_exact_interval,absolute,Heating oil,WTI,spearman,4649,2004-09-14,2026-10-26,0.531667222958
+market,full,native_same_end,absolute,XLE,WTI,pearson,6336,2000-01-04,2026-10-26,0.371666149538
+market,full,native_same_end,absolute,XLE,WTI,spearman,6336,2000-01-04,2026-10-26,0.284801932029
+market,full,pair_exact_interval,absolute,XLE,WTI,pearson,6042,2000-01-05,2026-10-26,0.392054490675
+market,full,pair_exact_interval,absolute,XLE,WTI,spearman,6042,2000-01-05,2026-10-26,0.29993354994
+market,full,all_exact_interval,absolute,XLE,WTI,pearson,4649,2004-09-14,2026-10-26,0.431799500468
+market,full,all_exact_interval,absolute,XLE,WTI,spearman,4649,2004-09-14,2026-10-26,0.348151630865
+market,full,native_same_end,absolute,SPY,WTI,pearson,5539,2003-12-03,2026-10-26,0.305195607477
+market,full,native_same_end,absolute,SPY,WTI,spearman,5539,2003-12-03,2026-10-26,0.18284379623
+market,full,pair_exact_interval,absolute,SPY,WTI,pearson,5372,2003-12-04,2026-10-26,0.309301722887
+market,full,pair_exact_interval,absolute,SPY,WTI,spearman,5372,2003-12-04,2026-10-26,0.186868676823
+market,full,all_exact_interval,absolute,SPY,WTI,pearson,4649,2004-09-14,2026-10-26,0.319809098643
+market,full,all_exact_interval,absolute,SPY,WTI,spearman,4649,2004-09-14,2026-10-26,0.206618817546
+market,full,native_same_end,absolute,Heating oil,Henry Hub,pearson,5258,2000-01-13,2026-10-26,0.0483974046823
+market,full,native_same_end,absolute,Heating oil,Henry Hub,spearman,5258,2000-01-13,2026-10-26,0.103735436941
+market,full,pair_exact_interval,absolute,Heating oil,Henry Hub,pearson,4953,2000-02-25,2026-10-26,0.0428839588174
+market,full,pair_exact_interval,absolute,Heating oil,Henry Hub,spearman,4953,2000-02-25,2026-10-26,0.0959596950432
+market,full,all_exact_interval,absolute,Heating oil,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0396248946861
+market,full,all_exact_interval,absolute,Heating oil,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.092107081605
+market,full,native_same_end,absolute,XLE,Henry Hub,pearson,5370,2000-01-10,2026-10-26,0.0233746741693
+market,full,native_same_end,absolute,XLE,Henry Hub,spearman,5370,2000-01-10,2026-10-26,0.0541017895411
+market,full,pair_exact_interval,absolute,XLE,Henry Hub,pearson,5006,2000-01-14,2026-10-26,0.0247381654417
+market,full,pair_exact_interval,absolute,XLE,Henry Hub,spearman,5006,2000-01-14,2026-10-26,0.0521451940515
+market,full,all_exact_interval,absolute,XLE,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0249130325267
+market,full,all_exact_interval,absolute,XLE,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0535804302817
+market,full,native_same_end,absolute,SPY,Henry Hub,pearson,5076,2003-12-04,2026-10-26,0.000713602341799
+market,full,native_same_end,absolute,SPY,Henry Hub,spearman,5076,2003-12-04,2026-10-26,0.0631682524769
+market,full,pair_exact_interval,absolute,SPY,Henry Hub,pearson,4885,2003-12-05,2026-10-26,0.00824135607272
+market,full,pair_exact_interval,absolute,SPY,Henry Hub,spearman,4885,2003-12-05,2026-10-26,0.0694167613489
+market,full,all_exact_interval,absolute,SPY,Henry Hub,pearson,4649,2004-09-14,2026-10-26,0.0113564292617
+market,full,all_exact_interval,absolute,SPY,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0693172461694
+market,full,native_same_end,absolute,XLE,Heating oil,pearson,6254,2000-01-05,2026-10-26,0.275652133518
+market,full,native_same_end,absolute,XLE,Heating oil,spearman,6254,2000-01-05,2026-10-26,0.260723744209
+market,full,pair_exact_interval,absolute,XLE,Heating oil,pearson,5969,2000-01-06,2026-10-26,0.314603996453
+market,full,pair_exact_interval,absolute,XLE,Heating oil,spearman,5969,2000-01-06,2026-10-26,0.269676563118
+market,full,all_exact_interval,absolute,XLE,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.359604267149
+market,full,all_exact_interval,absolute,XLE,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.303241582105
+market,full,native_same_end,absolute,SPY,Heating oil,pearson,5530,2003-12-02,2026-10-26,0.236100284341
+market,full,native_same_end,absolute,SPY,Heating oil,spearman,5530,2003-12-02,2026-10-26,0.15537379538
+market,full,pair_exact_interval,absolute,SPY,Heating oil,pearson,5378,2003-12-03,2026-10-26,0.243602786225
+market,full,pair_exact_interval,absolute,SPY,Heating oil,spearman,5378,2003-12-03,2026-10-26,0.159015324126
+market,full,all_exact_interval,absolute,SPY,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.263289232427
+market,full,all_exact_interval,absolute,SPY,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.179135378432
+market,full,native_same_end,absolute,SPY,XLE,pearson,5730,2003-12-02,2026-10-26,0.664647385901
+market,full,native_same_end,absolute,SPY,XLE,spearman,5730,2003-12-02,2026-10-26,0.387002559625
+market,full,pair_exact_interval,absolute,SPY,XLE,pearson,5728,2003-12-02,2026-10-26,0.664594122227
+market,full,pair_exact_interval,absolute,SPY,XLE,spearman,5728,2003-12-02,2026-10-26,0.386745330832
+market,full,all_exact_interval,absolute,SPY,XLE,pearson,4649,2004-09-14,2026-10-26,0.691014403252
+market,full,all_exact_interval,absolute,SPY,XLE,spearman,4649,2004-09-14,2026-10-26,0.431105174131
+market,full,native_same_end,squared,WTI,Brent,pearson,6052,2000-01-04,2026-10-26,0.750088734478
+market,full,native_same_end,squared,WTI,Brent,spearman,6052,2000-01-04,2026-10-26,0.450718254938
+market,full,pair_exact_interval,squared,WTI,Brent,pearson,5571,2000-01-04,2026-10-26,0.769220916646
+market,full,pair_exact_interval,squared,WTI,Brent,spearman,5571,2000-01-04,2026-10-26,0.464083367258
+market,full,all_exact_interval,squared,WTI,Brent,pearson,4649,2004-09-14,2026-10-26,0.77677609346
+market,full,all_exact_interval,squared,WTI,Brent,spearman,4649,2004-09-14,2026-10-26,0.496767688151
+market,full,native_same_end,squared,Henry Hub,Brent,pearson,5267,2000-01-10,2026-10-26,-0.00178338640699
+market,full,native_same_end,squared,Henry Hub,Brent,spearman,5267,2000-01-10,2026-10-26,0.0745434287351
+market,full,pair_exact_interval,squared,Henry Hub,Brent,pearson,4854,2000-02-28,2026-10-26,-0.000269729480217
+market,full,pair_exact_interval,squared,Henry Hub,Brent,spearman,4854,2000-02-28,2026-10-26,0.0749156901978
+market,full,all_exact_interval,squared,Henry Hub,Brent,pearson,4649,2004-09-14,2026-10-26,-0.00103404316742
+market,full,all_exact_interval,squared,Henry Hub,Brent,spearman,4649,2004-09-14,2026-10-26,0.0753707713494
+market,full,native_same_end,squared,Heating oil,Brent,pearson,6010,2000-01-05,2026-10-26,0.145102731789
+market,full,native_same_end,squared,Heating oil,Brent,spearman,6010,2000-01-05,2026-10-26,0.360847166649
+market,full,pair_exact_interval,squared,Heating oil,Brent,pearson,5526,2000-01-06,2026-10-26,0.225514452348
+market,full,pair_exact_interval,squared,Heating oil,Brent,spearman,5526,2000-01-06,2026-10-26,0.378366129653
+market,full,all_exact_interval,squared,Heating oil,Brent,pearson,4649,2004-09-14,2026-10-26,0.232716601199
+market,full,all_exact_interval,squared,Heating oil,Brent,spearman,4649,2004-09-14,2026-10-26,0.397853132508
+market,full,native_same_end,squared,XLE,Brent,pearson,6380,2000-01-04,2026-10-26,0.150099147179
+market,full,native_same_end,squared,XLE,Brent,spearman,6380,2000-01-04,2026-10-26,0.221018731265
+market,full,pair_exact_interval,squared,XLE,Brent,pearson,6035,2000-01-05,2026-10-26,0.150796684496
+market,full,pair_exact_interval,squared,XLE,Brent,spearman,6035,2000-01-05,2026-10-26,0.228184420999
+market,full,all_exact_interval,squared,XLE,Brent,pearson,4649,2004-09-14,2026-10-26,0.289056264637
+market,full,all_exact_interval,squared,XLE,Brent,spearman,4649,2004-09-14,2026-10-26,0.272389009852
+market,full,native_same_end,squared,SPY,Brent,pearson,5616,2003-12-02,2026-10-26,0.100456910745
+market,full,native_same_end,squared,SPY,Brent,spearman,5616,2003-12-02,2026-10-26,0.149105702755
+market,full,pair_exact_interval,squared,SPY,Brent,pearson,5421,2003-12-02,2026-10-26,0.100277810813
+market,full,pair_exact_interval,squared,SPY,Brent,spearman,5421,2003-12-02,2026-10-26,0.158269601512
+market,full,all_exact_interval,squared,SPY,Brent,pearson,4649,2004-09-14,2026-10-26,0.157861959485
+market,full,all_exact_interval,squared,SPY,Brent,spearman,4649,2004-09-14,2026-10-26,0.175875119808
+market,full,native_same_end,squared,Henry Hub,WTI,pearson,5258,2000-01-10,2026-10-26,6.29292191605e-06
+market,full,native_same_end,squared,Henry Hub,WTI,spearman,5258,2000-01-10,2026-10-26,0.045806177904
+market,full,pair_exact_interval,squared,Henry Hub,WTI,pearson,4924,2000-02-28,2026-10-26,-0.0049868430957
+market,full,pair_exact_interval,squared,Henry Hub,WTI,spearman,4924,2000-02-28,2026-10-26,0.0452320696367
+market,full,all_exact_interval,squared,Henry Hub,WTI,pearson,4649,2004-09-14,2026-10-26,-0.00396999860718
+market,full,all_exact_interval,squared,Henry Hub,WTI,spearman,4649,2004-09-14,2026-10-26,0.0461297623504
+market,full,native_same_end,squared,Heating oil,WTI,pearson,6011,2000-01-05,2026-10-26,0.118022535004
+market,full,native_same_end,squared,Heating oil,WTI,spearman,6011,2000-01-05,2026-10-26,0.509797087038
+market,full,pair_exact_interval,squared,Heating oil,WTI,pearson,5635,2000-01-06,2026-10-26,0.174802521169
+market,full,pair_exact_interval,squared,Heating oil,WTI,spearman,5635,2000-01-06,2026-10-26,0.529600326591
+market,full,all_exact_interval,squared,Heating oil,WTI,pearson,4649,2004-09-14,2026-10-26,0.247663709209
+market,full,all_exact_interval,squared,Heating oil,WTI,spearman,4649,2004-09-14,2026-10-26,0.531667222958
+market,full,native_same_end,squared,XLE,WTI,pearson,6336,2000-01-04,2026-10-26,0.286910401687
+market,full,native_same_end,squared,XLE,WTI,spearman,6336,2000-01-04,2026-10-26,0.284801932029
+market,full,pair_exact_interval,squared,XLE,WTI,pearson,6042,2000-01-05,2026-10-26,0.295624800667
+market,full,pair_exact_interval,squared,XLE,WTI,spearman,6042,2000-01-05,2026-10-26,0.29993354994
+market,full,all_exact_interval,squared,XLE,WTI,pearson,4649,2004-09-14,2026-10-26,0.299630129154
+market,full,all_exact_interval,squared,XLE,WTI,spearman,4649,2004-09-14,2026-10-26,0.348151630865
+market,full,native_same_end,squared,SPY,WTI,pearson,5539,2003-12-03,2026-10-26,0.171847478187
+market,full,native_same_end,squared,SPY,WTI,spearman,5539,2003-12-03,2026-10-26,0.18284379623
+market,full,pair_exact_interval,squared,SPY,WTI,pearson,5372,2003-12-04,2026-10-26,0.172069740972
+market,full,pair_exact_interval,squared,SPY,WTI,spearman,5372,2003-12-04,2026-10-26,0.186868676823
+market,full,all_exact_interval,squared,SPY,WTI,pearson,4649,2004-09-14,2026-10-26,0.170657388407
+market,full,all_exact_interval,squared,SPY,WTI,spearman,4649,2004-09-14,2026-10-26,0.206618817546
+market,full,native_same_end,squared,Heating oil,Henry Hub,pearson,5258,2000-01-13,2026-10-26,-0.00160795404532
+market,full,native_same_end,squared,Heating oil,Henry Hub,spearman,5258,2000-01-13,2026-10-26,0.103735436941
+market,full,pair_exact_interval,squared,Heating oil,Henry Hub,pearson,4953,2000-02-25,2026-10-26,-0.00180766522063
+market,full,pair_exact_interval,squared,Heating oil,Henry Hub,spearman,4953,2000-02-25,2026-10-26,0.0959596950432
+market,full,all_exact_interval,squared,Heating oil,Henry Hub,pearson,4649,2004-09-14,2026-10-26,-0.00114747595117
+market,full,all_exact_interval,squared,Heating oil,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.092107081605
+market,full,native_same_end,squared,XLE,Henry Hub,pearson,5370,2000-01-10,2026-10-26,-0.0043241838853
+market,full,native_same_end,squared,XLE,Henry Hub,spearman,5370,2000-01-10,2026-10-26,0.0541017895411
+market,full,pair_exact_interval,squared,XLE,Henry Hub,pearson,5006,2000-01-14,2026-10-26,-0.00363088027635
+market,full,pair_exact_interval,squared,XLE,Henry Hub,spearman,5006,2000-01-14,2026-10-26,0.0521451940515
+market,full,all_exact_interval,squared,XLE,Henry Hub,pearson,4649,2004-09-14,2026-10-26,-0.00507084504691
+market,full,all_exact_interval,squared,XLE,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0535804302817
+market,full,native_same_end,squared,SPY,Henry Hub,pearson,5076,2003-12-04,2026-10-26,-0.00993694660683
+market,full,native_same_end,squared,SPY,Henry Hub,spearman,5076,2003-12-04,2026-10-26,0.0631682524769
+market,full,pair_exact_interval,squared,SPY,Henry Hub,pearson,4885,2003-12-05,2026-10-26,-0.00895355261839
+market,full,pair_exact_interval,squared,SPY,Henry Hub,spearman,4885,2003-12-05,2026-10-26,0.0694167613489
+market,full,all_exact_interval,squared,SPY,Henry Hub,pearson,4649,2004-09-14,2026-10-26,-0.00794755839426
+market,full,all_exact_interval,squared,SPY,Henry Hub,spearman,4649,2004-09-14,2026-10-26,0.0693172461694
+market,full,native_same_end,squared,XLE,Heating oil,pearson,6254,2000-01-05,2026-10-26,0.108849751798
+market,full,native_same_end,squared,XLE,Heating oil,spearman,6254,2000-01-05,2026-10-26,0.260723744209
+market,full,pair_exact_interval,squared,XLE,Heating oil,pearson,5969,2000-01-06,2026-10-26,0.172046747553
+market,full,pair_exact_interval,squared,XLE,Heating oil,spearman,5969,2000-01-06,2026-10-26,0.269676563118
+market,full,all_exact_interval,squared,XLE,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.252404019169
+market,full,all_exact_interval,squared,XLE,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.303241582105
+market,full,native_same_end,squared,SPY,Heating oil,pearson,5530,2003-12-02,2026-10-26,0.174356120533
+market,full,native_same_end,squared,SPY,Heating oil,spearman,5530,2003-12-02,2026-10-26,0.15537379538
+market,full,pair_exact_interval,squared,SPY,Heating oil,pearson,5378,2003-12-03,2026-10-26,0.176292793722
+market,full,pair_exact_interval,squared,SPY,Heating oil,spearman,5378,2003-12-03,2026-10-26,0.159015324126
+market,full,all_exact_interval,squared,SPY,Heating oil,pearson,4649,2004-09-14,2026-10-26,0.181704134506
+market,full,all_exact_interval,squared,SPY,Heating oil,spearman,4649,2004-09-14,2026-10-26,0.179135378432
+market,full,native_same_end,squared,SPY,XLE,pearson,5730,2003-12-02,2026-10-26,0.756466312967
+market,full,native_same_end,squared,SPY,XLE,spearman,5730,2003-12-02,2026-10-26,0.387002559625
+market,full,pair_exact_interval,squared,SPY,XLE,pearson,5728,2003-12-02,2026-10-26,0.756461366836
+market,full,pair_exact_interval,squared,SPY,XLE,spearman,5728,2003-12-02,2026-10-26,0.386745330832
+market,full,all_exact_interval,squared,SPY,XLE,pearson,4649,2004-09-14,2026-10-26,0.759034459613
+market,full,all_exact_interval,squared,SPY,XLE,spearman,4649,2004-09-14,2026-10-26,0.431105174131
+risk,full,native_same_end,signed,Brent |r|,Brent |r|,pearson,6495,2000-01-04,2026-10-26,1
+risk,full,native_same_end,signed,Brent |r|,Brent |r|,spearman,6495,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,Brent |r|,Brent |r|,pearson,6495,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,Brent |r|,Brent |r|,spearman,6495,2000-01-04,2026-10-26,1
+risk,full,all_exact_interval,signed,Brent |r|,Brent |r|,pearson,4631,2007-05-10,2026-10-26,1
+risk,full,all_exact_interval,signed,Brent |r|,Brent |r|,spearman,4631,2007-05-10,2026-10-26,1
+risk,full,native_same_end,signed,Brent |r|,WTI |r|,pearson,6052,2000-01-04,2026-10-26,0.617245022112
+risk,full,native_same_end,signed,Brent |r|,WTI |r|,spearman,6052,2000-01-04,2026-10-26,0.450718254938
+risk,full,pair_exact_interval,signed,Brent |r|,WTI |r|,pearson,5571,2000-01-04,2026-10-26,0.646375822132
+risk,full,pair_exact_interval,signed,Brent |r|,WTI |r|,spearman,5571,2000-01-04,2026-10-26,0.464083367258
+risk,full,all_exact_interval,signed,Brent |r|,WTI |r|,pearson,4631,2007-05-10,2026-10-26,0.6816792064
+risk,full,all_exact_interval,signed,Brent |r|,WTI |r|,spearman,4631,2007-05-10,2026-10-26,0.501863931241
+risk,full,native_same_end,signed,Brent |r|,XLE |r|,pearson,6380,2000-01-04,2026-10-26,0.297145237359
+risk,full,native_same_end,signed,Brent |r|,XLE |r|,spearman,6380,2000-01-04,2026-10-26,0.221018731265
+risk,full,pair_exact_interval,signed,Brent |r|,XLE |r|,pearson,6035,2000-01-05,2026-10-26,0.309278597503
+risk,full,pair_exact_interval,signed,Brent |r|,XLE |r|,spearman,6035,2000-01-05,2026-10-26,0.228184420999
+risk,full,all_exact_interval,signed,Brent |r|,XLE |r|,pearson,4631,2007-05-10,2026-10-26,0.368445344768
+risk,full,all_exact_interval,signed,Brent |r|,XLE |r|,spearman,4631,2007-05-10,2026-10-26,0.273246726321
+risk,full,native_same_end,signed,Brent |r|,GPR,pearson,6495,2000-01-04,2026-10-26,0.0937649163215
+risk,full,native_same_end,signed,Brent |r|,GPR,spearman,6495,2000-01-04,2026-10-26,0.0470714444539
+risk,full,pair_exact_interval,signed,Brent |r|,GPR,pearson,6495,2000-01-04,2026-10-26,0.0937649163215
+risk,full,pair_exact_interval,signed,Brent |r|,GPR,spearman,6495,2000-01-04,2026-10-26,0.0470714444539
+risk,full,all_exact_interval,signed,Brent |r|,GPR,pearson,4631,2007-05-10,2026-10-26,0.106149964079
+risk,full,all_exact_interval,signed,Brent |r|,GPR,spearman,4631,2007-05-10,2026-10-26,0.0523933336151
+risk,full,native_same_end,signed,Brent |r|,VIX,pearson,6410,2000-01-04,2026-10-26,0.282383899171
+risk,full,native_same_end,signed,Brent |r|,VIX,spearman,6410,2000-01-04,2026-10-26,0.195190605132
+risk,full,pair_exact_interval,signed,Brent |r|,VIX,pearson,6410,2000-01-04,2026-10-26,0.282383899171
+risk,full,pair_exact_interval,signed,Brent |r|,VIX,spearman,6410,2000-01-04,2026-10-26,0.195190605132
+risk,full,all_exact_interval,signed,Brent |r|,VIX,pearson,4631,2007-05-10,2026-10-26,0.333710343193
+risk,full,all_exact_interval,signed,Brent |r|,VIX,spearman,4631,2007-05-10,2026-10-26,0.233374999416
+risk,full,native_same_end,signed,Brent |r|,OVX,pearson,4851,2007-05-10,2026-10-26,0.573525353074
+risk,full,native_same_end,signed,Brent |r|,OVX,spearman,4851,2007-05-10,2026-10-26,0.362743585764
+risk,full,pair_exact_interval,signed,Brent |r|,OVX,pearson,4851,2007-05-10,2026-10-26,0.573525353074
+risk,full,pair_exact_interval,signed,Brent |r|,OVX,spearman,4851,2007-05-10,2026-10-26,0.362743585764
+risk,full,all_exact_interval,signed,Brent |r|,OVX,pearson,4631,2007-05-10,2026-10-26,0.537264433303
+risk,full,all_exact_interval,signed,Brent |r|,OVX,spearman,4631,2007-05-10,2026-10-26,0.36188920601
+risk,full,native_same_end,signed,WTI |r|,WTI |r|,pearson,6344,2000-01-04,2026-10-26,1
+risk,full,native_same_end,signed,WTI |r|,WTI |r|,spearman,6344,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,WTI |r|,WTI |r|,pearson,6344,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,WTI |r|,WTI |r|,spearman,6344,2000-01-04,2026-10-26,1
+risk,full,all_exact_interval,signed,WTI |r|,WTI |r|,pearson,4631,2007-05-10,2026-10-26,1
+risk,full,all_exact_interval,signed,WTI |r|,WTI |r|,spearman,4631,2007-05-10,2026-10-26,1
+risk,full,native_same_end,signed,WTI |r|,XLE |r|,pearson,6336,2000-01-04,2026-10-26,0.371666149538
+risk,full,native_same_end,signed,WTI |r|,XLE |r|,spearman,6336,2000-01-04,2026-10-26,0.284801932029
+risk,full,pair_exact_interval,signed,WTI |r|,XLE |r|,pearson,6042,2000-01-05,2026-10-26,0.392054490675
+risk,full,pair_exact_interval,signed,WTI |r|,XLE |r|,spearman,6042,2000-01-05,2026-10-26,0.29993354994
+risk,full,all_exact_interval,signed,WTI |r|,XLE |r|,pearson,4631,2007-05-10,2026-10-26,0.431633335532
+risk,full,all_exact_interval,signed,WTI |r|,XLE |r|,spearman,4631,2007-05-10,2026-10-26,0.348393643972
+risk,full,native_same_end,signed,WTI |r|,GPR,pearson,6344,2000-01-04,2026-10-26,0.0909076309674
+risk,full,native_same_end,signed,WTI |r|,GPR,spearman,6344,2000-01-04,2026-10-26,0.0358587886598
+risk,full,pair_exact_interval,signed,WTI |r|,GPR,pearson,6344,2000-01-04,2026-10-26,0.0909076309674
+risk,full,pair_exact_interval,signed,WTI |r|,GPR,spearman,6344,2000-01-04,2026-10-26,0.0358587886598
+risk,full,all_exact_interval,signed,WTI |r|,GPR,pearson,4631,2007-05-10,2026-10-26,0.0686623305628
+risk,full,all_exact_interval,signed,WTI |r|,GPR,spearman,4631,2007-05-10,2026-10-26,0.0315219942424
+risk,full,native_same_end,signed,WTI |r|,VIX,pearson,6336,2000-01-04,2026-10-26,0.328920713215
+risk,full,native_same_end,signed,WTI |r|,VIX,spearman,6336,2000-01-04,2026-10-26,0.194826193848
+risk,full,pair_exact_interval,signed,WTI |r|,VIX,pearson,6336,2000-01-04,2026-10-26,0.328920713215
+risk,full,pair_exact_interval,signed,WTI |r|,VIX,spearman,6336,2000-01-04,2026-10-26,0.194826193848
+risk,full,all_exact_interval,signed,WTI |r|,VIX,pearson,4631,2007-05-10,2026-10-26,0.391124048199
+risk,full,all_exact_interval,signed,WTI |r|,VIX,spearman,4631,2007-05-10,2026-10-26,0.244128052615
+risk,full,native_same_end,signed,WTI |r|,OVX,pearson,4825,2007-05-10,2026-10-26,0.586913968145
+risk,full,native_same_end,signed,WTI |r|,OVX,spearman,4825,2007-05-10,2026-10-26,0.388081252845
+risk,full,pair_exact_interval,signed,WTI |r|,OVX,pearson,4825,2007-05-10,2026-10-26,0.586913968145
+risk,full,pair_exact_interval,signed,WTI |r|,OVX,spearman,4825,2007-05-10,2026-10-26,0.388081252845
+risk,full,all_exact_interval,signed,WTI |r|,OVX,pearson,4631,2007-05-10,2026-10-26,0.593406678804
+risk,full,all_exact_interval,signed,WTI |r|,OVX,spearman,4631,2007-05-10,2026-10-26,0.388727152535
+risk,full,native_same_end,signed,XLE |r|,XLE |r|,pearson,6669,2000-01-04,2026-10-26,1
+risk,full,native_same_end,signed,XLE |r|,XLE |r|,spearman,6669,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,XLE |r|,XLE |r|,pearson,6669,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,XLE |r|,XLE |r|,spearman,6669,2000-01-04,2026-10-26,1
+risk,full,all_exact_interval,signed,XLE |r|,XLE |r|,pearson,4631,2007-05-10,2026-10-26,1
+risk,full,all_exact_interval,signed,XLE |r|,XLE |r|,spearman,4631,2007-05-10,2026-10-26,1
+risk,full,native_same_end,signed,XLE |r|,GPR,pearson,6669,2000-01-04,2026-10-26,-0.0225400199406
+risk,full,native_same_end,signed,XLE |r|,GPR,spearman,6669,2000-01-04,2026-10-26,-0.0276152559081
+risk,full,pair_exact_interval,signed,XLE |r|,GPR,pearson,6669,2000-01-04,2026-10-26,-0.0225400199406
+risk,full,pair_exact_interval,signed,XLE |r|,GPR,spearman,6669,2000-01-04,2026-10-26,-0.0276152559081
+risk,full,all_exact_interval,signed,XLE |r|,GPR,pearson,4631,2007-05-10,2026-10-26,-0.0466105723833
+risk,full,all_exact_interval,signed,XLE |r|,GPR,spearman,4631,2007-05-10,2026-10-26,-0.0293671427638
+risk,full,native_same_end,signed,XLE |r|,VIX,pearson,6669,2000-01-04,2026-10-26,0.473486810055
+risk,full,native_same_end,signed,XLE |r|,VIX,spearman,6669,2000-01-04,2026-10-26,0.290975738752
+risk,full,pair_exact_interval,signed,XLE |r|,VIX,pearson,6669,2000-01-04,2026-10-26,0.473486810055
+risk,full,pair_exact_interval,signed,XLE |r|,VIX,spearman,6669,2000-01-04,2026-10-26,0.290975738752
+risk,full,all_exact_interval,signed,XLE |r|,VIX,pearson,4631,2007-05-10,2026-10-26,0.537181952429
+risk,full,all_exact_interval,signed,XLE |r|,VIX,spearman,4631,2007-05-10,2026-10-26,0.371786258555
+risk,full,native_same_end,signed,XLE |r|,OVX,pearson,4893,2007-05-10,2026-10-26,0.398215255817
+risk,full,native_same_end,signed,XLE |r|,OVX,spearman,4893,2007-05-10,2026-10-26,0.323030208839
+risk,full,pair_exact_interval,signed,XLE |r|,OVX,pearson,4893,2007-05-10,2026-10-26,0.398215255817
+risk,full,pair_exact_interval,signed,XLE |r|,OVX,spearman,4893,2007-05-10,2026-10-26,0.323030208839
+risk,full,all_exact_interval,signed,XLE |r|,OVX,pearson,4631,2007-05-10,2026-10-26,0.416859196024
+risk,full,all_exact_interval,signed,XLE |r|,OVX,spearman,4631,2007-05-10,2026-10-26,0.328397840978
+risk,full,native_same_end,signed,GPR,GPR,pearson,6787,2000-01-04,2026-10-26,1
+risk,full,native_same_end,signed,GPR,GPR,spearman,6787,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,GPR,GPR,pearson,6787,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,GPR,GPR,spearman,6787,2000-01-04,2026-10-26,1
+risk,full,all_exact_interval,signed,GPR,GPR,pearson,4631,2007-05-10,2026-10-26,1
+risk,full,all_exact_interval,signed,GPR,GPR,spearman,4631,2007-05-10,2026-10-26,1
+risk,full,native_same_end,signed,GPR,VIX,pearson,6699,2000-01-04,2026-10-26,0.059732197115
+risk,full,native_same_end,signed,GPR,VIX,spearman,6699,2000-01-04,2026-10-26,-0.0567601366815
+risk,full,pair_exact_interval,signed,GPR,VIX,pearson,6699,2000-01-04,2026-10-26,0.059732197115
+risk,full,pair_exact_interval,signed,GPR,VIX,spearman,6699,2000-01-04,2026-10-26,-0.0567601366815
+risk,full,all_exact_interval,signed,GPR,VIX,pearson,4631,2007-05-10,2026-10-26,-0.0803258866782
+risk,full,all_exact_interval,signed,GPR,VIX,spearman,4631,2007-05-10,2026-10-26,-0.103894745079
+risk,full,native_same_end,signed,GPR,OVX,pearson,4894,2007-05-10,2026-10-26,0.134832216402
+risk,full,native_same_end,signed,GPR,OVX,spearman,4894,2007-05-10,2026-10-26,0.0832292662344
+risk,full,pair_exact_interval,signed,GPR,OVX,pearson,4894,2007-05-10,2026-10-26,0.134832216402
+risk,full,pair_exact_interval,signed,GPR,OVX,spearman,4894,2007-05-10,2026-10-26,0.0832292662344
+risk,full,all_exact_interval,signed,GPR,OVX,pearson,4631,2007-05-10,2026-10-26,0.147064782563
+risk,full,all_exact_interval,signed,GPR,OVX,spearman,4631,2007-05-10,2026-10-26,0.0822738930879
+risk,full,native_same_end,signed,VIX,VIX,pearson,6699,2000-01-04,2026-10-26,1
+risk,full,native_same_end,signed,VIX,VIX,spearman,6699,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,VIX,VIX,pearson,6699,2000-01-04,2026-10-26,1
+risk,full,pair_exact_interval,signed,VIX,VIX,spearman,6699,2000-01-04,2026-10-26,1
+risk,full,all_exact_interval,signed,VIX,VIX,pearson,4631,2007-05-10,2026-10-26,1
+risk,full,all_exact_interval,signed,VIX,VIX,spearman,4631,2007-05-10,2026-10-26,1
+risk,full,native_same_end,signed,VIX,OVX,pearson,4893,2007-05-10,2026-10-26,0.666513244282
+risk,full,native_same_end,signed,VIX,OVX,spearman,4893,2007-05-10,2026-10-26,0.636788794626
+risk,full,pair_exact_interval,signed,VIX,OVX,pearson,4893,2007-05-10,2026-10-26,0.666513244282
+risk,full,pair_exact_interval,signed,VIX,OVX,spearman,4893,2007-05-10,2026-10-26,0.636788794626
+risk,full,all_exact_interval,signed,VIX,OVX,pearson,4631,2007-05-10,2026-10-26,0.682544039405
+risk,full,all_exact_interval,signed,VIX,OVX,spearman,4631,2007-05-10,2026-10-26,0.639480209827
+risk,full,native_same_end,signed,OVX,OVX,pearson,4894,2007-05-10,2026-10-26,1
+risk,full,native_same_end,signed,OVX,OVX,spearman,4894,2007-05-10,2026-10-26,1
+risk,full,pair_exact_interval,signed,OVX,OVX,pearson,4894,2007-05-10,2026-10-26,1
+risk,full,pair_exact_interval,signed,OVX,OVX,spearman,4894,2007-05-10,2026-10-26,1
+risk,full,all_exact_interval,signed,OVX,OVX,pearson,4631,2007-05-10,2026-10-26,1
+risk,full,all_exact_interval,signed,OVX,OVX,spearman,4631,2007-05-10,2026-10-26,1
+risk,full,native_same_end,signed,WTI |r|,Brent |r|,pearson,6052,2000-01-04,2026-10-26,0.617245022112
+risk,full,native_same_end,signed,WTI |r|,Brent |r|,spearman,6052,2000-01-04,2026-10-26,0.450718254938
+risk,full,pair_exact_interval,signed,WTI |r|,Brent |r|,pearson,5571,2000-01-04,2026-10-26,0.646375822132
+risk,full,pair_exact_interval,signed,WTI |r|,Brent |r|,spearman,5571,2000-01-04,2026-10-26,0.464083367258
+risk,full,all_exact_interval,signed,WTI |r|,Brent |r|,pearson,4631,2007-05-10,2026-10-26,0.6816792064
+risk,full,all_exact_interval,signed,WTI |r|,Brent |r|,spearman,4631,2007-05-10,2026-10-26,0.501863931241
+risk,full,native_same_end,signed,XLE |r|,Brent |r|,pearson,6380,2000-01-04,2026-10-26,0.297145237359
+risk,full,native_same_end,signed,XLE |r|,Brent |r|,spearman,6380,2000-01-04,2026-10-26,0.221018731265
+risk,full,pair_exact_interval,signed,XLE |r|,Brent |r|,pearson,6035,2000-01-05,2026-10-26,0.309278597503
+risk,full,pair_exact_interval,signed,XLE |r|,Brent |r|,spearman,6035,2000-01-05,2026-10-26,0.228184420999
+risk,full,all_exact_interval,signed,XLE |r|,Brent |r|,pearson,4631,2007-05-10,2026-10-26,0.368445344768
+risk,full,all_exact_interval,signed,XLE |r|,Brent |r|,spearman,4631,2007-05-10,2026-10-26,0.273246726321
+risk,full,native_same_end,signed,GPR,Brent |r|,pearson,6495,2000-01-04,2026-10-26,0.0937649163215
+risk,full,native_same_end,signed,GPR,Brent |r|,spearman,6495,2000-01-04,2026-10-26,0.0470714444539
+risk,full,pair_exact_interval,signed,GPR,Brent |r|,pearson,6495,2000-01-04,2026-10-26,0.0937649163215
+risk,full,pair_exact_interval,signed,GPR,Brent |r|,spearman,6495,2000-01-04,2026-10-26,0.0470714444539
+risk,full,all_exact_interval,signed,GPR,Brent |r|,pearson,4631,2007-05-10,2026-10-26,0.106149964079
+risk,full,all_exact_interval,signed,GPR,Brent |r|,spearman,4631,2007-05-10,2026-10-26,0.0523933336151
+risk,full,native_same_end,signed,VIX,Brent |r|,pearson,6410,2000-01-04,2026-10-26,0.282383899171
+risk,full,native_same_end,signed,VIX,Brent |r|,spearman,6410,2000-01-04,2026-10-26,0.195190605132
+risk,full,pair_exact_interval,signed,VIX,Brent |r|,pearson,6410,2000-01-04,2026-10-26,0.282383899171
+risk,full,pair_exact_interval,signed,VIX,Brent |r|,spearman,6410,2000-01-04,2026-10-26,0.195190605132
+risk,full,all_exact_interval,signed,VIX,Brent |r|,pearson,4631,2007-05-10,2026-10-26,0.333710343193
+risk,full,all_exact_interval,signed,VIX,Brent |r|,spearman,4631,2007-05-10,2026-10-26,0.233374999416
+risk,full,native_same_end,signed,OVX,Brent |r|,pearson,4851,2007-05-10,2026-10-26,0.573525353074
+risk,full,native_same_end,signed,OVX,Brent |r|,spearman,4851,2007-05-10,2026-10-26,0.362743585764
+risk,full,pair_exact_interval,signed,OVX,Brent |r|,pearson,4851,2007-05-10,2026-10-26,0.573525353074
+risk,full,pair_exact_interval,signed,OVX,Brent |r|,spearman,4851,2007-05-10,2026-10-26,0.362743585764
+risk,full,all_exact_interval,signed,OVX,Brent |r|,pearson,4631,2007-05-10,2026-10-26,0.537264433303
+risk,full,all_exact_interval,signed,OVX,Brent |r|,spearman,4631,2007-05-10,2026-10-26,0.36188920601
+risk,full,native_same_end,signed,XLE |r|,WTI |r|,pearson,6336,2000-01-04,2026-10-26,0.371666149538
+risk,full,native_same_end,signed,XLE |r|,WTI |r|,spearman,6336,2000-01-04,2026-10-26,0.284801932029
+risk,full,pair_exact_interval,signed,XLE |r|,WTI |r|,pearson,6042,2000-01-05,2026-10-26,0.392054490675
+risk,full,pair_exact_interval,signed,XLE |r|,WTI |r|,spearman,6042,2000-01-05,2026-10-26,0.29993354994
+risk,full,all_exact_interval,signed,XLE |r|,WTI |r|,pearson,4631,2007-05-10,2026-10-26,0.431633335532
+risk,full,all_exact_interval,signed,XLE |r|,WTI |r|,spearman,4631,2007-05-10,2026-10-26,0.348393643972
+risk,full,native_same_end,signed,GPR,WTI |r|,pearson,6344,2000-01-04,2026-10-26,0.0909076309674
+risk,full,native_same_end,signed,GPR,WTI |r|,spearman,6344,2000-01-04,2026-10-26,0.0358587886598
+risk,full,pair_exact_interval,signed,GPR,WTI |r|,pearson,6344,2000-01-04,2026-10-26,0.0909076309674
+risk,full,pair_exact_interval,signed,GPR,WTI |r|,spearman,6344,2000-01-04,2026-10-26,0.0358587886598
+risk,full,all_exact_interval,signed,GPR,WTI |r|,pearson,4631,2007-05-10,2026-10-26,0.0686623305628
+risk,full,all_exact_interval,signed,GPR,WTI |r|,spearman,4631,2007-05-10,2026-10-26,0.0315219942424
+risk,full,native_same_end,signed,VIX,WTI |r|,pearson,6336,2000-01-04,2026-10-26,0.328920713215
+risk,full,native_same_end,signed,VIX,WTI |r|,spearman,6336,2000-01-04,2026-10-26,0.194826193848
+risk,full,pair_exact_interval,signed,VIX,WTI |r|,pearson,6336,2000-01-04,2026-10-26,0.328920713215
+risk,full,pair_exact_interval,signed,VIX,WTI |r|,spearman,6336,2000-01-04,2026-10-26,0.194826193848
+risk,full,all_exact_interval,signed,VIX,WTI |r|,pearson,4631,2007-05-10,2026-10-26,0.391124048199
+risk,full,all_exact_interval,signed,VIX,WTI |r|,spearman,4631,2007-05-10,2026-10-26,0.244128052615
+risk,full,native_same_end,signed,OVX,WTI |r|,pearson,4825,2007-05-10,2026-10-26,0.586913968145
+risk,full,native_same_end,signed,OVX,WTI |r|,spearman,4825,2007-05-10,2026-10-26,0.388081252845
+risk,full,pair_exact_interval,signed,OVX,WTI |r|,pearson,4825,2007-05-10,2026-10-26,0.586913968145
+risk,full,pair_exact_interval,signed,OVX,WTI |r|,spearman,4825,2007-05-10,2026-10-26,0.388081252845
+risk,full,all_exact_interval,signed,OVX,WTI |r|,pearson,4631,2007-05-10,2026-10-26,0.593406678804
+risk,full,all_exact_interval,signed,OVX,WTI |r|,spearman,4631,2007-05-10,2026-10-26,0.388727152535
+risk,full,native_same_end,signed,GPR,XLE |r|,pearson,6669,2000-01-04,2026-10-26,-0.0225400199406
+risk,full,native_same_end,signed,GPR,XLE |r|,spearman,6669,2000-01-04,2026-10-26,-0.0276152559081
+risk,full,pair_exact_interval,signed,GPR,XLE |r|,pearson,6669,2000-01-04,2026-10-26,-0.0225400199406
+risk,full,pair_exact_interval,signed,GPR,XLE |r|,spearman,6669,2000-01-04,2026-10-26,-0.0276152559081
+risk,full,all_exact_interval,signed,GPR,XLE |r|,pearson,4631,2007-05-10,2026-10-26,-0.0466105723833
+risk,full,all_exact_interval,signed,GPR,XLE |r|,spearman,4631,2007-05-10,2026-10-26,-0.0293671427638
+risk,full,native_same_end,signed,VIX,XLE |r|,pearson,6669,2000-01-04,2026-10-26,0.473486810055
+risk,full,native_same_end,signed,VIX,XLE |r|,spearman,6669,2000-01-04,2026-10-26,0.290975738752
+risk,full,pair_exact_interval,signed,VIX,XLE |r|,pearson,6669,2000-01-04,2026-10-26,0.473486810055
+risk,full,pair_exact_interval,signed,VIX,XLE |r|,spearman,6669,2000-01-04,2026-10-26,0.290975738752
+risk,full,all_exact_interval,signed,VIX,XLE |r|,pearson,4631,2007-05-10,2026-10-26,0.537181952429
+risk,full,all_exact_interval,signed,VIX,XLE |r|,spearman,4631,2007-05-10,2026-10-26,0.371786258555
+risk,full,native_same_end,signed,OVX,XLE |r|,pearson,4893,2007-05-10,2026-10-26,0.398215255817
+risk,full,native_same_end,signed,OVX,XLE |r|,spearman,4893,2007-05-10,2026-10-26,0.323030208839
+risk,full,pair_exact_interval,signed,OVX,XLE |r|,pearson,4893,2007-05-10,2026-10-26,0.398215255817
+risk,full,pair_exact_interval,signed,OVX,XLE |r|,spearman,4893,2007-05-10,2026-10-26,0.323030208839
+risk,full,all_exact_interval,signed,OVX,XLE |r|,pearson,4631,2007-05-10,2026-10-26,0.416859196024
+risk,full,all_exact_interval,signed,OVX,XLE |r|,spearman,4631,2007-05-10,2026-10-26,0.328397840978
+risk,full,native_same_end,signed,VIX,GPR,pearson,6699,2000-01-04,2026-10-26,0.059732197115
+risk,full,native_same_end,signed,VIX,GPR,spearman,6699,2000-01-04,2026-10-26,-0.0567601366815
+risk,full,pair_exact_interval,signed,VIX,GPR,pearson,6699,2000-01-04,2026-10-26,0.059732197115
+risk,full,pair_exact_interval,signed,VIX,GPR,spearman,6699,2000-01-04,2026-10-26,-0.0567601366815
+risk,full,all_exact_interval,signed,VIX,GPR,pearson,4631,2007-05-10,2026-10-26,-0.0803258866782
+risk,full,all_exact_interval,signed,VIX,GPR,spearman,4631,2007-05-10,2026-10-26,-0.103894745079
+risk,full,native_same_end,signed,OVX,GPR,pearson,4894,2007-05-10,2026-10-26,0.134832216402
+risk,full,native_same_end,signed,OVX,GPR,spearman,4894,2007-05-10,2026-10-26,0.0832292662344
+risk,full,pair_exact_interval,signed,OVX,GPR,pearson,4894,2007-05-10,2026-10-26,0.134832216402
+risk,full,pair_exact_interval,signed,OVX,GPR,spearman,4894,2007-05-10,2026-10-26,0.0832292662344
+risk,full,all_exact_interval,signed,OVX,GPR,pearson,4631,2007-05-10,2026-10-26,0.147064782563
+risk,full,all_exact_interval,signed,OVX,GPR,spearman,4631,2007-05-10,2026-10-26,0.0822738930879
+risk,full,native_same_end,signed,OVX,VIX,pearson,4893,2007-05-10,2026-10-26,0.666513244282
+risk,full,native_same_end,signed,OVX,VIX,spearman,4893,2007-05-10,2026-10-26,0.636788794626
+risk,full,pair_exact_interval,signed,OVX,VIX,pearson,4893,2007-05-10,2026-10-26,0.666513244282
+risk,full,pair_exact_interval,signed,OVX,VIX,spearman,4893,2007-05-10,2026-10-26,0.636788794626
+risk,full,all_exact_interval,signed,OVX,VIX,pearson,4631,2007-05-10,2026-10-26,0.682544039405
+risk,full,all_exact_interval,signed,OVX,VIX,spearman,4631,2007-05-10,2026-10-26,0.639480209827

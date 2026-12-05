@@ -1,0 +1,293 @@
+period,left,right,design,transform,method,n,start,end,correlation
+full,WTI spot,WTI nearby linked return,same interval,signed,pearson,5338,2000-01-04,2024-04-05,0.927337992198
+full,WTI spot,WTI nearby linked return,same interval,signed,spearman,5338,2000-01-04,2024-04-05,0.961713599286
+full,WTI nearby,WTI second,within unchanged rank and contract,signed,pearson,5608,2000-01-05,2024-04-05,0.975350523019
+full,WTI nearby,WTI second,within unchanged rank and contract,signed,spearman,5608,2000-01-05,2024-04-05,0.986151228574
+full,Brent,Heating oil,same interval,signed,pearson,5526,2000-01-06,2026-10-26,0.550099248662
+full,Brent,Heating oil,same interval,signed,spearman,5526,2000-01-06,2026-10-26,0.579685396775
+full,Brent,Diesel,same interval,signed,pearson,4931,2006-06-15,2026-10-26,0.586600928265
+full,Brent,Diesel,same interval,signed,spearman,4931,2006-06-15,2026-10-26,0.599280033732
+full,Brent,RBOB linked return,same interval,signed,pearson,4452,2005-10-04,2024-04-05,0.621569491001
+full,Brent,RBOB linked return,same interval,signed,spearman,4452,2005-10-04,2024-04-05,0.593185260075
+full,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,5630,2000-01-04,2024-04-05,0.150375094879
+full,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,5630,2000-01-04,2024-04-05,0.0479892774622
+full,Brent,WTI term spread,available by return start,level vs absolute,pearson,5779,2000-01-05,2024-04-05,0.26955384384
+full,Brent,WTI term spread,available by return start,level vs absolute,spearman,5779,2000-01-05,2024-04-05,0.0428227994839
+full,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,4819,2006-06-15,2026-10-26,-0.103981938604
+full,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,4819,2006-06-15,2026-10-26,0.0302915347894
+full,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,5227,2000-01-06,2026-10-26,-0.0910270588119
+full,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,5227,2000-01-06,2026-10-26,0.0377238908819
+full,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,5552,2000-01-05,2026-10-26,-0.118240206624
+full,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,5552,2000-01-05,2026-10-26,-0.000126718906024
+full,WTI,Heating oil,same interval,signed,pearson,5635,2000-01-06,2026-10-26,0.624920660864
+full,WTI,Heating oil,same interval,signed,spearman,5635,2000-01-06,2026-10-26,0.73165452904
+full,WTI,Diesel,same interval,signed,pearson,4981,2006-06-15,2026-10-26,0.647481750829
+full,WTI,Diesel,same interval,signed,spearman,4981,2006-06-15,2026-10-26,0.733401629819
+full,WTI,RBOB linked return,same interval,signed,pearson,4432,2005-10-04,2024-04-05,0.66123470449
+full,WTI,RBOB linked return,same interval,signed,spearman,4432,2005-10-04,2024-04-05,0.749367293405
+full,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,5588,2000-01-04,2024-04-05,0.147952623648
+full,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,5588,2000-01-04,2024-04-05,0.0585423398378
+full,WTI,WTI term spread,available by return start,level vs absolute,pearson,5640,2000-01-05,2024-04-05,0.257215075367
+full,WTI,WTI term spread,available by return start,level vs absolute,spearman,5640,2000-01-05,2024-04-05,0.0539560049873
+full,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,5030,2006-06-15,2026-10-26,-0.0178109698639
+full,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,5030,2006-06-15,2026-10-26,0.0103214831676
+full,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,5793,2000-01-06,2026-10-26,-0.0116312199843
+full,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,5793,2000-01-06,2026-10-26,0.0173121362821
+full,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,6323,2000-01-05,2026-10-26,-0.039291736446
+full,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,6323,2000-01-05,2026-10-26,-0.0212136273178
+full,WTI spot,WTI nearby linked return,backwardation,signed,pearson,1875,2000-01-04,2024-04-05,0.936992572147
+full,WTI spot,WTI nearby linked return,backwardation,signed,spearman,1875,2000-01-04,2024-04-05,0.9517849677
+full,WTI spot,WTI nearby linked return,contango,signed,pearson,3386,2000-05-17,2024-02-07,0.924033067453
+full,WTI spot,WTI nearby linked return,contango,signed,spearman,3386,2000-05-17,2024-02-07,0.967062836971
+full,WTI spot,WTI nearby linked return,flat,signed,pearson,22,2000-08-22,2023-04-17,0.982902125647
+full,WTI spot,WTI nearby linked return,flat,signed,spearman,22,2000-08-22,2023-04-17,0.979672501412
+training,WTI spot,WTI nearby linked return,same interval,signed,pearson,3301,2000-01-04,2015-12-31,0.937863495024
+training,WTI spot,WTI nearby linked return,same interval,signed,spearman,3301,2000-01-04,2015-12-31,0.956714536105
+training,WTI nearby,WTI second,within unchanged rank and contract,signed,pearson,3629,2000-01-05,2015-12-31,0.976659088307
+training,WTI nearby,WTI second,within unchanged rank and contract,signed,spearman,3629,2000-01-05,2015-12-31,0.981750043526
+training,Brent,Heating oil,same interval,signed,pearson,2960,2000-01-06,2015-12-31,0.51552313317
+training,Brent,Heating oil,same interval,signed,spearman,2960,2000-01-06,2015-12-31,0.530587230237
+training,Brent,Diesel,same interval,signed,pearson,2365,2006-06-15,2015-12-31,0.575355212199
+training,Brent,Diesel,same interval,signed,spearman,2365,2006-06-15,2015-12-31,0.554970927124
+training,Brent,RBOB linked return,same interval,signed,pearson,2479,2005-10-04,2015-12-31,0.549382516266
+training,Brent,RBOB linked return,same interval,signed,spearman,2479,2005-10-04,2015-12-31,0.531028157551
+training,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,3582,2000-01-04,2015-12-31,0.087375723704
+training,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,3582,2000-01-04,2015-12-31,0.0564637282568
+training,Brent,WTI term spread,available by return start,level vs absolute,pearson,3681,2000-01-05,2015-12-31,0.101500984819
+training,Brent,WTI term spread,available by return start,level vs absolute,spearman,3681,2000-01-05,2015-12-31,0.0461882024783
+training,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,2255,2006-06-15,2015-12-31,0.0123571772355
+training,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,2255,2006-06-15,2015-12-31,0.0466068382302
+training,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,2663,2000-01-06,2015-12-31,0.0349797699991
+training,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,2663,2000-01-06,2015-12-31,0.0521510850631
+training,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,2999,2000-01-05,2015-12-31,-0.00140586752851
+training,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,2999,2000-01-05,2015-12-31,0.0081412034784
+training,WTI,Heating oil,same interval,signed,pearson,2938,2000-01-06,2015-12-31,0.662985311129
+training,WTI,Heating oil,same interval,signed,spearman,2938,2000-01-06,2015-12-31,0.756877370948
+training,WTI,Diesel,same interval,signed,pearson,2284,2006-06-15,2015-12-31,0.720342001991
+training,WTI,Diesel,same interval,signed,spearman,2284,2006-06-15,2015-12-31,0.762322370847
+training,WTI,RBOB linked return,same interval,signed,pearson,2397,2005-10-04,2015-12-31,0.742988206933
+training,WTI,RBOB linked return,same interval,signed,spearman,2397,2005-10-04,2015-12-31,0.742923270628
+training,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,3528,2000-01-04,2015-12-31,0.0847651084528
+training,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,3528,2000-01-04,2015-12-31,0.0602402423489
+training,WTI,WTI term spread,available by return start,level vs absolute,pearson,3573,2000-01-05,2015-12-31,0.104208174767
+training,WTI,WTI term spread,available by return start,level vs absolute,spearman,3573,2000-01-05,2015-12-31,0.0556464938806
+training,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,2332,2006-06-15,2015-12-31,-0.0373023017245
+training,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,2332,2006-06-15,2015-12-31,-0.00278670976052
+training,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,3095,2000-01-06,2015-12-31,-0.0192997319118
+training,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,3095,2000-01-06,2015-12-31,0.0140649059192
+training,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,3635,2000-01-05,2015-12-31,-0.0378330264981
+training,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,3635,2000-01-05,2015-12-31,-0.0176104770261
+training,WTI spot,WTI nearby linked return,backwardation,signed,pearson,1026,2000-01-04,2014-11-19,0.901909019785
+training,WTI spot,WTI nearby linked return,backwardation,signed,spearman,1026,2000-01-04,2014-11-19,0.93173955814
+training,WTI spot,WTI nearby linked return,contango,signed,pearson,2209,2000-05-17,2015-12-31,0.952697383253
+training,WTI spot,WTI nearby linked return,contango,signed,spearman,2209,2000-05-17,2015-12-31,0.967561321879
+training,WTI spot,WTI nearby linked return,flat,signed,pearson,11,2000-08-22,2014-11-14,0.97744754908
+training,WTI spot,WTI nearby linked return,flat,signed,spearman,11,2000-08-22,2014-11-14,0.972727272727
+validation,WTI spot,WTI nearby linked return,same interval,signed,pearson,973,2016-01-04,2019-12-31,0.948120658773
+validation,WTI spot,WTI nearby linked return,same interval,signed,spearman,973,2016-01-04,2019-12-31,0.95513141567
+validation,WTI nearby,WTI second,within unchanged rank and contract,signed,pearson,962,2016-01-04,2019-12-31,0.995308976442
+validation,WTI nearby,WTI second,within unchanged rank and contract,signed,spearman,962,2016-01-04,2019-12-31,0.995501230251
+validation,Brent,Heating oil,same interval,signed,pearson,969,2016-01-04,2019-12-31,0.626564397533
+validation,Brent,Heating oil,same interval,signed,spearman,969,2016-01-04,2019-12-31,0.611850705701
+validation,Brent,Diesel,same interval,signed,pearson,969,2016-01-04,2019-12-31,0.679765644178
+validation,Brent,Diesel,same interval,signed,spearman,969,2016-01-04,2019-12-31,0.636314682018
+validation,Brent,RBOB linked return,same interval,signed,pearson,967,2016-01-04,2019-12-31,0.610416853243
+validation,Brent,RBOB linked return,same interval,signed,spearman,967,2016-01-04,2019-12-31,0.565566027086
+validation,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,998,2016-01-04,2019-12-31,0.210865553389
+validation,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,998,2016-01-04,2019-12-31,0.124570226096
+validation,Brent,WTI term spread,available by return start,level vs absolute,pearson,1020,2016-01-04,2019-12-31,0.218653598061
+validation,Brent,WTI term spread,available by return start,level vs absolute,spearman,1020,2016-01-04,2019-12-31,0.140677926484
+validation,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,969,2016-01-04,2019-12-31,0.0220959073493
+validation,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,969,2016-01-04,2019-12-31,-0.00313156029188
+validation,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,969,2016-01-04,2019-12-31,0.0193145145375
+validation,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,969,2016-01-04,2019-12-31,-0.0107792576609
+validation,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,968,2016-01-04,2019-12-31,-0.0429451688165
+validation,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,968,2016-01-04,2019-12-31,-0.0435736840687
+validation,WTI,Heating oil,same interval,signed,pearson,999,2016-01-04,2019-12-31,0.743817796458
+validation,WTI,Heating oil,same interval,signed,spearman,999,2016-01-04,2019-12-31,0.757277682296
+validation,WTI,Diesel,same interval,signed,pearson,999,2016-01-04,2019-12-31,0.807049326188
+validation,WTI,Diesel,same interval,signed,spearman,999,2016-01-04,2019-12-31,0.783727092196
+validation,WTI,RBOB linked return,same interval,signed,pearson,971,2016-01-04,2019-12-31,0.733517511003
+validation,WTI,RBOB linked return,same interval,signed,spearman,971,2016-01-04,2019-12-31,0.725175414698
+validation,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,994,2016-01-04,2019-12-31,0.246901811862
+validation,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,994,2016-01-04,2019-12-31,0.182209385271
+validation,WTI,WTI term spread,available by return start,level vs absolute,pearson,1001,2016-01-04,2019-12-31,0.241125335386
+validation,WTI,WTI term spread,available by return start,level vs absolute,spearman,1001,2016-01-04,2019-12-31,0.18684621153
+validation,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,999,2016-01-04,2019-12-31,0.0196550110327
+validation,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,999,2016-01-04,2019-12-31,0.00852440585572
+validation,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,999,2016-01-04,2019-12-31,0.021537759318
+validation,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,999,2016-01-04,2019-12-31,0.00869644247463
+validation,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,999,2016-01-04,2019-12-31,-0.0131378842123
+validation,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,999,2016-01-04,2019-12-31,-0.01957980664
+validation,WTI spot,WTI nearby linked return,backwardation,signed,pearson,247,2017-12-13,2019-12-31,0.930031846399
+validation,WTI spot,WTI nearby linked return,backwardation,signed,spearman,247,2017-12-13,2019-12-31,0.93966544243
+validation,WTI spot,WTI nearby linked return,contango,signed,pearson,718,2016-01-04,2019-11-19,0.952768615045
+validation,WTI spot,WTI nearby linked return,contango,signed,spearman,718,2016-01-04,2019-11-19,0.959869154069
+validation,WTI spot,WTI nearby linked return,flat,signed,pearson,8,2017-11-22,2019-11-07,0.99247664242
+validation,WTI spot,WTI nearby linked return,flat,signed,spearman,8,2017-11-22,2019-11-07,0.97619047619
+later,WTI spot,WTI nearby linked return,same interval,signed,pearson,1064,2020-01-02,2024-04-05,0.909054136173
+later,WTI spot,WTI nearby linked return,same interval,signed,spearman,1064,2020-01-02,2024-04-05,0.980535183413
+later,WTI nearby,WTI second,within unchanged rank and contract,signed,pearson,1017,2020-01-02,2024-04-05,0.966305556857
+later,WTI nearby,WTI second,within unchanged rank and contract,signed,spearman,1017,2020-01-02,2024-04-05,0.992176669742
+later,Brent,Heating oil,same interval,signed,pearson,1597,2020-01-02,2026-10-26,0.567253270232
+later,Brent,Heating oil,same interval,signed,spearman,1597,2020-01-02,2026-10-26,0.636463573779
+later,Brent,Diesel,same interval,signed,pearson,1597,2020-01-02,2026-10-26,0.574969585938
+later,Brent,Diesel,same interval,signed,spearman,1597,2020-01-02,2026-10-26,0.630613397061
+later,Brent,RBOB linked return,same interval,signed,pearson,1006,2020-01-02,2024-04-05,0.699757001296
+later,Brent,RBOB linked return,same interval,signed,spearman,1006,2020-01-02,2024-04-05,0.73369477907
+later,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,1050,2020-01-02,2024-04-05,0.232266821429
+later,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,1050,2020-01-02,2024-04-05,0.085470659825
+later,Brent,WTI term spread,available by return start,level vs absolute,pearson,1078,2020-01-02,2024-04-05,0.45257195102
+later,Brent,WTI term spread,available by return start,level vs absolute,spearman,1078,2020-01-02,2024-04-05,0.074614569031
+later,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,1595,2020-01-02,2026-10-26,-0.145007111994
+later,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,1595,2020-01-02,2026-10-26,0.0270627235115
+later,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,1595,2020-01-02,2026-10-26,-0.143042370254
+later,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,1595,2020-01-02,2026-10-26,0.0425054488005
+later,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,1585,2020-01-02,2026-10-26,-0.19850259527
+later,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,1585,2020-01-02,2026-10-26,0.00631943427869
+later,WTI,Heating oil,same interval,signed,pearson,1698,2020-01-02,2026-10-26,0.563857010403
+later,WTI,Heating oil,same interval,signed,spearman,1698,2020-01-02,2026-10-26,0.683966890782
+later,WTI,Diesel,same interval,signed,pearson,1698,2020-01-02,2026-10-26,0.567186424941
+later,WTI,Diesel,same interval,signed,spearman,1698,2020-01-02,2026-10-26,0.679492492976
+later,WTI,RBOB linked return,same interval,signed,pearson,1064,2020-01-02,2024-04-05,0.562971279831
+later,WTI,RBOB linked return,same interval,signed,spearman,1064,2020-01-02,2024-04-05,0.770138261176
+later,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,1066,2020-01-02,2024-04-05,0.313290564396
+later,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,1066,2020-01-02,2024-04-05,0.0663420408007
+later,WTI,WTI term spread,available by return start,level vs absolute,pearson,1066,2020-01-02,2024-04-05,0.4445103331
+later,WTI,WTI term spread,available by return start,level vs absolute,spearman,1066,2020-01-02,2024-04-05,0.0620227504449
+later,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,1699,2020-01-02,2026-10-26,-0.0164333392461
+later,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,1699,2020-01-02,2026-10-26,0.0261833175739
+later,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,1699,2020-01-02,2026-10-26,-0.0122037122913
+later,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,1699,2020-01-02,2026-10-26,0.0278026133865
+later,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,1689,2020-01-02,2026-10-26,-0.047669133446
+later,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,1689,2020-01-02,2026-10-26,-0.0317758445011
+later,WTI spot,WTI nearby linked return,backwardation,signed,pearson,602,2020-01-02,2024-04-05,0.990294971854
+later,WTI spot,WTI nearby linked return,backwardation,signed,spearman,602,2020-01-02,2024-04-05,0.98586493358
+later,WTI spot,WTI nearby linked return,contango,signed,pearson,459,2020-01-14,2024-02-07,0.885273843705
+later,WTI spot,WTI nearby linked return,contango,signed,spearman,459,2020-01-14,2024-02-07,0.973819008387
+later,WTI spot,WTI nearby linked return,flat,signed,pearson,3,2020-01-13,2023-04-17,0.998991001695
+later,WTI spot,WTI nearby linked return,flat,signed,spearman,3,2020-01-13,2023-04-17,1
+financial_crisis,WTI spot,WTI nearby linked return,same interval,signed,pearson,501,2008-01-02,2009-12-31,0.950138321914
+financial_crisis,WTI spot,WTI nearby linked return,same interval,signed,spearman,501,2008-01-02,2009-12-31,0.97132180261
+financial_crisis,WTI nearby,WTI second,within unchanged rank and contract,signed,pearson,481,2008-01-02,2009-12-31,0.950486174684
+financial_crisis,WTI nearby,WTI second,within unchanged rank and contract,signed,spearman,481,2008-01-02,2009-12-31,0.959645465408
+financial_crisis,Brent,Heating oil,same interval,signed,pearson,503,2008-01-02,2009-12-31,0.618710930677
+financial_crisis,Brent,Heating oil,same interval,signed,spearman,503,2008-01-02,2009-12-31,0.616844988394
+financial_crisis,Brent,Diesel,same interval,signed,pearson,505,2008-01-02,2009-12-31,0.609385700718
+financial_crisis,Brent,Diesel,same interval,signed,spearman,505,2008-01-02,2009-12-31,0.609444357919
+financial_crisis,Brent,RBOB linked return,same interval,signed,pearson,505,2008-01-02,2009-12-31,0.596336430874
+financial_crisis,Brent,RBOB linked return,same interval,signed,spearman,505,2008-01-02,2009-12-31,0.593536658814
+financial_crisis,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,505,2008-01-02,2009-12-31,0.197415346919
+financial_crisis,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,505,2008-01-02,2009-12-31,0.181239619768
+financial_crisis,Brent,WTI term spread,available by return start,level vs absolute,pearson,505,2008-01-02,2009-12-31,0.260261523355
+financial_crisis,Brent,WTI term spread,available by return start,level vs absolute,spearman,505,2008-01-02,2009-12-31,0.165685144746
+financial_crisis,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,501,2008-01-02,2009-12-31,-0.0278455320108
+financial_crisis,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,501,2008-01-02,2009-12-31,-0.0118496640346
+financial_crisis,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,501,2008-01-02,2009-12-31,-0.0237343718836
+financial_crisis,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,501,2008-01-02,2009-12-31,0.00420927291085
+financial_crisis,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,501,2008-01-02,2009-12-31,-0.0257316720431
+financial_crisis,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,501,2008-01-02,2009-12-31,-0.0422038158867
+financial_crisis,WTI,Heating oil,same interval,signed,pearson,502,2008-01-02,2009-12-31,0.734342160848
+financial_crisis,WTI,Heating oil,same interval,signed,spearman,502,2008-01-02,2009-12-31,0.820514943863
+financial_crisis,WTI,Diesel,same interval,signed,pearson,501,2008-01-02,2009-12-31,0.714908442948
+financial_crisis,WTI,Diesel,same interval,signed,spearman,501,2008-01-02,2009-12-31,0.806347229199
+financial_crisis,WTI,RBOB linked return,same interval,signed,pearson,501,2008-01-02,2009-12-31,0.790794379691
+financial_crisis,WTI,RBOB linked return,same interval,signed,spearman,501,2008-01-02,2009-12-31,0.82833388156
+financial_crisis,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,503,2008-01-02,2009-12-31,0.155084040261
+financial_crisis,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,503,2008-01-02,2009-12-31,0.194197347771
+financial_crisis,WTI,WTI term spread,available by return start,level vs absolute,pearson,503,2008-01-02,2009-12-31,0.248693052445
+financial_crisis,WTI,WTI term spread,available by return start,level vs absolute,spearman,503,2008-01-02,2009-12-31,0.175179929632
+financial_crisis,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,503,2008-01-02,2009-12-31,-0.0852317705706
+financial_crisis,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,503,2008-01-02,2009-12-31,-0.0654446501786
+financial_crisis,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,503,2008-01-02,2009-12-31,-0.0701762723122
+financial_crisis,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,503,2008-01-02,2009-12-31,-0.0353465608898
+financial_crisis,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,503,2008-01-02,2009-12-31,-0.157223275846
+financial_crisis,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,503,2008-01-02,2009-12-31,-0.0740549186314
+financial_crisis,WTI spot,WTI nearby linked return,backwardation,signed,pearson,109,2008-01-02,2008-11-20,0.947395625682
+financial_crisis,WTI spot,WTI nearby linked return,backwardation,signed,spearman,109,2008-01-02,2008-11-20,0.990686683347
+financial_crisis,WTI spot,WTI nearby linked return,contango,signed,pearson,391,2008-02-01,2009-12-31,0.951862173704
+financial_crisis,WTI spot,WTI nearby linked return,contango,signed,spearman,391,2008-02-01,2009-12-31,0.968788518752
+financial_crisis,WTI spot,WTI nearby linked return,flat,signed,pearson,1,2008-02-08,2008-02-08,
+financial_crisis,WTI spot,WTI nearby linked return,flat,signed,spearman,1,2008-02-08,2008-02-08,
+covid,WTI spot,WTI nearby linked return,same interval,signed,pearson,250,2020-01-02,2020-12-31,0.87518247423
+covid,WTI spot,WTI nearby linked return,same interval,signed,spearman,250,2020-01-02,2020-12-31,0.959927576372
+covid,WTI nearby,WTI second,within unchanged rank and contract,signed,pearson,238,2020-01-02,2020-12-31,0.949579852701
+covid,WTI nearby,WTI second,within unchanged rank and contract,signed,spearman,238,2020-01-02,2020-12-31,0.979077253936
+covid,Brent,Heating oil,same interval,signed,pearson,241,2020-01-02,2020-12-31,0.625395006633
+covid,Brent,Heating oil,same interval,signed,spearman,241,2020-01-02,2020-12-31,0.721489304292
+covid,Brent,Diesel,same interval,signed,pearson,241,2020-01-02,2020-12-31,0.637620451213
+covid,Brent,Diesel,same interval,signed,spearman,241,2020-01-02,2020-12-31,0.716919769684
+covid,Brent,RBOB linked return,same interval,signed,pearson,241,2020-01-02,2020-12-31,0.678942954427
+covid,Brent,RBOB linked return,same interval,signed,spearman,241,2020-01-02,2020-12-31,0.720319074174
+covid,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,249,2020-01-02,2020-12-31,0.24477059624
+covid,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,249,2020-01-02,2020-12-31,0.422558851555
+covid,Brent,WTI term spread,available by return start,level vs absolute,pearson,255,2020-01-02,2020-12-31,0.528893713025
+covid,Brent,WTI term spread,available by return start,level vs absolute,spearman,255,2020-01-02,2020-12-31,0.412736681757
+covid,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,241,2020-01-02,2020-12-31,-0.398991822475
+covid,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,241,2020-01-02,2020-12-31,0.0236090812469
+covid,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,241,2020-01-02,2020-12-31,-0.396145877134
+covid,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,241,2020-01-02,2020-12-31,0.0330608943378
+covid,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,241,2020-01-02,2020-12-31,-0.376043048047
+covid,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,241,2020-01-02,2020-12-31,0.00693350925374
+covid,WTI,Heating oil,same interval,signed,pearson,250,2020-01-02,2020-12-31,0.56823613139
+covid,WTI,Heating oil,same interval,signed,spearman,250,2020-01-02,2020-12-31,0.71223934083
+covid,WTI,Diesel,same interval,signed,pearson,250,2020-01-02,2020-12-31,0.572356602476
+covid,WTI,Diesel,same interval,signed,spearman,250,2020-01-02,2020-12-31,0.717628436763
+covid,WTI,RBOB linked return,same interval,signed,pearson,250,2020-01-02,2020-12-31,0.42828509632
+covid,WTI,RBOB linked return,same interval,signed,spearman,250,2020-01-02,2020-12-31,0.661378761878
+covid,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,250,2020-01-02,2020-12-31,0.485010297348
+covid,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,250,2020-01-02,2020-12-31,0.433281146957
+covid,WTI,WTI term spread,available by return start,level vs absolute,pearson,250,2020-01-02,2020-12-31,0.521008072004
+covid,WTI,WTI term spread,available by return start,level vs absolute,spearman,250,2020-01-02,2020-12-31,0.414535431003
+covid,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,250,2020-01-02,2020-12-31,-0.13488101628
+covid,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,250,2020-01-02,2020-12-31,0.0752834693521
+covid,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,250,2020-01-02,2020-12-31,-0.13691053957
+covid,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,250,2020-01-02,2020-12-31,0.0827887797841
+covid,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,250,2020-01-02,2020-12-31,-0.168280684086
+covid,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,250,2020-01-02,2020-12-31,-0.0253536995458
+covid,WTI spot,WTI nearby linked return,backwardation,signed,pearson,10,2020-01-02,2020-07-21,0.997338685063
+covid,WTI spot,WTI nearby linked return,backwardation,signed,spearman,10,2020-01-02,2020-07-21,0.987878787879
+covid,WTI spot,WTI nearby linked return,contango,signed,pearson,239,2020-01-14,2020-12-31,0.874134911733
+covid,WTI spot,WTI nearby linked return,contango,signed,spearman,239,2020-01-14,2020-12-31,0.958450123117
+covid,WTI spot,WTI nearby linked return,flat,signed,pearson,1,2020-01-13,2020-01-13,
+covid,WTI spot,WTI nearby linked return,flat,signed,spearman,1,2020-01-13,2020-01-13,
+energy_crisis,WTI spot,WTI nearby linked return,same interval,signed,pearson,251,2022-01-03,2022-12-30,0.988237437673
+energy_crisis,WTI spot,WTI nearby linked return,same interval,signed,spearman,251,2022-01-03,2022-12-30,0.982469360653
+energy_crisis,WTI nearby,WTI second,within unchanged rank and contract,signed,pearson,239,2022-01-03,2022-12-30,0.997075628493
+energy_crisis,WTI nearby,WTI second,within unchanged rank and contract,signed,spearman,239,2022-01-03,2022-12-30,0.995930171232
+energy_crisis,Brent,Heating oil,same interval,signed,pearson,228,2022-01-03,2022-12-30,0.506275453585
+energy_crisis,Brent,Heating oil,same interval,signed,spearman,228,2022-01-03,2022-12-30,0.500920847605
+energy_crisis,Brent,Diesel,same interval,signed,pearson,228,2022-01-03,2022-12-30,0.491955773278
+energy_crisis,Brent,Diesel,same interval,signed,spearman,228,2022-01-03,2022-12-30,0.469521918603
+energy_crisis,Brent,RBOB linked return,same interval,signed,pearson,232,2022-01-03,2022-12-30,0.784146256737
+energy_crisis,Brent,RBOB linked return,same interval,signed,spearman,232,2022-01-03,2022-12-30,0.759714312622
+energy_crisis,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,245,2022-01-03,2022-12-30,-0.192314672202
+energy_crisis,Brent,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,245,2022-01-03,2022-12-30,-0.106428133286
+energy_crisis,Brent,WTI term spread,available by return start,level vs absolute,pearson,252,2022-01-03,2022-12-30,-0.188845358653
+energy_crisis,Brent,WTI term spread,available by return start,level vs absolute,spearman,252,2022-01-03,2022-12-30,-0.120717850575
+energy_crisis,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,228,2022-01-03,2022-12-30,-0.0360005493977
+energy_crisis,Brent,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,228,2022-01-03,2022-12-30,0.0176221667722
+energy_crisis,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,228,2022-01-03,2022-12-30,-0.00878270348492
+energy_crisis,Brent,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,228,2022-01-03,2022-12-30,0.0746458609444
+energy_crisis,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,224,2022-01-03,2022-12-30,0.129332815114
+energy_crisis,Brent,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,224,2022-01-03,2022-12-30,0.0699973681387
+energy_crisis,WTI,Heating oil,same interval,signed,pearson,247,2022-01-03,2022-12-30,0.524740450186
+energy_crisis,WTI,Heating oil,same interval,signed,spearman,247,2022-01-03,2022-12-30,0.531606367601
+energy_crisis,WTI,Diesel,same interval,signed,pearson,247,2022-01-03,2022-12-30,0.506843900092
+energy_crisis,WTI,Diesel,same interval,signed,spearman,247,2022-01-03,2022-12-30,0.492497000293
+energy_crisis,WTI,RBOB linked return,same interval,signed,pearson,251,2022-01-03,2022-12-30,0.839355415464
+energy_crisis,WTI,RBOB linked return,same interval,signed,spearman,251,2022-01-03,2022-12-30,0.821535192563
+energy_crisis,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,pearson,251,2022-01-03,2022-12-30,-0.202546856798
+energy_crisis,WTI,WTI term spread,"same date, absolute oil return",level vs absolute,spearman,251,2022-01-03,2022-12-30,-0.120072177973
+energy_crisis,WTI,WTI term spread,available by return start,level vs absolute,pearson,251,2022-01-03,2022-12-30,-0.217296151973
+energy_crisis,WTI,WTI term spread,available by return start,level vs absolute,spearman,251,2022-01-03,2022-12-30,-0.132783594075
+energy_crisis,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,247,2022-01-03,2022-12-30,-0.0304944421587
+energy_crisis,WTI,diesel_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,247,2022-01-03,2022-12-30,0.0318658870246
+energy_crisis,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,247,2022-01-03,2022-12-30,-0.00350924427844
+energy_crisis,WTI,heating_oil_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,247,2022-01-03,2022-12-30,0.0776326296424
+energy_crisis,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,pearson,243,2022-01-03,2022-12-30,0.0305224999319
+energy_crisis,WTI,gasoline_spot_minus_wti_usd_bbl,matched change in USD/barrel,change vs absolute,spearman,243,2022-01-03,2022-12-30,0.00599512637247
+energy_crisis,WTI spot,WTI nearby linked return,backwardation,signed,pearson,225,2022-01-03,2022-12-22,0.987835126683
+energy_crisis,WTI spot,WTI nearby linked return,backwardation,signed,spearman,225,2022-01-03,2022-12-22,0.98144437421
+energy_crisis,WTI spot,WTI nearby linked return,contango,signed,pearson,26,2022-08-22,2022-12-30,0.995870883539
+energy_crisis,WTI spot,WTI nearby linked return,contango,signed,spearman,26,2022-08-22,2022-12-30,0.987692307692

@@ -1,0 +1,43 @@
+sample,period,n,start,end
+Brent maximum,full,6495,2000-01-04,2026-10-26
+Brent maximum,training,3750,2000-01-04,2015-12-31
+Brent maximum,validation,1020,2016-01-04,2019-12-31
+Brent maximum,later,1725,2020-01-02,2026-10-26
+Brent maximum,financial_crisis,505,2008-01-02,2009-12-31
+Brent maximum,covid,255,2020-01-02,2020-12-31
+Brent maximum,energy_crisis,252,2022-01-03,2022-12-30
+Brent common GPR/VIX,full,6410,2000-01-04,2026-10-26
+Brent common GPR/VIX,training,3699,2000-01-04,2015-12-31
+Brent common GPR/VIX,validation,999,2016-01-04,2019-12-31
+Brent common GPR/VIX,later,1712,2020-01-02,2026-10-26
+Brent common GPR/VIX,financial_crisis,505,2008-01-02,2009-12-31
+Brent common GPR/VIX,covid,250,2020-01-02,2020-12-31
+Brent common GPR/VIX,energy_crisis,250,2022-01-03,2022-12-30
+WTI study sample,full,6336,2000-01-04,2026-10-26
+WTI study sample,training,3633,2000-01-04,2015-12-31
+WTI study sample,validation,1000,2016-01-04,2019-12-31
+WTI study sample,later,1703,2020-01-02,2026-10-26
+WTI study sample,financial_crisis,503,2008-01-02,2009-12-31
+WTI study sample,covid,250,2020-01-02,2020-12-31
+WTI study sample,energy_crisis,251,2022-01-03,2022-12-30
+Stage 17 four exact intervals,full,4712,2000-02-28,2026-10-26
+Stage 17 four exact intervals,training,2161,2000-02-28,2015-12-31
+Stage 17 four exact intervals,validation,959,2016-01-05,2019-12-31
+Stage 17 four exact intervals,later,1592,2020-01-02,2026-10-26
+Stage 17 four exact intervals,financial_crisis,501,2008-01-02,2009-12-31
+Stage 17 four exact intervals,covid,239,2020-01-02,2020-12-31
+Stage 17 four exact intervals,energy_crisis,230,2022-01-03,2022-12-30
+Stage 17 six exact intervals,full,4649,2004-09-14,2026-10-26
+Stage 17 six exact intervals,training,2101,2004-09-14,2015-12-31
+Stage 17 six exact intervals,validation,958,2016-01-05,2019-12-31
+Stage 17 six exact intervals,later,1590,2020-01-02,2026-10-26
+Stage 17 six exact intervals,financial_crisis,501,2008-01-02,2009-12-31
+Stage 17 six exact intervals,covid,239,2020-01-02,2020-12-31
+Stage 17 six exact intervals,energy_crisis,228,2022-01-03,2022-12-30
+Stage 17 six same end only,full,4914,2004-01-14,2026-10-26
+Stage 17 six same end only,training,2252,2004-01-14,2015-12-31
+Stage 17 six same end only,validation,993,2016-01-04,2019-12-31
+Stage 17 six same end only,later,1669,2020-01-02,2026-10-26
+Stage 17 six same end only,financial_crisis,503,2008-01-02,2009-12-31
+Stage 17 six same end only,covid,247,2020-01-02,2020-12-31
+Stage 17 six same end only,energy_crisis,243,2022-01-03,2022-12-30

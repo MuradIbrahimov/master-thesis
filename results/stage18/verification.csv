@@ -1,0 +1,22 @@
+check,status,detail
+All existing Stage 1–17 workspace bytes,pass,1558 pre-existing paths checked against 45a240c712fd97332d9500971764efff1d310eff; changed: []
+Stage 17 verification replay,pass,59 Stage 17 checks and cached rebuild
+"Matrix symmetry, counts and nonconstant diagonals",pass,"168 matrices, 0 mismatches"
+Independent interval endpoint join,pass,"4,712 four-market and 4,649 six-market rows"
+"Independent Pearson, Spearman and pair counts",pass,"1890 unique market cells across periods, scales and samples"
+Risk matrix values on six common dates,pass,"72 independently recomputed cells on 4,631 dates"
+Rolling trailing windows,pass,99 endpoints checked with SciPy and backdated windows
+Posterior probability coverage and M1 archive replay,pass,"66,231 posterior rows, max M1 archived prior/moment discrepancy 1e-10"
+"Regime bins, matched returns and exclusions",pass,84 occupancy cells and signed full-sample conditional correlations
+Predictors available by the original return start,pass,"105,140 dated predictor-return pairs, futures stop 2024-04-05"
+Native-frequency predictors before next full period,pass,"12,348 release-aligned period pairs, 0 duplicate outcomes per specification"
+"XLE split, distribution and series separation",pass,Verified the two-for-one split from raw issuer NAV and checked positive dividends and adjusted closes
+Production volumes and chart units,pass,63 annual totals independently recomputed from EIA monthly rates and calendar days
+"Futures linked returns, negative prices and matched spot correlation",pass,5338 exact WTI spot and futures return intervals
+Reproducible moving-block interval,pass,"200 intervals; independently replayed 2,000 draws for the paired XLE contrast"
+Spillover normalization and orientation,pass,421 mean FEVD matrices with row receiver and column shock
+VAR fit diagnostics and sample adequacy,pass,4398 primary six-market windows; 25 rejected sensitivity windows in diagnostics
+Independent VAR and generalized FEVD replay,pass,Three six-market windows recalculated with unscaled statsmodels VAR; max difference 4.82e-11 pp
+Stage 12 connectedness reproduced,pass,"Confirmed 4,884 archived windows and direction statistics"
+"Figure files, vector and raster exports, and source links",pass,32 verified figure files with registered sources and hashes
+Independent figure volatility and production values,pass,XLE March 2020 monthly RMS recomputed from native returns; production volume and units checked separately
