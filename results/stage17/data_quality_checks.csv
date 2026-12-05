@@ -1,0 +1,50 @@
+check,status,detail
+brent nonpositive quotes,reviewed,none
+wti nonpositive quotes,reviewed,2020-04-20
+wti futures absolute log return at least 15%,retained for review,2001-09-24; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-03-09; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-03-18; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-03-19; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-04-02; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-04-22; inferred roll=True; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-04-23; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-04-27; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-04-29; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-04-30; inferred roll=False; settlement pair retained
+wti futures absolute log return at least 15%,retained for review,2020-05-05; inferred roll=False; settlement pair retained
+distillate futures absolute log return at least 15%,retained for review,2020-03-09; inferred roll=False; settlement pair retained
+distillate futures absolute log return at least 15%,retained for review,2020-04-21; inferred roll=False; settlement pair retained
+distillate futures absolute log return at least 15%,retained for review,2022-03-09; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2015-10-21; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2020-03-09; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2020-03-12; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2020-03-16; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2020-03-23; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2020-03-25; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2020-04-02; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2020-04-21; inferred roll=False; settlement pair retained
+rbob futures absolute log return at least 15%,retained for review,2020-04-22; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2000-12-04; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2001-01-02; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2001-01-17; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2001-02-05; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2003-02-24; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2004-11-24; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2018-11-14; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2018-11-15; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2020-08-03; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2022-01-27; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2022-06-14; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2022-06-30; inferred roll=False; settlement pair retained
+gas futures absolute log return at least 15%,retained for review,2023-03-06; inferred roll=False; settlement pair retained
+XLE NAV absolute return at least 15%,retained for review,2008-10-13
+XLE NAV absolute return at least 15%,retained for review,2008-10-15
+XLE NAV absolute return at least 15%,retained for review,2020-03-09
+XLE NAV absolute return at least 15%,retained for review,2020-03-24
+XOP NAV absolute return at least 15%,retained for review,2008-10-13
+XOP NAV absolute return at least 15%,retained for review,2008-10-15
+XOP NAV absolute return at least 15%,retained for review,2008-11-20
+XOP NAV absolute return at least 15%,retained for review,2020-03-09
+XOP NAV absolute return at least 15%,retained for review,2020-03-13
+XOP NAV absolute return at least 15%,retained for review,2020-11-09
+XOP nonpositive issuer NAV,raw retained; return unavailable,2006-06-19

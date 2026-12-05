@@ -42,3 +42,7 @@ data/stage12/xle_adjusted_prices.csv
 data/stage12/xle_price_return_audit.csv
 data/stage13/OPECshocks_shared_Jun23.xlsx
 data/stage13/OPECshocks_shared_Jun25.xlsx
+
+# Stage 17 local source snapshots and panels can include controlled data.
+/data/stage17/
+/results/stage17/source_failures_local.csv

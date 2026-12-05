@@ -73,3 +73,15 @@ The Stage 14B full verifier expects 30 completed outer tests each for B and C. T
 The Stage 14 pilot recorded roughly 23–31 seconds per outer fit pair and 20–27 seconds per inner draw, depending on the data-generating process. The 400 × 199 proposal was projected at roughly 36–51 idealized 12-worker hours **per DGP**. The achieved design includes 1,850 additional outer checkpoints, 1,421 Stage 14B extension draws, 198 Stage 14C Student-t empirical bootstrap attempts and 1,680 Stage 16 bootstrap checkpoints. The achieved end-to-end wall time will depend on hardware, worker count and optimizer convergence. [Archived pilot timing](results/14_simulation/pilot_runtime.csv) · [Archive inventory](docs/archives.csv)
 
 Allow disk space for Git objects, roughly 1.1 GB of LFS content, a separate work copy and the numerical environment. Archived verification and figure rendering have lower computational cost than optimization or bootstrap reruns. See the [verification report](docs/VERIFICATION.md) for completed and pending checks.
+
+## Stage 17 data preparation
+
+Use the existing pinned Python environment. Stage 17 writes its snapshots and panels under the ignored `data/stage17/` directory and its coverage and check ledgers under `results/stage17/`. Pass the same authorized-input directory to both commands that take `--authorized`. The inputs are the pinned VIX, OVX and XLE files listed in [Data availability](DATA_AVAILABILITY.md).
+
+```powershell
+python code/stage17/collect_data.py
+python code/stage17/prepare_panels.py --authorized ../master_thesis_authorized_evidence
+python code/stage17/verify_data.py --rebuild --authorized ../master_thesis_authorized_evidence
+```
+
+Keep the raw snapshots and `data/stage17/raw/manifest.json` together for an exact replay. The collector reuses verified snapshots and can retry unavailable downloads with `--retry-unavailable`. Live downloads can contain revisions, and provider access can change. Coverage and remaining acquisition gaps are listed in the [Stage 17 report](results/stage17/REPORT.md).

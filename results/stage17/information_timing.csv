@@ -1,0 +1,57 @@
+variable,frequency,timing_rule,archive_release_dates,vintage_availability,original_source_url
+us_crude,M,psm_76_days,2,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/MCRFPUS2m.xls
+us_petroleum_demand,M,psm_76_days,2,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/MTTUPUS2m.xls
+us_refinery_utilization,W,weekly_14_days,458,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/WPULEUS3w.xls
+us_crude_stocks,W,weekly_14_days,458,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls
+us_distillate_stocks,W,weekly_14_days,458,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/WDISTUS1w.xls
+us_ulsd_output,M,psm_76_days,2,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/MD0RP_NUS_2m.xls
+diesel_spot,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_Y35NY_DPGd.xls
+heating_oil_spot,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2F_PF4_Y35NY_DPGd.xls
+gasoline_spot,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://api.eia.gov/v2/petroleum/pri/spt/data/
+wti_front,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/RCLC1d.xls
+wti_second,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/pet/hist_xls/RCLC2d.xls
+distillate_front,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://api.eia.gov/v2/petroleum/pri/fut/data/
+distillate_second,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://api.eia.gov/v2/petroleum/pri/fut/data/
+rbob_front,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://api.eia.gov/v2/petroleum/pri/fut/data/
+rbob_second,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://api.eia.gov/v2/petroleum/pri/fut/data/
+gas_front,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/ng/hist_xls/RNGC1d.xls
+gas_second,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/dnav/ng/hist_xls/RNGC2d.xls
+usd_broad,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/DTWEXBGS
+usd_broad_legacy,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/DTWEXB
+effr,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/DFF
+fed_target_upper,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/DFEDTARU
+fed_target_lower,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/DFEDTARL
+fed_target_pre2008,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/DFEDTAR
+treasury_2y,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/DGS2
+treasury_10y,D,two_weekdays,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/DGS10
+us_cpi,M,macro_65_days,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/CPIAUCSL
+us_indpro,M,macro_65_days,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/INDPRO
+us_nonfarm,M,macro_65_days,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/PAYEMS
+us_unemployment,M,macro_65_days,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/UNRATE
+china_cli,M,macro_65_days,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/CHNLOLITONOSTSAM
+vix,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/VIXCLS
+ovx,D,next_calendar_day,0,Revised download. Historical values as initially published were not reconstructed.,https://fred.stlouisfed.org/series/OVXCLS
+us_crude_stocks_first_print,W,weekly_14_days,458,Archived initial value and release date,https://www.eia.gov/petroleum/supply/weekly/archive/
+world_oil_demand_annual,A,annual_370_days,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/international/data/
+world_crude,M,international_150_days,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/international/data/
+world_liquids_output,M,international_150_days,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/international/data/
+opec_fixed_crude,M,international_150_days,0,Revised download. Historical values as initially published were not reconstructed.,https://www.eia.gov/international/data/
+world_oil_demand_steo,M,single_vintage_only,0,"October 6, 2026 edition, retrospective historical columns; excluded from historical predictor joins",https://www.eia.gov/outlooks/steo/archives/oct26_base.xlsx
+opec_crude_steo,M,single_vintage_only,0,"October 6, 2026 edition, retrospective historical columns; excluded from historical predictor joins",https://www.eia.gov/outlooks/steo/archives/oct26_base.xlsx
+opec_spare_steo,M,single_vintage_only,0,"October 6, 2026 edition, retrospective historical columns; excluded from historical predictor joins",https://www.eia.gov/outlooks/steo/archives/oct26_base.xlsx
+brent,D,two_weekdays,0,Pinned research quote snapshot. Exact historical provider posting time unverified.,https://fred.stlouisfed.org/series/DCOILBRENTEU
+wti,D,two_weekdays,0,Pinned research quote snapshot. Exact historical provider posting time unverified.,https://fred.stlouisfed.org/series/DCOILWTICO
+henry_hub,D,two_weekdays,0,Pinned research quote snapshot. Exact historical provider posting time unverified.,https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls
+xle_adjusted_close,D,next_calendar_day,0,Pinned Stage 12 adjusted quotes. Same-day close is used retrospectively.,https://finance.yahoo.com/quote/XLE/history/
+xle_nav,D,next_calendar_day,0,Issuer NAV snapshot,https://www.ssga.com/us/en/intermediary/etfs/library-content/products/fund-data/etfs/us/navhist-us-en-xle.xlsx
+xle_nav_total,D,next_calendar_day,0,Constructed from issuer NAV and distribution snapshots,https://www.ssga.com/bin/v1/ssmp/fund/dividend-distribution?country=us&language=en&role=intermediary&product=etfs&ticker=XLE
+spy_nav,D,next_calendar_day,0,Issuer NAV snapshot,https://www.ssga.com/us/en/intermediary/etfs/library-content/products/fund-data/etfs/us/navhist-us-en-spy.xlsx
+spy_nav_total,D,next_calendar_day,0,Constructed from issuer NAV and distribution snapshots,https://www.ssga.com/bin/v1/ssmp/fund/dividend-distribution?country=us&language=en&role=intermediary&product=etfs&ticker=SPY
+xop_nav,D,next_calendar_day,0,Issuer NAV snapshot,https://www.ssga.com/us/en/intermediary/etfs/library-content/products/fund-data/etfs/us/navhist-us-en-xop.xlsx
+xop_nav_total,D,next_calendar_day,0,Constructed from issuer NAV and distribution snapshots,https://www.ssga.com/bin/v1/ssmp/fund/dividend-distribution?country=us&language=en&role=intermediary&product=etfs&ticker=XOP
+gpr_original,D,news_two_days,0,Revised download. Historical values as initially published were not reconstructed.,https://www.matteoiacoviello.com/gpr.htm
+gpr_ai,D,news_two_days,0,Retrospective reconstruction,https://www.matteoiacoviello.com/ai_gpr
+gpr_oil,D,news_two_days,0,Retrospective reconstruction,https://www.matteoiacoviello.com/ai_gpr
+gpr_keyword_matched,D,news_two_days,0,Retrospective reconstruction,https://www.matteoiacoviello.com/ai_gpr
+gdelt_conflict_rate_per_1000,D,stage11b1_assumed,0,Retrospective sampled archive with assumed availability timestamps,https://www.gdeltproject.org/data.html
+gdelt_threat_rate_per_1000,D,stage11b1_assumed,0,Retrospective sampled archive with assumed availability timestamps,https://www.gdeltproject.org/data.html

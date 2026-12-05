@@ -1,0 +1,60 @@
+check,status,detail
+Existing workspace bytes,pass,1012 pre-existing paths checked; changed: []
+Raw acquisition integrity,pass,515 registered snapshots; mismatches: []
+Rebuild is byte-identical,pass,16 processed CSVs rebuilt from cached downloads and pinned inputs
+Unique chronological native observations,pass,242069 native observations across 56 series including explicit missing quotes
+Native date cutoff and no infinite values,pass,Study cutoff 2026-10-26
+Inventory matches normalized native counts,pass,56 nonempty source series
+us_refinery_utilization canonical unit and plausible bounds,pass,"1399 observed values in documented bounds (0, 100)"
+us_unemployment canonical unit and plausible bounds,pass,"321 observed values in documented bounds (0, 100)"
+world_crude canonical unit and plausible bounds,pass,"320 observed values in documented bounds (1, 150000)"
+opec_fixed_crude canonical unit and plausible bounds,pass,"320 observed values in documented bounds (1, 70000)"
+us_crude_stocks canonical unit and plausible bounds,pass,"1399 observed values in documented bounds (1, 1000000)"
+economic_fundamentals dates and splits,pass,6787 oil-calendar rows; no global intersection loss
+futures_products dates and splits,pass,6787 oil-calendar rows; no global intersection loss
+energy_investment dates and splits,pass,6787 oil-calendar rows; no global intersection loss
+connectedness dates and splits,pass,6787 oil-calendar rows; no global intersection loss
+ml_predictors dates and splits,pass,6787 oil-calendar rows; no global intersection loss
+extended_combined dates and splits,pass,6787 oil-calendar rows; no global intersection loss
+brent legacy spot return consistency,pass,6495 common observations; maximum absolute difference 5e-09 percentage points
+brent independent spot return formula,pass,6494 adjacent quote pairs; positive prices required
+brent trailing volatility 5,pass,Independent sample standard deviation of final 5 quote returns
+brent trailing volatility 10,pass,Independent sample standard deviation of final 10 quote returns
+brent trailing volatility 20,pass,Independent sample standard deviation of final 20 quote returns
+brent trailing volatility 60,pass,Independent sample standard deviation of final 60 quote returns
+wti legacy spot return consistency,pass,6336 common observations; maximum absolute difference 4.9e-09 percentage points
+wti independent spot return formula,pass,6345 adjacent quote pairs; positive prices required
+wti trailing volatility 5,pass,Independent sample standard deviation of final 5 quote returns
+wti trailing volatility 10,pass,Independent sample standard deviation of final 10 quote returns
+wti trailing volatility 20,pass,Independent sample standard deviation of final 20 quote returns
+wti trailing volatility 60,pass,Independent sample standard deviation of final 60 quote returns
+diesel_spot crude spread units,pass,5037 same-date observations converted at 42 gallons per barrel
+heating_oil_spot crude spread units,pass,6013 same-date observations converted at 42 gallons per barrel
+gasoline_spot crude spread units,pass,6335 same-date observations converted at 42 gallons per barrel
+wti native front settlement preservation,pass,6050 front quotes through 2024-04-05
+wti roll linking,pass,291 inferred switches. Prior C2 settlement used when present.
+wti futures return and curve identity,pass,6043 valid chained log returns and audited same-day term spreads
+April 2020 WTI expiry independent quote anchors,pass,"April 20 negative May settlement, April 21 expiration, April 22 linked to April 21 June settlement"
+distillate native front settlement preservation,pass,6083 front quotes through 2024-04-05
+distillate roll linking,pass,292 inferred switches. Prior C2 settlement used when present.
+distillate futures return and curve identity,pass,6083 valid chained log returns and audited same-day term spreads
+Heating oil to ULSD specification,pass,May 2013 delivery starts the ULSD specification
+rbob native front settlement preservation,pass,4652 front quotes through 2024-04-05
+rbob roll linking,pass,222 inferred switches. Prior C2 settlement used when present.
+rbob futures return and curve identity,pass,4651 valid chained log returns and audited same-day term spreads
+gas native front settlement preservation,pass,6024 front quotes through 2024-04-05
+gas roll linking,pass,291 inferred switches. Prior C2 settlement used when present.
+gas futures return and curve identity,pass,6018 valid chained log returns and audited same-day term spreads
+All ML predictor dates,pass,46 feature date pairs checked against New York calendar-day origin; 0 violations
+Archived publication dates precede availability,pass,1838 archive-dated observation rows
+us_crude independent publication alignment,pass,Checked every nineteenth daily row from 2001 onward; 0 differences
+us_crude_stocks independent publication alignment,pass,Checked every nineteenth daily row from 2001 onward; 0 differences
+us_crude_stocks_first_print independent publication alignment,pass,Checked every nineteenth daily row from 2001 onward; 0 differences
+world_crude independent publication alignment,pass,Checked every nineteenth daily row from 2001 onward; 0 differences
+Production growth independently recomputed,pass,Calendar-month baselines for May 2020
+"Every forward target recomputed, split boundaries enforced",pass,51108 nonblank horizon targets; 0 value or endpoint differences
+SPY ETF cash and split arithmetic,pass,5764 NAV return pairs and 0 verified split rows
+XLE ETF cash and split arithmetic,pass,5764 NAV return pairs and 1 verified split rows
+XOP ETF cash and split arithmetic,pass,5122 NAV return pairs and 1 verified split rows
+Event timestamps and consensus discipline,pass,1697 event rows; no consensus proxy
+Annual extraction coverage and independent conversion,pass,Each 2000–2020 year has 12 native monthly rates for each of the three aggregates
