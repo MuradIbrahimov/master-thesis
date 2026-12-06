@@ -1,0 +1,61 @@
+{
+  "baseline": "a902241f3db000fcb5c318eee0005b9b3d4e9513",
+  "primary_tests": [
+    [
+      "Brent",
+      "MS",
+      "T",
+      "ovx",
+      "VO",
+      "VOS"
+    ],
+    [
+      "Brent",
+      "MG",
+      "T",
+      "ovx",
+      "VO",
+      "VOS"
+    ],
+    [
+      "WTI",
+      "MS",
+      "T",
+      "ovx",
+      "VO",
+      "VOS"
+    ],
+    [
+      "WTI",
+      "MG",
+      "T",
+      "ovx",
+      "VO",
+      "VOS"
+    ]
+  ],
+  "lr_simulation": "conditional on observed predictor paths; not joint-system calibrated",
+  "pilot": 49,
+  "primary_valid_target": 199,
+  "extension": "999 if Wilson Monte Carlo interval includes provisional Holm step and estimate is within 0.012",
+  "maximum_failed_effect_refit_attempts": 80,
+  "forecast_bootstrap_draws": 4000,
+  "block_lengths": [
+    5,
+    10,
+    20,
+    60,
+    126,
+    252
+  ],
+  "availability": "maximum Stage 17 availability date of both quotes of every included return, strictly before origin",
+  "freshness_calendar_days_since_window_end": 10,
+  "leave_target_out": "re-estimated five-market VAR on six-market interval calendar",
+  "own_volatility": "22 native returns RMS through a quote end strictly earlier than origin",
+  "sample_splits": [
+    "training",
+    "validation",
+    "later"
+  ],
+  "seed": 200126
+}

@@ -1,0 +1,97 @@
+market,sample,split,n,first,last,first_origin,last_origin,segments,longest_segment,required_predictors
+Brent,total,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + gpr + s
+Brent,total,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + gpr + s
+Brent,total,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + gpr + s
+Brent,ovx,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + ovx + s
+Brent,ovx,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + ovx + s
+Brent,ovx,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + ovx + s
+Brent,directional,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + s + received
+Brent,directional,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + s + received
+Brent,directional,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + s + received
+Brent,directional_ovx,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + ovx + s + received
+Brent,directional_ovx,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + ovx + s + received
+Brent,directional_ovx,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + ovx + s + received
+Brent,external,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + s + external
+Brent,external,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + s + external
+Brent,external,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + s + external
+Brent,external_ovx,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + ovx + s + external
+Brent,external_ovx,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + ovx + s + external
+Brent,external_ovx,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + ovx + s + external
+Brent,four,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + four
+Brent,four,training,1992,2007-12-17,2015-12-31,2007-12-14,2015-12-30,7,887,vix + four
+Brent,four,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + four
+Brent,four_matched,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + s + four_matched
+Brent,four_matched,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + s + four_matched
+Brent,four_matched,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + s + four_matched
+Brent,four_ovx,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + ovx + s + four_matched
+Brent,four_ovx,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + ovx + s + four_matched
+Brent,four_ovx,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + ovx + s + four_matched
+Brent,own,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + ovx + own + s + received + external
+Brent,own,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + ovx + own + s + received + external
+Brent,own,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + ovx + own + s + received + external
+Brent,production,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + ovx + production + s
+Brent,production,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + ovx + production + s
+Brent,production,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + ovx + production + s
+Brent,lag,later,1721,2020-01-02,2026-10-26,2019-12-31,2026-10-23,4,712,vix + s + lag
+Brent,lag,training,1923,2008-03-18,2015-12-31,2008-03-17,2015-12-30,10,765,vix + s + lag
+Brent,lag,validation,1015,2016-01-04,2019-12-31,2015-12-31,2019-12-30,6,256,vix + s + lag
+Brent,squared,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + s + squared
+Brent,squared,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + s + squared
+Brent,squared,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + s + squared
+Brent,short126,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + s + short126
+Brent,short126,training,1932,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,887,vix + s + short126
+Brent,short126,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + s + short126
+Brent,long500,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + s + long500
+Brent,long500,training,1682,2009-03-13,2015-12-31,2009-03-12,2015-12-30,7,887,vix + s + long500
+Brent,long500,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + s + long500
+Brent,start2010,later,1724,2020-01-02,2026-10-26,2019-12-31,2026-10-23,2,1215,vix + ovx + s
+Brent,start2010,training,1478,2010-01-04,2015-12-31,2009-12-31,2015-12-30,7,887,vix + ovx + s
+Brent,start2010,validation,1020,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1020,vix + ovx + s
+WTI,total,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + gpr + s
+WTI,total,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + gpr + s
+WTI,total,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + gpr + s
+WTI,ovx,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + ovx + s
+WTI,ovx,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + ovx + s
+WTI,ovx,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + ovx + s
+WTI,directional,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + s + received
+WTI,directional,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + s + received
+WTI,directional,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + s + received
+WTI,directional_ovx,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + ovx + s + received
+WTI,directional_ovx,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + ovx + s + received
+WTI,directional_ovx,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + ovx + s + received
+WTI,external,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + s + external
+WTI,external,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + s + external
+WTI,external,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + s + external
+WTI,external_ovx,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + ovx + s + external
+WTI,external_ovx,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + ovx + s + external
+WTI,external_ovx,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + ovx + s + external
+WTI,four,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + four
+WTI,four,training,1954,2007-12-17,2015-12-31,2007-12-14,2015-12-30,7,878,vix + four
+WTI,four,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + four
+WTI,four_matched,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + s + four_matched
+WTI,four_matched,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + s + four_matched
+WTI,four_matched,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + s + four_matched
+WTI,four_ovx,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + ovx + s + four_matched
+WTI,four_ovx,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + ovx + s + four_matched
+WTI,four_ovx,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + ovx + s + four_matched
+WTI,own,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + ovx + own + s + received + external
+WTI,own,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + ovx + own + s + received + external
+WTI,own,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + ovx + own + s + received + external
+WTI,production,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + ovx + production + s
+WTI,production,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + ovx + production + s
+WTI,production,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + ovx + production + s
+WTI,lag,later,1699,2020-01-02,2026-10-26,2019-12-31,2026-10-23,5,701,vix + s + lag
+WTI,lag,training,1887,2008-03-18,2015-12-31,2008-03-17,2015-12-30,10,762,vix + s + lag
+WTI,lag,validation,996,2016-01-04,2019-12-31,2015-12-31,2019-12-30,6,253,vix + s + lag
+WTI,squared,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + s + squared
+WTI,squared,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + s + squared
+WTI,squared,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + s + squared
+WTI,short126,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + s + short126
+WTI,short126,training,1893,2008-03-17,2015-12-31,2008-03-14,2015-12-30,7,878,vix + s + short126
+WTI,short126,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + s + short126
+WTI,long500,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + s + long500
+WTI,long500,training,1644,2009-03-13,2015-12-31,2009-03-12,2015-12-30,7,878,vix + s + long500
+WTI,long500,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + s + long500
+WTI,start2010,later,1702,2020-01-02,2026-10-26,2019-12-31,2026-10-23,3,1200,vix + ovx + s
+WTI,start2010,training,1441,2010-01-04,2015-12-31,2009-12-31,2015-12-30,7,878,vix + ovx + s
+WTI,start2010,validation,1001,2016-01-04,2019-12-31,2015-12-31,2019-12-30,1,1001,vix + ovx + s

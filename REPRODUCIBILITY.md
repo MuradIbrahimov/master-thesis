@@ -117,3 +117,23 @@ python code/stage19/verify.py
 ```
 
 The first summary identifies fits that require conditional effect intervals. The second summary includes those results and regenerates the same matched forecast paths. Bootstrap draws are resumable. Read the [Stage 19 report](results/stage19/REPORT.md) for the estimation samples, diagnostics and interpretation.
+
+## Stage 20 Cross-market connectedness
+
+Use the pinned Stage 17 inputs and the reproduced Stage 18 and Stage 19 local artifacts. On a fresh checkout with those inputs, run the receipt command before Stage 20 preparation. An existing prework receipt is reused. The second optimizer pass revisits MS-GARCH simulation seeds after the short-run fits, keeping both records.
+
+```text
+python code/stage18/verify.py
+python code/stage19/verify.py
+python code/stage20/audit.py --initialize-replay-receipt
+python code/stage20/prepare.py
+python code/stage20/fit.py
+python code/stage20/inference.py both
+python code/stage20/refit.py
+python code/stage20/effect_recovery.py
+python code/stage20/scorecards.py
+python code/stage20/plot.py
+python code/stage20/audit.py
+```
+
+In the ignored `data/stage20/` directory, `connectedness_predictors.csv` has one row per market and native quote return. Join using `market`, `date` (target end) and `origin` (target start). The primary predictor `s` is six-market total connectedness. The directional fields are `received`, `transmitted`, `net`, `received_xle` and `received_commodities`. The external index is `external`. Each index carries its window dates, availability, age, eligibility date and numerical diagnostics. `connectedness_windows.csv` includes the unsliced window ledgers and failed windows. `forecasts.csv` has one row per evaluated model and matched interval. Use `state_prior` for the origin probability, `state_filtered` only after observing that row’s realized return, and `second_moment` for the sequential squared-return target. `output_type` and `parameter_fit_end` identify fitted training paths versus chronological evaluation. The [Stage 20 report](results/stage20/REPORT.md) describes the expanding-window protocol for future model-based training features and gives the timing and identification limits.

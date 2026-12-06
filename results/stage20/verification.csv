@@ -1,0 +1,21 @@
+check,detail,status
+Four-covariate segmented likelihood and hidden path enumeration,maximum discrepancy 1.78e-15,pass
+Gaussian and standardized Student-t analytic gradients,maximum absolute finite-difference discrepancy 1.47e-09,pass
+"Zero-slope nesting, valid transitions and label exchange",maximum restricted likelihood discrepancy 0,pass
+Rolling VAR and independent generalized FEVD,"35,125 window ledgers and 168 independent OLS/GFEVD checks",pass
+"FEVD orientation, normalization and directional net arithmetic",maximum arithmetic error 5e-11,pass
+Stage 18 replay and five-market re-estimation,All archived variants replayed and both five-market VARs independently recovered on matched windows,pass
+Publication timing across all markets,Both quote endpoints checked for every return in every VAR window,pass
+Target-return feedback and future-perturbation fixture,"Past matrices identical, later full-system matrices change, five-market matrices invariant to target-only shocks",pass
+"Native forecast origins, training references, latest availability and freshness","102,712 predictor-origin cells independently rejoined; oil return histories independently recovered",pass
+"Training-only scaling, convergence, cache fingerprints and matched sample resets","238 independently replayed cells and 1,098,545 fitted or sequential rows",pass
+"Likelihood, nested zero-slope recovery, forecast moments and scores",252 comparisons; maximum nesting error 4.55e-13; maximum score discrepancy 8.88e-16,pass
+Independent Hamilton filtering and variance recursions on observed fixtures,Both oil markets and both Student-t model families checked at every observed primary segment start,pass
+Earlier predicted probabilities and moments under changed future returns,Forecasts through the perturbed return's origin and filtered probabilities through the preceding date are identical,pass
+"Reusable files, fitted versus sequential flags and stored forecasts","1,098,545 saved rows checked; all primary paths matched by origin and value",pass
+Matched forecast losses and independent moving-block resampling,"Explicit-index 4,000-draw replay of all four primary validation intervals",pass
+Transition complements and explicit agreement alignment,486 contrast sets and 744 aligned classifications,pass
+"Conditional simulation refits, Monte Carlo denominators and Holm","2,604 LR records plus 160 effect refits; two LR draws replayed",pass
+Numerical figure sources and PNG/SVG hashes,"Eight figure pairs and independent monthly RMS, total, received and external source checks",pass
+Byte-for-byte prior-stage preservation,"2,575 prior files match baseline receipt",pass
+Stage 18 and 19 prerequisite verification,Both complete verifiers replayed before estimation,pass

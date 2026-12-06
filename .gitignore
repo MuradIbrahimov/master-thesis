@@ -52,3 +52,6 @@ data/stage13/OPECshocks_shared_Jun25.xlsx
 
 # Stage 19 fitted paths, controlled predictor ledgers and resumable numerical caches.
 /data/stage19/
+
+# Stage 20 controlled daily inputs, detailed forecast paths and resumable numerical records.
+/data/stage20/

@@ -1,0 +1,5 @@
+market,kind,contrast,ci_low,ci_high,attempts,failed,valid,total_attempted,cap,assumption
+Brent,MG,entry,-99.02842096477399,0.5904451228324098,58,9,49,80,80,conditional on observed predictors; no joint-system calibration
+Brent,MG,persistence,-76.25745635040259,92.81273656982897,58,9,49,80,80,conditional on observed predictors; no joint-system calibration
+WTI,MG,entry,-22.51844481811968,96.21192434985061,50,1,49,80,80,conditional on observed predictors; no joint-system calibration
+WTI,MG,persistence,-99.97443642640138,-23.6832836291779,50,1,49,80,80,conditional on observed predictors; no joint-system calibration

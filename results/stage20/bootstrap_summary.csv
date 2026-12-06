@@ -1,0 +1,11 @@
+market,kind,test,stage,assumption,observed_lr,attempted,failed,valid,target,total_attempted,exceedances,p_conditional,mc_low,mc_high,holm_conditional
+Brent,MS,total,pilot,conditional on observed predictors; no joint-system calibration,1.82250964530067,49,0,49,49,50,17,0.36,0.2292439283453895,0.4868880571302726,
+Brent,MG,total,pilot,conditional on observed predictors; no joint-system calibration,16.18995689513304,148,148,0,49,148,0,,,,
+WTI,MS,total,pilot,conditional on observed predictors; no joint-system calibration,4.651370408563707,49,0,49,49,50,9,0.2,0.09976341062070306,0.3135760260289987,
+WTI,MG,total,pilot,conditional on observed predictors; no joint-system calibration,10.21859328986102,148,143,5,49,148,0,,0,0.4344824647831748,
+Brent,MS,external,pilot,conditional on observed predictors; no joint-system calibration,3.08969502308446,49,0,49,49,50,18,0.38,0.2466517296868315,0.5073293243920758,
+WTI,MS,external,pilot,conditional on observed predictors; no joint-system calibration,4.760359666558543,49,0,49,49,50,2,0.06,0.0112656333661858,0.1371303230608007,
+Brent,MS,total,primary,conditional on observed predictors; no joint-system calibration,1.82250964530067,199,0,199,199,202,79,0.4,0.3315756979311044,0.4662959983267953,1
+Brent,MG,total,primary,conditional on observed predictors; no joint-system calibration,16.18995689513304,448,446,2,199,448,0,,0,0.6576197724933469,
+WTI,MS,total,primary,conditional on observed predictors; no joint-system calibration,4.651370408563707,199,0,199,199,202,24,0.125,0.08239896697090486,0.1731772802228231,0.5
+WTI,MG,total,primary,conditional on observed predictors; no joint-system calibration,10.21859328986102,448,440,8,199,448,0,,0,0.3244075648838802,

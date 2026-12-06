@@ -1,0 +1,5 @@
+market,fixture,n,mean_abs_tci_difference,max_abs_tci_difference,window_end
+Brent,refit versus pruned and row-renormalized FEVD,4398,0.1343259493040636,1.944279392909863,
+WTI,refit versus pruned and row-renormalized FEVD,4398,0.1851060771129089,1.374445907482386,
+Brent,target-only future perturbation at first affected window,1,0.1087545636117089,0.1087545636117089,2020-08-06
+WTI,target-only future perturbation at first affected window,1,0.1352357553525696,0.1352357553525696,2020-08-06

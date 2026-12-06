@@ -1,0 +1,5 @@
+market,kind,test,stage,assumption,observed_lr,attempted,failed,valid,target,total_attempted,exceedances,p_conditional,mc_low,mc_high,refit,usable,holm_conditional_upper
+Brent,MS,total,primary,conditional on observed predictors; no joint-system calibration,1.82250964530067,199,0,199,199,202,79,0.4,0.3315756979311044,0.4662959983267953,,,0.4
+WTI,MS,total,primary,conditional on observed predictors; no joint-system calibration,4.651370408563707,199,0,199,199,202,24,0.125,0.08239896697090481,0.1731772802228231,,,0.25
+Brent,MG,total,primary,conditional on observed predictors; no joint-system calibration,16.18995689513304,1000,1,999,999,1002,7,0.008,0.00339827069119998,0.01439263600074617,full optimizer recovery,True,0.032
+WTI,MG,total,primary,conditional on observed predictors; no joint-system calibration,10.21859328986102,199,0,199,199,202,9,0.05,0.02397331604536493,0.08370417231267992,full optimizer recovery,True,0.15

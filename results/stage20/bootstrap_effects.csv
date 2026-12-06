@@ -1,0 +1,5 @@
+market,kind,contrast,ci_low,ci_high,valid,attempts,failed,total_attempted,cap,assumption
+Brent,MG,entry,,,1,80,79,80,80,conditional on observed predictors; no joint-system calibration
+Brent,MG,persistence,,,1,80,79,80,80,conditional on observed predictors; no joint-system calibration
+WTI,MG,entry,,,1,80,79,80,80,conditional on observed predictors; no joint-system calibration
+WTI,MG,persistence,,,1,80,79,80,80,conditional on observed predictors; no joint-system calibration
