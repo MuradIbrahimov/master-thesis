@@ -55,3 +55,6 @@ data/stage13/OPECshocks_shared_Jun25.xlsx
 
 # Stage 20 controlled daily inputs, detailed forecast paths and resumable numerical records.
 /data/stage20/
+
+# Stage 21 audit receipts, dated model features and detailed application paths.
+/data/stage21/

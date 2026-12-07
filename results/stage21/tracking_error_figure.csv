@@ -1,0 +1,7 @@
+comparison,split,n,first,last,daily_mean_active_pct,annualized_tracking_error_pct,benchmark_interpretation
+XLE adjusted price vs XLE NAV,validation,1006,2016-01-04,2019-12-31,-0.000233468033094,1.08309960427,same instrument
+XLE adjusted price vs XLE NAV,later,1713,2020-01-02,2026-10-26,-6.70407267047e-05,1.24388352353,same instrument
+XOP NAV vs XLE NAV,validation,1006,2016-01-04,2019-12-31,-0.0199047554851,17.4984214631,"relative performance, separate benchmarks"
+XOP NAV vs XLE NAV,later,1713,2020-01-02,2026-10-26,0.00352619836137,16.9406528359,"relative performance, separate benchmarks"
+XLE NAV vs SPY NAV,validation,1006,2016-01-04,2019-12-31,-0.0333637638169,14.8946660241,"relative performance, separate benchmarks"
+XLE NAV vs SPY NAV,later,1713,2020-01-02,2026-10-26,0.0235083909885,28.0913120062,"relative performance, separate benchmarks"

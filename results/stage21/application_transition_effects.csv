@@ -1,0 +1,9 @@
+asset,model,feature,origin,p10,p90,change_pp,ci_low,ci_high,weak_states,boundary
+XLE,MS-VOB,Brent_state_prior,entry,0.0874664693536,0.994733552567,-6.22656068334,-17.9616238958,5.50850252916,False,
+XLE,MS-VOB,Brent_state_prior,persistence,0.0874664693536,0.994733552567,93.3478087286,74.4055462705,100,False,
+XLE,MS-VOW,WTI_state_prior,entry,0.000882122024579,0.813398328309,-1.67922033047,-9.1992277215,5.84078706055,False,
+XLE,MS-VOW,WTI_state_prior,persistence,0.000882122024579,0.813398328309,9.90476392504,-23.2162402682,43.0257681182,False,
+XLE,MG-VOB,Brent_state_prior,entry,0.0874664693536,0.994733552567,-3.29297064203,,,False,low_logit_to_high_vix | high_garch_persistence
+XLE,MG-VOB,Brent_state_prior,persistence,0.0874664693536,0.994733552567,0.547875999382,,,False,low_logit_to_high_vix | high_garch_persistence
+XLE,MG-VOW,WTI_state_prior,entry,0.000882122024579,0.813398328309,-91.5872528875,,,False,high_logit_to_high_ovx | high_garch_persistence
+XLE,MG-VOW,WTI_state_prior,persistence,0.000882122024579,0.813398328309,10.2059791831,,,False,high_logit_to_high_ovx | high_garch_persistence

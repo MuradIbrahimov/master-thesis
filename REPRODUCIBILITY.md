@@ -137,3 +137,19 @@ python code/stage20/audit.py
 ```
 
 In the ignored `data/stage20/` directory, `connectedness_predictors.csv` has one row per market and native quote return. Join using `market`, `date` (target end) and `origin` (target start). The primary predictor `s` is six-market total connectedness. The directional fields are `received`, `transmitted`, `net`, `received_xle` and `received_commodities`. The external index is `external`. Each index carries its window dates, availability, age, eligibility date and numerical diagnostics. `connectedness_windows.csv` includes the unsliced window ledgers and failed windows. `forecasts.csv` has one row per evaluated model and matched interval. Use `state_prior` for the origin probability, `state_filtered` only after observing that row’s realized return, and `second_moment` for the sequential squared-return target. `output_type` and `parameter_fit_end` identify fitted training paths versus chronological evaluation. The [Stage 20 report](results/stage20/REPORT.md) describes the expanding-window protocol for future model-based training features and gives the timing and identification limits.
+
+## Stage 21 Integrity and practical applications
+
+Use pinned, already available inputs. Run historical publication verifiers and estimation only in separate workspaces, using the existing reproduction modes above. Stage 21A records the baseline and reconciles the stored inputs. Its companion replay uses the already generated scratch directories to compare archived with fresh results. Keep those replay workspaces outside the checkout. The collected evidence and current limitations are recorded in the [integrity audit](results/stage21/AUDIT.md) and its [machine-readable ledger](results/stage21/audit_ledger.csv).
+
+```text
+python code/stage21/integrity.py
+python code/stage21/replays.py
+python code/stage21/ledger.py
+python code/stage21/features.py
+python code/stage21/applications.py
+python code/stage21/figures.py
+python code/stage21/verify_applications.py
+```
+
+The applications read the native Stage 17 observation ledger, the dedicated linked contract table and Stage 20 forecast and connectedness ledgers. In the ignored `data/stage21/` directory, `chronological_oil_features.csv` registers the oil model, origin, availability and parameter cutoff for reuse. `application_paths.csv` distinguishes historical fitted rows from sequential evaluation, and stores the squared-return horizon and its end date. `application_inputs.json` records authority hashes. [Application report](results/stage21/REPORT.md)
