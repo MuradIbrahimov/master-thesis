@@ -1,0 +1,5 @@
+asset,case,training,first,last,years,status
+Brent,EIA occurrence,973,2012-01-09,2015-12-31,4,estimated
+Brent,GDELT conflict,219,2015-02-24,2015-12-31,1,inadequate prespecified training coverage
+WTI,EIA occurrence,959,2012-01-09,2015-12-31,4,estimated
+WTI,GDELT conflict,217,2015-02-24,2015-12-31,1,inadequate prespecified training coverage

@@ -1,0 +1,145 @@
+asset,horizon,case,period,above_training_median,n,feature,mean_rate,mean_target
+Brent,1,news,training,False,109,conflict,259.973944005,6.01407619965
+Brent,1,news,training,True,110,conflict,285.910713098,5.69174333695
+Brent,1,news,validation,False,405,conflict,262.609488706,4.46188127379
+Brent,1,news,validation,True,519,conflict,286.264735731,5.32420895737
+Brent,1,news,later,False,944,conflict,255.944773677,18.2284402819
+Brent,1,news,later,True,711,conflict,287.933008554,7.92532717394
+Brent,1,news,2020,False,139,conflict,250.207331334,89.4414521107
+Brent,1,news,2020,True,76,conflict,293.01586611,5.85359743241
+Brent,1,news,2022,False,144,conflict,257.707749736,8.42670165729
+Brent,1,news,2022,True,107,conflict,284.080763962,9.48538705941
+Brent,1,news,later excluding 2020,False,805,conflict,256.935462479,5.93203202818
+Brent,1,news,later excluding 2020,True,635,conflict,287.324666547,8.17328222962
+Brent,5,news,training,False,107,conflict,259.75166788,5.4994968203
+Brent,5,news,training,True,108,conflict,285.381997428,6.26469033204
+Brent,5,news,validation,False,400,conflict,262.526383747,4.35322066372
+Brent,5,news,validation,True,520,conflict,286.161097266,5.31272451992
+Brent,5,news,later,False,935,conflict,255.831542137,18.2792949793
+Brent,5,news,later,True,716,conflict,287.782370385,7.98003977644
+Brent,5,news,2020,False,138,conflict,250.049343804,89.8206864731
+Brent,5,news,2020,True,77,conflict,292.743057595,6.27939202924
+Brent,5,news,2022,False,142,conflict,257.50774765,8.72694937497
+Brent,5,news,2022,True,109,conflict,283.85740862,9.33115863167
+Brent,5,news,later excluding 2020,False,797,conflict,256.832725788,5.89195241199
+Brent,5,news,later excluding 2020,True,639,conflict,287.184603694,8.18496916068
+WTI,1,news,training,False,108,conflict,260.103018631,7.60693564413
+WTI,1,news,training,True,109,conflict,285.989377274,7.61723249903
+WTI,1,news,validation,False,398,conflict,262.59606145,5.85460044887
+WTI,1,news,validation,True,509,conflict,286.292484633,5.10940271964
+WTI,1,news,later,False,894,conflict,256.225770416,12.7033869465
+WTI,1,news,later,True,681,conflict,287.564545979,7.73814046607
+WTI,1,news,2020,False,102,conflict,251.000235137,67.2989702445
+WTI,1,news,2020,True,48,conflict,289.7370845,3.4071653505
+WTI,1,news,2022,False,141,conflict,257.591573728,8.50620931414
+WTI,1,news,2022,True,109,conflict,283.947201339,9.96427691045
+WTI,1,news,later excluding 2020,False,792,conflict,256.89875602,5.67213758241
+WTI,1,news,later excluding 2020,True,633,conflict,287.399803721,8.06655564071
+WTI,5,news,training,False,106,conflict,259.881080931,6.96463451375
+WTI,5,news,training,True,107,conflict,285.457190695,8.11867857213
+WTI,5,news,validation,False,393,conflict,262.51130542,5.10786142294
+WTI,5,news,validation,True,510,conflict,286.18675963,5.6182419272
+WTI,5,news,later,False,881,conflict,256.266338288,12.6323020911
+WTI,5,news,later,True,686,conflict,287.410005722,7.87790234205
+WTI,5,news,2020,False,97,conflict,252.002001102,69.2295023552
+WTI,5,news,2020,True,49,conflict,289.375299315,4.90969485853
+WTI,5,news,2022,False,139,conflict,257.385583454,8.97984887389
+WTI,5,news,2022,True,111,conflict,283.730276952,9.56617409516
+WTI,5,news,later excluding 2020,False,784,conflict,256.793941231,5.6298423645
+WTI,5,news,later excluding 2020,True,637,conflict,287.258829292,8.10622599463
+XLE,1,news,training,False,108,conflict,260.103018631,2.29727515388
+XLE,1,news,training,True,109,conflict,285.989377274,2.48265179807
+XLE,1,news,validation,False,398,conflict,262.612808015,1.52724492809
+XLE,1,news,validation,True,514,conflict,286.303522503,1.76710714865
+XLE,1,news,later,False,935,conflict,255.86027892,5.4293628949
+XLE,1,news,later,True,710,conflict,288.001305076,3.04310486956
+XLE,1,news,2020,False,139,conflict,249.845208054,19.9253459206
+XLE,1,news,2020,True,74,conflict,293.423340215,7.00291034328
+XLE,1,news,2022,False,141,conflict,257.591573728,5.46565195036
+XLE,1,news,2022,True,109,conflict,283.947201339,4.41770625821
+XLE,1,news,later excluding 2020,False,796,conflict,256.910649336,2.89802917559
+XLE,1,news,later excluding 2020,True,636,conflict,287.370439353,2.58237278614
+XLE,5,news,training,False,106,conflict,259.881080931,2.13458851944
+XLE,5,news,training,True,107,conflict,285.457190695,2.69755180976
+XLE,5,news,validation,False,393,conflict,262.528265045,1.48612654102
+XLE,5,news,validation,True,515,conflict,286.198802524,1.79889499228
+XLE,5,news,later,False,926,conflict,255.745125635,5.30429436642
+XLE,5,news,later,True,715,conflict,287.849978627,3.22229033376
+XLE,5,news,2020,False,138,conflict,249.684596443,19.9394441839
+XLE,5,news,2020,True,75,conflict,293.137823818,7.1308496132
+XLE,5,news,2022,False,139,conflict,257.385583454,5.05059395246
+XLE,5,news,2022,True,111,conflict,283.730276952,4.92371940442
+XLE,5,news,later excluding 2020,False,788,conflict,256.806487346,2.74128589584
+XLE,5,news,later excluding 2020,True,640,conflict,287.230309268,2.76425604321
+Brent,5,threat,training,False,100,threat,146.235607315,5.37294865717
+Brent,5,threat,training,True,100,threat,159.056831111,6.74984017723
+Brent,5,threat,validation,False,495,threat,145.251861862,4.97563490541
+Brent,5,threat,validation,True,182,threat,162.019811538,6.96503332571
+Brent,5,threat,later,False,1170,threat,142.259076846,16.1433284244
+Brent,5,threat,later,True,446,threat,161.292873765,8.41263481666
+Brent,5,threat,2020,False,187,threat,134.897046413,68.0832476932
+Brent,5,threat,2020,True,17,threat,170.97849749,7.48852867731
+Brent,5,threat,2022,False,190,threat,145.411435286,10.0118817821
+Brent,5,threat,2022,True,57,threat,157.647224438,5.98879207321
+Brent,5,threat,later excluding 2020,False,983,threat,143.659585178,6.2625909847
+Brent,5,threat,later excluding 2020,True,429,threat,160.90906117,8.44925440726
+WTI,5,threat,training,False,99,threat,146.169922798,6.18090601368
+WTI,5,threat,training,True,99,threat,158.961139111,9.0582453001
+WTI,5,threat,validation,False,481,threat,145.253972355,5.59900633072
+WTI,5,threat,validation,True,183,threat,161.924393233,7.78828216675
+WTI,5,threat,later,False,1092,threat,142.666230538,11.881719182
+WTI,5,threat,later,True,442,threat,161.283611201,7.71933352649
+WTI,5,threat,2020,False,125,threat,135.442319873,55.1673911533
+WTI,5,threat,2020,True,12,threat,176.509858063,3.2669446111
+WTI,5,threat,2022,False,188,threat,145.391142433,10.528918757
+WTI,5,threat,2022,True,58,threat,157.618528515,5.30541556829
+WTI,5,threat,later excluding 2020,False,967,threat,143.600034916,6.28636344635
+WTI,5,threat,later excluding 2020,True,430,threat,160.858692684,7.84358624041
+XLE,5,threat,training,False,99,threat,146.169922798,1.76797224795
+XLE,5,threat,training,True,99,threat,158.961139111,3.18226169112
+XLE,5,threat,validation,False,483,threat,145.274511281,1.56072358302
+XLE,5,threat,validation,True,185,threat,161.837448728,2.59308612316
+XLE,5,threat,later,False,1158,threat,142.156448617,5.09912831397
+XLE,5,threat,later,True,449,threat,161.230327654,2.59135099652
+XLE,5,threat,2020,False,186,threat,134.626635873,16.6603977327
+XLE,5,threat,2020,True,17,threat,170.97849749,7.65745706131
+XLE,5,threat,2022,False,188,threat,145.391142433,5.23695204566
+XLE,5,threat,2022,True,58,threat,157.618528515,4.3339535033
+XLE,5,threat,later excluding 2020,False,972,threat,143.59733871,2.88678663508
+XLE,5,threat,later excluding 2020,True,432,threat,160.846719119,2.39199034119
+Brent,5,news-connectedness,training,False,107,conflict,259.75166788,5.4994968203
+Brent,5,news-connectedness,training,True,108,conflict,285.381997428,6.26469033204
+Brent,5,news-connectedness,validation,False,400,conflict,262.526383747,4.35322066372
+Brent,5,news-connectedness,validation,True,520,conflict,286.161097266,5.31272451992
+Brent,5,news-connectedness,later,False,914,conflict,256.134836076,17.5906138116
+Brent,5,news-connectedness,later,True,716,conflict,287.782370385,7.98003977644
+Brent,5,news-connectedness,2020,False,118,conflict,251.462811801,96.4709754654
+Brent,5,news-connectedness,2020,True,77,conflict,292.743057595,6.27939202924
+Brent,5,news-connectedness,2022,False,141,conflict,257.48259641,8.77721033889
+Brent,5,news-connectedness,2022,True,109,conflict,283.85740862,9.33115863167
+Brent,5,news-connectedness,later excluding 2020,False,796,conflict,256.827422589,5.89729386796
+Brent,5,news-connectedness,later excluding 2020,True,639,conflict,287.184603694,8.18496916068
+WTI,5,news-connectedness,training,False,106,conflict,259.881080931,6.96463451375
+WTI,5,news-connectedness,training,True,107,conflict,285.457190695,8.11867857213
+WTI,5,news-connectedness,validation,False,393,conflict,262.51130542,5.10786142294
+WTI,5,news-connectedness,validation,True,510,conflict,286.18675963,5.6182419272
+WTI,5,news-connectedness,later,False,880,conflict,256.260897681,12.644639549
+WTI,5,news-connectedness,later,True,686,conflict,287.410005722,7.87790234205
+WTI,5,news-connectedness,2020,False,97,conflict,252.002001102,69.2295023552
+WTI,5,news-connectedness,2020,True,49,conflict,289.375299315,4.90969485853
+WTI,5,news-connectedness,2022,False,138,conflict,257.359000199,9.03205546633
+WTI,5,news-connectedness,2022,True,111,conflict,283.730276952,9.56617409516
+WTI,5,news-connectedness,later excluding 2020,False,783,conflict,256.78850045,5.63476510173
+WTI,5,news-connectedness,later excluding 2020,True,637,conflict,287.258829292,8.10622599463
+XLE,5,news-connectedness,training,False,106,conflict,259.881080931,2.13458851944
+XLE,5,news-connectedness,training,True,107,conflict,285.457190695,2.69755180976
+XLE,5,news-connectedness,validation,False,393,conflict,262.528265045,1.48612654102
+XLE,5,news-connectedness,validation,True,515,conflict,286.198802524,1.79889499228
+XLE,5,news-connectedness,later,False,904,conflict,256.059601898,5.14469866636
+XLE,5,news-connectedness,later,True,715,conflict,287.849978627,3.22229033376
+XLE,5,news-connectedness,2020,False,117,conflict,251.071984276,21.3192494329
+XLE,5,news-connectedness,2020,True,75,conflict,293.137823818,7.1308496132
+XLE,5,news-connectedness,2022,False,138,conflict,257.359000199,5.06054118992
+XLE,5,news-connectedness,2022,True,111,conflict,283.730276952,4.92371940442
+XLE,5,news-connectedness,later excluding 2020,False,787,conflict,256.80109016,2.74009582051
+XLE,5,news-connectedness,later excluding 2020,True,640,conflict,287.230309268,2.76425604321

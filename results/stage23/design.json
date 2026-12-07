@@ -1,0 +1,21 @@
+{
+  "baseline": "8512b218de9fd010b3f9f7f34af50b559c979255",
+  "primary_family": [
+    "Brent inventory signed change: adjusted H5 log volatility",
+    "WTI inventory signed change: adjusted H5 log volatility",
+    "Brent Ridge H5: EIA release pulse versus F5, validation QLIKE",
+    "WTI Ridge H5: EIA release pulse versus F5, validation QLIKE",
+    "Brent Ridge H5: corrected conflict beyond financial risk and GPR variants, validation QLIKE",
+    "WTI Ridge H5: corrected conflict beyond financial risk and GPR variants, validation QLIKE"
+  ],
+  "multiplicity": "Holm, two-sided",
+  "forecast_uncertainty": "4000 paired draws; five-release blocks for first prints, segment breaks after 35 calendar days. Else 20 eligible forecast rows, segment breaks at gaps exceeding eight native rows.",
+  "event_uncertainty": "Calendar-day Bartlett HAC, lag 35 days for primary H5 regression",
+  "training": "Labels must mature through 2015. The later historical period was examined in prior stages.",
+  "event_availability": "Unknown times: origin strictly after event date. Published value must also be available by origin.",
+  "prior_regime": "Strictly before event date, previously frozen or expanding-held-out fit",
+  "news": "Corrected complete eight-window one-day conflict rate, day+2 UTC with an extra date-based strictness, no filling through incomplete days. Threat rate sensitivity.",
+  "inventory_forecast": "Use first subsequent native forecast origin for verified release weeks, matched origin-specific pulse with no assumed future calendar. Values in million barrels. Missing archive is never treated as zero change.",
+  "news_transition_support": "Require 300 complete pre-2016 returns spanning at least two years before adding transition covariates.",
+  "opec_interaction_support": "At least 60 matched events and at least 10 below and 10 at or above prior 0.5. Hard groups are descriptive."
+}

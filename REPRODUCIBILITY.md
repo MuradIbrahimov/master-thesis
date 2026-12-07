@@ -172,3 +172,23 @@ python code/stage22/verify22.py
 ```
 
 Stage 22 uses the Stage 21 audit preservation workflow. The receipt command captures prior Git and local research bytes if no receipt exists. The local receipt identifies the baseline commit, working-tree status and retained file hashes. The committed [input provenance](results/stage22/input_provenance.csv) records the analysis input hashes. The [report](results/stage22/REPORT.md) documents the common sequence warm-up, purged folds, matched benchmarks, exact multistep moment recursion and paired forecast comparisons.
+
+## Stage 23 Economic announcements and geopolitical news
+
+The Stage 23 runners work offline with the original workspace artifacts and pinned authorized evidence. They use Stage 17 observations and targets, Stage 13 instruments, Stage 19 inventory comparisons, Stage 20 regime and connectedness paths, Stage 21 chronological features and Stage 22 benchmark fits. Keep the existing stage artifacts and the authorized evidence directory next to the repository. The original Stage 23 preservation receipt is local at `data/stage23/prework.json`. The first command captures the receipt when starting from baseline `8512b218de9fd010b3f9f7f34af50b559c979255`. Keep that receipt for a replay of the completed stage.
+
+Run from the repository root in the verified Python environment.
+
+```powershell
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+python code/stage23/inputs23.py
+python code/stage23/replay_news.py
+python code/stage23/events23.py
+python code/stage23/forecasts23.py
+python code/stage23/transitions23.py
+python code/stage23/figures23.py
+python code/stage23/verify23.py
+```
+
+The GDELT replay uses temporary files from existing sampled archives. Detailed new forecast paths and the preservation receipt stay local. The aggregate research tables, figures, design and verification are in [Stage 23 results](results/stage23/REPORT.md).

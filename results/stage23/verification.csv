@@ -1,0 +1,10 @@
+check,detail,status
+Sources and previous research files,"116 approved input checksums; 4,676 baseline files",pass
+Stage 21 and 22 replay,Both existing eight-check verifiers executed against their original baseline,pass
+"Event counts, duplication, native intervals, first prints and preceding regimes","5,088 aligned asset-event records",pass
+Availability and future-data perturbation,"5,278 earlier origins unchanged by future raw release and news perturbations; forecast fit perturbations in forecast runner",pass
+GDELT rolling features and archived stress forecasts,Original and corrected archive rebuilt and principal quarterly forecasts refit,pass
+Transition scores and archived inventory evidence,10 new transition score contrasts and 8 Stage 19 pairs checked,pass
+Forecast target reconstruction and all metric tables,"625,772 matched forecast rows, native outcomes and frozen cutoffs",pass
+Paired uncertainty and multiplicity,"Independent 4,000-draw event-frequency QLIKE interval and six Holm p-values",pass
+PNG and SVG exports and numerical sources,14 figure files with independently checked source values,pass

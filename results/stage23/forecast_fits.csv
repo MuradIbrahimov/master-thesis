@@ -1,0 +1,217 @@
+asset,horizon,case,model,group,n_train,fit_cutoff,candidate,steps,parameters,columns
+Brent,1,release,Ridge,F0,973,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+Brent,1,release,Ridge,F1,973,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,1,release,Ridge,F5,973,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,1,release,Ridge,F5 plus release pulse,973,2015-12-31,,1,13,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | release_pulse
+Brent,1,release,XGBoost,F0,973,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+Brent,1,release,XGBoost,F1,973,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,1,release,XGBoost,F5,973,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,1,release,XGBoost,F5 plus release pulse,973,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | release_pulse
+Brent,5,release,Ridge,F0,969,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+Brent,5,release,Ridge,F1,969,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,release,Ridge,F5,969,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,release,Ridge,F5 plus release pulse,969,2015-12-31,,1,13,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | release_pulse
+Brent,5,release,XGBoost,F0,969,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+Brent,5,release,XGBoost,F1,969,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,release,XGBoost,F5,969,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,release,XGBoost,F5 plus release pulse,969,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | release_pulse
+WTI,1,release,Ridge,F0,959,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+WTI,1,release,Ridge,F1,959,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,1,release,Ridge,F5,959,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,1,release,Ridge,F5 plus release pulse,959,2015-12-31,,1,13,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_pulse
+WTI,1,release,XGBoost,F0,959,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+WTI,1,release,XGBoost,F1,959,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,1,release,XGBoost,F5,959,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,1,release,XGBoost,F5 plus release pulse,959,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_pulse
+WTI,5,release,Ridge,F0,955,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+WTI,5,release,Ridge,F1,955,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,release,Ridge,F5,955,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,release,Ridge,F5 plus release pulse,955,2015-12-31,,1,13,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_pulse
+WTI,5,release,XGBoost,F0,955,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+WTI,5,release,XGBoost,F1,955,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,release,XGBoost,F5,955,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,release,XGBoost,F5 plus release pulse,955,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_pulse
+XLE,1,release,Ridge,F0,970,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+XLE,1,release,Ridge,F1,970,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,1,release,Ridge,F5,970,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,1,release,Ridge,F5 plus release pulse,970,2015-12-31,,1,13,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_pulse
+XLE,1,release,XGBoost,F0,970,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+XLE,1,release,XGBoost,F1,970,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,1,release,XGBoost,F5,970,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,1,release,XGBoost,F5 plus release pulse,970,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_pulse
+XLE,5,release,Ridge,F0,966,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+XLE,5,release,Ridge,F1,966,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,release,Ridge,F5,966,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,release,Ridge,F5 plus release pulse,966,2015-12-31,,1,13,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_pulse
+XLE,5,release,XGBoost,F0,966,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+XLE,5,release,XGBoost,F1,966,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,release,XGBoost,F5,966,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,release,XGBoost,F5 plus release pulse,966,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_pulse
+Brent,1,inventory,Ridge,F0,208,2015-12-28,,1,6,own1 | own5 | own20 | own60 | lag_return
+Brent,1,inventory,Ridge,F1,208,2015-12-28,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,1,inventory,Ridge,F5,208,2015-12-28,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,1,inventory,Ridge,F5 plus first print,208,2015-12-28,,1,14,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | release_change | inventory_abs
+Brent,1,inventory,XGBoost,F0,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return
+Brent,1,inventory,XGBoost,F1,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,1,inventory,XGBoost,F5,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,1,inventory,XGBoost,F5 plus first print,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | release_change | inventory_abs
+Brent,5,inventory,Ridge,F0,207,2015-12-24,,1,6,own1 | own5 | own20 | own60 | lag_return
+Brent,5,inventory,Ridge,F1,207,2015-12-24,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,inventory,Ridge,F5,207,2015-12-24,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,inventory,Ridge,F5 plus first print,207,2015-12-24,,1,14,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | release_change | inventory_abs
+Brent,5,inventory,XGBoost,F0,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return
+Brent,5,inventory,XGBoost,F1,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,inventory,XGBoost,F5,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,inventory,XGBoost,F5 plus first print,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | release_change | inventory_abs
+WTI,1,inventory,Ridge,F0,208,2015-12-28,,1,6,own1 | own5 | own20 | own60 | lag_return
+WTI,1,inventory,Ridge,F1,208,2015-12-28,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,1,inventory,Ridge,F5,208,2015-12-28,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,1,inventory,Ridge,F5 plus first print,208,2015-12-28,,1,14,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_change | inventory_abs
+WTI,1,inventory,XGBoost,F0,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return
+WTI,1,inventory,XGBoost,F1,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,1,inventory,XGBoost,F5,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,1,inventory,XGBoost,F5 plus first print,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_change | inventory_abs
+WTI,5,inventory,Ridge,F0,207,2015-12-24,,1,6,own1 | own5 | own20 | own60 | lag_return
+WTI,5,inventory,Ridge,F1,207,2015-12-24,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,inventory,Ridge,F5,207,2015-12-24,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,inventory,Ridge,F5 plus first print,207,2015-12-24,,1,14,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_change | inventory_abs
+WTI,5,inventory,XGBoost,F0,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return
+WTI,5,inventory,XGBoost,F1,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,inventory,XGBoost,F5,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,inventory,XGBoost,F5 plus first print,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_change | inventory_abs
+XLE,1,inventory,Ridge,F0,208,2015-12-28,,1,6,own1 | own5 | own20 | own60 | lag_return
+XLE,1,inventory,Ridge,F1,208,2015-12-28,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,1,inventory,Ridge,F5,208,2015-12-28,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,1,inventory,Ridge,F5 plus first print,208,2015-12-28,,1,14,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_change | inventory_abs
+XLE,1,inventory,XGBoost,F0,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return
+XLE,1,inventory,XGBoost,F1,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,1,inventory,XGBoost,F5,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,1,inventory,XGBoost,F5 plus first print,208,2015-12-28,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_change | inventory_abs
+XLE,5,inventory,Ridge,F0,207,2015-12-24,,1,6,own1 | own5 | own20 | own60 | lag_return
+XLE,5,inventory,Ridge,F1,207,2015-12-24,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,inventory,Ridge,F5,207,2015-12-24,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,inventory,Ridge,F5 plus first print,207,2015-12-24,,1,14,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_change | inventory_abs
+XLE,5,inventory,XGBoost,F0,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return
+XLE,5,inventory,XGBoost,F1,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,inventory,XGBoost,F5,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,inventory,XGBoost,F5 plus first print,207,2015-12-24,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | release_change | inventory_abs
+Brent,1,news,Ridge,F0,219,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+Brent,1,news,Ridge,F1,219,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,1,news,Ridge,F5,219,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,1,news,Ridge,F5 plus GPR variants,219,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+Brent,1,news,Ridge,F5 plus GPR variants and conflict,219,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+Brent,1,news,XGBoost,F0,219,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+Brent,1,news,XGBoost,F1,219,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,1,news,XGBoost,F5,219,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,1,news,XGBoost,F5 plus GPR variants,219,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+Brent,1,news,XGBoost,F5 plus GPR variants and conflict,219,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+Brent,5,news,Ridge,F0,215,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+Brent,5,news,Ridge,F1,215,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,news,Ridge,F5,215,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,news,Ridge,F5 plus GPR variants,215,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+Brent,5,news,Ridge,F5 plus GPR variants and conflict,215,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+Brent,5,news,XGBoost,F0,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+Brent,5,news,XGBoost,F1,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,news,XGBoost,F5,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,news,XGBoost,F5 plus GPR variants,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+Brent,5,news,XGBoost,F5 plus GPR variants and conflict,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+WTI,1,news,Ridge,F0,217,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+WTI,1,news,Ridge,F1,217,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,1,news,Ridge,F5,217,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,1,news,Ridge,F5 plus GPR variants,217,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+WTI,1,news,Ridge,F5 plus GPR variants and conflict,217,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+WTI,1,news,XGBoost,F0,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+WTI,1,news,XGBoost,F1,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,1,news,XGBoost,F5,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,1,news,XGBoost,F5 plus GPR variants,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+WTI,1,news,XGBoost,F5 plus GPR variants and conflict,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+WTI,5,news,Ridge,F0,213,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+WTI,5,news,Ridge,F1,213,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,news,Ridge,F5,213,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,news,Ridge,F5 plus GPR variants,213,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+WTI,5,news,Ridge,F5 plus GPR variants and conflict,213,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+WTI,5,news,XGBoost,F0,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+WTI,5,news,XGBoost,F1,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,news,XGBoost,F5,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,news,XGBoost,F5 plus GPR variants,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+WTI,5,news,XGBoost,F5 plus GPR variants and conflict,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+XLE,1,news,Ridge,F0,217,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+XLE,1,news,Ridge,F1,217,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,1,news,Ridge,F5,217,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,1,news,Ridge,F5 plus GPR variants,217,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+XLE,1,news,Ridge,F5 plus GPR variants and conflict,217,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+XLE,1,news,XGBoost,F0,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+XLE,1,news,XGBoost,F1,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,1,news,XGBoost,F5,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,1,news,XGBoost,F5 plus GPR variants,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+XLE,1,news,XGBoost,F5 plus GPR variants and conflict,217,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+XLE,5,news,Ridge,F0,213,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+XLE,5,news,Ridge,F1,213,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,news,Ridge,F5,213,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,news,Ridge,F5 plus GPR variants,213,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+XLE,5,news,Ridge,F5 plus GPR variants and conflict,213,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+XLE,5,news,XGBoost,F0,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+XLE,5,news,XGBoost,F1,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,news,XGBoost,F5,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,news,XGBoost,F5 plus GPR variants,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+XLE,5,news,XGBoost,F5 plus GPR variants and conflict,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | conflict
+Brent,5,threat,Ridge,F0,200,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+Brent,5,threat,Ridge,F1,200,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,threat,Ridge,F5,200,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,threat,Ridge,F5 plus GPR variants,200,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+Brent,5,threat,Ridge,F5 plus GPR variants and threat,200,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | threat
+Brent,5,threat,XGBoost,F0,200,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+Brent,5,threat,XGBoost,F1,200,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,threat,XGBoost,F5,200,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,threat,XGBoost,F5 plus GPR variants,200,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+Brent,5,threat,XGBoost,F5 plus GPR variants and threat,200,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | threat
+WTI,5,threat,Ridge,F0,198,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+WTI,5,threat,Ridge,F1,198,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,threat,Ridge,F5,198,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,threat,Ridge,F5 plus GPR variants,198,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+WTI,5,threat,Ridge,F5 plus GPR variants and threat,198,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | threat
+WTI,5,threat,XGBoost,F0,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+WTI,5,threat,XGBoost,F1,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,threat,XGBoost,F5,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,threat,XGBoost,F5 plus GPR variants,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+WTI,5,threat,XGBoost,F5 plus GPR variants and threat,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | threat
+XLE,5,threat,Ridge,F0,198,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+XLE,5,threat,Ridge,F1,198,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,threat,Ridge,F5,198,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,threat,Ridge,F5 plus GPR variants,198,2015-12-31,,1,15,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+XLE,5,threat,Ridge,F5 plus GPR variants and threat,198,2015-12-31,,1,16,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | threat
+XLE,5,threat,XGBoost,F0,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+XLE,5,threat,XGBoost,F1,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,threat,XGBoost,F5,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,threat,XGBoost,F5 plus GPR variants,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched
+XLE,5,threat,XGBoost,F5 plus GPR variants and threat,198,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | threat
+Brent,5,news-connectedness,Ridge,F0,215,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+Brent,5,news-connectedness,Ridge,F1,215,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,news-connectedness,Ridge,F5,215,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,news-connectedness,Ridge,F5 plus GPR variants,215,2015-12-31,,1,18,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol
+Brent,5,news-connectedness,Ridge,F5 plus GPR variants and conflict,215,2015-12-31,,1,19,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol | conflict
+Brent,5,news-connectedness,XGBoost,F0,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+Brent,5,news-connectedness,XGBoost,F1,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+Brent,5,news-connectedness,XGBoost,F5,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior
+Brent,5,news-connectedness,XGBoost,F5 plus GPR variants,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol
+Brent,5,news-connectedness,XGBoost,F5 plus GPR variants and conflict,215,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | Brent_second_moment | Brent_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol | conflict
+WTI,5,news-connectedness,Ridge,F0,213,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+WTI,5,news-connectedness,Ridge,F1,213,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,news-connectedness,Ridge,F5,213,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,news-connectedness,Ridge,F5 plus GPR variants,213,2015-12-31,,1,18,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol
+WTI,5,news-connectedness,Ridge,F5 plus GPR variants and conflict,213,2015-12-31,,1,19,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol | conflict
+WTI,5,news-connectedness,XGBoost,F0,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+WTI,5,news-connectedness,XGBoost,F1,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+WTI,5,news-connectedness,XGBoost,F5,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+WTI,5,news-connectedness,XGBoost,F5 plus GPR variants,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol
+WTI,5,news-connectedness,XGBoost,F5 plus GPR variants and conflict,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol | conflict
+XLE,5,news-connectedness,Ridge,F0,213,2015-12-31,,1,6,own1 | own5 | own20 | own60 | lag_return
+XLE,5,news-connectedness,Ridge,F1,213,2015-12-31,,1,9,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,news-connectedness,Ridge,F5,213,2015-12-31,,1,12,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,news-connectedness,Ridge,F5 plus GPR variants,213,2015-12-31,,1,18,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol
+XLE,5,news-connectedness,Ridge,F5 plus GPR variants and conflict,213,2015-12-31,,1,19,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol | conflict
+XLE,5,news-connectedness,XGBoost,F0,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return
+XLE,5,news-connectedness,XGBoost,F1,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr
+XLE,5,news-connectedness,XGBoost,F5,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior
+XLE,5,news-connectedness,XGBoost,F5 plus GPR variants,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol
+XLE,5,news-connectedness,XGBoost,F5 plus GPR variants and conflict,213,2015-12-31,3,125,250,own1 | own5 | own20 | own60 | lag_return | vix | ovx | gpr | garch_feature | WTI_second_moment | WTI_state_prior | gpr_ai | gpr_oil | gpr_keyword_matched | tci | received | cross_vol | conflict

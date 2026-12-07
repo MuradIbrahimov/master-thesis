@@ -61,3 +61,6 @@ data/stage13/OPECshocks_shared_Jun25.xlsx
 
 # Stage 22 trained weights, native-date predictions and chronological model features.
 /data/stage22/
+
+# Stage 23 preservation receipt and detailed forecasts on controlled quote calendars.
+/data/stage23/
