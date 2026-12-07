@@ -1,0 +1,9 @@
+check,detail,status
+Inputs and prior-stage byte preservation,"2,892 baseline files; 13 input checksums; ten previous audit items retained",pass
+Expanding tune folds and seed replication,720 candidate-fold attempts before 2016; five seeds per final recurrent fit,pass
+"Origin availability, canonical targets and native dates","75,709 independently recovered targets on native price histories; model and release cutoffs checked for all features",pass
+Exact fixed-origin econometric horizon expectation,"400,000 Student-t paths; exact 1.54097766, simulated 1.54126894, MC SE 0.0013",pass
+"Sample matching, frozen cutoffs, metrics and MAPE","4,766,591 stored predictions matched independently; all fit cutoffs, positive moments, metrics and MAPE denominators checked",pass
+Model reproduction and perturbation independence,"Three fresh XLE H5 ML fits reproduced to stored precision; 8,562 earlier forecasts invariant to perturbed future features and targets",pass
+Paired inference and multiplicity,"Explicit 4,000-draw XLE H5 bootstrap reproduced; all 54 Holm p-values independently checked",pass
+PNG/SVG figures and source values,14 figure hashes and regime-chart source values independently verified,pass

@@ -1,0 +1,34 @@
+{
+  "baseline": "19e7fe358ceaba86a6a6f36de6426565ea462c7e",
+  "markets": [
+    "Brent",
+    "WTI",
+    "XLE"
+  ],
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "seeds": [
+    22017,
+    22031,
+    22047,
+    22063,
+    22079
+  ],
+  "sequence_lengths": [
+    5,
+    20,
+    60
+  ],
+  "folds": [
+    2013,
+    2014,
+    2015
+  ],
+  "floor": 1e-08,
+  "primary": "Holm across validation XGBoost/RNN/LSTM versus matched t-GARCH and F5 versus F4 on each primary market and horizon",
+  "final": "Through 2015, frozen; later period historically examined",
+  "multistep": "Exact state-weighted moment recursion; freeze TVTP inputs at the forecast origin"
+}

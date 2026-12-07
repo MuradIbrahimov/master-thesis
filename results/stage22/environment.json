@@ -1,0 +1,16 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "torch": "2.10.0+cpu",
+  "xgboost": "3.2.0",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "device": "CPU, one thread per model, torch deterministic algorithms, chronological batches",
+  "code": {
+    "benchmarks.py": "e5cafc876866d31ba280d086fb21432c685d18780fd5571d75181c65e81297e5",
+    "design22.py": "c589f3c5e0a9ee14cb3251fe520646f0e01aa2e6bcc49601e5bf7aac910ef3fc",
+    "experiment.py": "0fd7bf62ce77fec6b772e3d6f8d336fd1006948b0137618db1cfc921619b3c08",
+    "learn.py": "6e2a39eb979971bbd9fb99868ecc39f1a8466601278c4ac2f8c66227f8a1a978"
+  }
+}

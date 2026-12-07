@@ -58,3 +58,6 @@ data/stage13/OPECshocks_shared_Jun25.xlsx
 
 # Stage 21 audit receipts, dated model features and detailed application paths.
 /data/stage21/
+
+# Stage 22 trained weights, native-date predictions and chronological model features.
+/data/stage22/

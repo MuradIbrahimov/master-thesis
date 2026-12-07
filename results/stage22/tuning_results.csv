@@ -1,0 +1,748 @@
+asset,profile,horizon,model,group,fold,status,qlike,n_fit,n_held,seconds,candidate,selected,configuration,steps
+Brent,combined,5,XGBoost,F5,2013,valid,1.25226200723,562,247,0.313328600008,F5,False,,
+Brent,combined,5,XGBoost,F6-prod,2013,valid,1.25513137261,562,247,0.0700064000121,F6-prod,False,,
+Brent,combined,5,XGBoost,F6-tci,2013,valid,1.24408818685,562,247,0.0715802999912,F6-tci,False,,
+Brent,combined,5,XGBoost,F5,2014,valid,1.19291041305,814,248,0.0669583999988,F5,False,,
+Brent,combined,5,XGBoost,F6-prod,2014,valid,1.31247403478,814,248,0.0690878000023,F6-prod,False,,
+Brent,combined,5,XGBoost,F6-tci,2014,valid,1.21428756513,814,248,0.0656218000076,F6-tci,False,,
+Brent,combined,5,XGBoost,F5,2015,valid,3.17024448775,1067,184,0.0717326000013,F5,False,,
+Brent,combined,5,XGBoost,F6-prod,2015,valid,3.18384428711,1067,184,0.0649039999989,F6-prod,False,,
+Brent,combined,5,XGBoost,F6-tci,2015,valid,3.23892931403,1067,184,0.0677760000108,F6-tci,False,,
+Brent,extended,1,XGBoost,F1,2013,valid,1.23789296022,623,251,1.00737529999,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,1,XGBoost,F1,2014,valid,1.27356286721,875,252,0.079261100007,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,1,XGBoost,F1,2015,valid,3.49035977593,1128,254,0.102823499998,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,1,XGBoost,F1,2013,valid,1.23752119285,623,251,0.148070299998,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,1,XGBoost,F1,2014,valid,1.34263476882,875,252,0.1625661,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,1,XGBoost,F1,2015,valid,3.69506376866,1128,254,0.164675000007,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,1,XGBoost,F1,2013,valid,1.22907850452,623,251,0.0554488000053,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,1,XGBoost,F1,2014,valid,1.3247668991,875,252,0.0416293000017,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,1,XGBoost,F1,2015,valid,3.4322114546,1128,254,0.0565729000082,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,1,XGBoost,F1,2013,valid,1.23246759226,623,251,0.0909374000039,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,1,XGBoost,F1,2014,valid,1.1898159339,875,252,0.103761400009,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,1,XGBoost,F1,2015,valid,3.13699857661,1128,254,0.108063200008,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,1,RNN,F1,2013,valid,1.20842748341,623,251,0.145793599993,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",5
+Brent,extended,1,RNN,F1,2014,valid,1.09459910896,875,252,0.399952300009,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",14
+Brent,extended,1,RNN,F1,2015,valid,2.99556255566,1128,254,0.2255649,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+Brent,extended,1,RNN,F1,2013,valid,1.19285112663,623,251,0.281162500003,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",6
+Brent,extended,1,RNN,F1,2014,valid,1.0722597558,875,252,0.754621899992,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",21
+Brent,extended,1,RNN,F1,2015,valid,2.98880703863,1128,254,0.391040499992,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+Brent,extended,1,RNN,F1,2013,valid,1.21292672566,623,251,0.666688199999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",6
+Brent,extended,1,RNN,F1,2014,valid,1.09965118373,875,252,1.5768004,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",15
+Brent,extended,1,RNN,F1,2015,valid,3.00880044404,1128,254,0.972020900008,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+Brent,extended,1,RNN,F1,2013,valid,1.20857057863,623,251,0.355050700004,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",6
+Brent,extended,1,RNN,F1,2014,valid,1.08719952896,875,252,0.846609100001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",19
+Brent,extended,1,RNN,F1,2015,valid,3.02348109378,1128,254,0.491240899995,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",5
+Brent,extended,1,LSTM,F1,2013,valid,1.21586174784,623,251,0.56187179999,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,extended,1,LSTM,F1,2014,valid,1.11867494,875,252,0.619773700004,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,extended,1,LSTM,F1,2015,valid,3.02963956265,1128,254,0.801261299988,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,extended,1,LSTM,F1,2013,valid,1.23437437642,623,251,0.564647199993,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,extended,1,LSTM,F1,2014,valid,1.13290793221,875,252,0.757094000001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",20
+Brent,extended,1,LSTM,F1,2015,valid,3.03285050306,1128,254,0.975296000004,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,extended,1,LSTM,F1,2013,valid,1.23325070511,623,251,3.39828340001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,extended,1,LSTM,F1,2014,valid,1.12814148563,875,252,4.3132345,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,extended,1,LSTM,F1,2015,valid,3.05857511723,1128,254,5.7067739,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,extended,1,LSTM,F1,2013,valid,1.20513521252,623,251,1.2066028,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+Brent,extended,1,LSTM,F1,2014,valid,1.15373630926,875,252,1.4041537,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",20
+Brent,extended,1,LSTM,F1,2015,valid,3.05112008156,1128,254,1.8789141,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+Brent,extended,20,XGBoost,F1,2013,valid,1.31743162201,604,232,0.999042199997,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,20,XGBoost,F1,2014,valid,1.23192982751,856,233,0.0877996999916,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,20,XGBoost,F1,2015,valid,3.10640599538,1109,235,0.0969876000017,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,20,XGBoost,F1,2013,valid,1.31239005233,604,232,0.1620272,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,20,XGBoost,F1,2014,valid,1.23260041637,856,233,0.155396900009,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,20,XGBoost,F1,2015,valid,3.15153838208,1109,235,0.1549829,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,20,XGBoost,F1,2013,valid,1.33032328636,604,232,0.052731600008,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,20,XGBoost,F1,2014,valid,1.21076435726,856,233,0.0523564000032,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,20,XGBoost,F1,2015,valid,3.09165490936,1109,235,0.0546059000044,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,20,XGBoost,F1,2013,valid,1.38318663026,604,232,0.0973501999979,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,20,XGBoost,F1,2014,valid,1.18494009831,856,233,0.0957675999962,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,20,XGBoost,F1,2015,valid,3.09822080433,1109,235,0.0998511000071,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,20,RNN,F1,2013,valid,1.35954552962,604,232,0.138053599992,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",3
+Brent,extended,20,RNN,F1,2014,valid,1.13468295495,856,233,0.414797999998,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",16
+Brent,extended,20,RNN,F1,2015,valid,2.956424902,1109,235,0.530380599987,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",20
+Brent,extended,20,RNN,F1,2013,valid,1.34409788473,604,232,0.214006099995,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+Brent,extended,20,RNN,F1,2014,valid,1.12530761913,856,233,0.320000899999,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+Brent,extended,20,RNN,F1,2015,valid,2.97781730269,1109,235,0.349249899999,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+Brent,extended,20,RNN,F1,2013,valid,1.35680478717,604,232,0.455196499999,2,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",4
+Brent,extended,20,RNN,F1,2014,valid,1.1341232576,856,233,1.75047700001,2,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",21
+Brent,extended,20,RNN,F1,2015,valid,2.95401437053,1109,235,2.04605060001,2,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",22
+Brent,extended,20,RNN,F1,2013,valid,1.34523841624,604,232,0.298768499997,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",5
+Brent,extended,20,RNN,F1,2014,valid,1.12710113804,856,233,0.820633200012,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",22
+Brent,extended,20,RNN,F1,2015,valid,3.00892350088,1109,235,0.523413699993,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",6
+Brent,extended,20,LSTM,F1,2013,valid,1.34433875774,604,232,0.527228099992,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",16
+Brent,extended,20,LSTM,F1,2014,valid,1.10652374625,856,233,0.664332899993,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,extended,20,LSTM,F1,2015,valid,3.13940965689,1109,235,0.771278300002,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,extended,20,LSTM,F1,2013,valid,1.35183736424,604,232,0.591251299993,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,extended,20,LSTM,F1,2014,valid,1.15844856621,856,233,0.746539799991,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,extended,20,LSTM,F1,2015,valid,3.09542474482,1109,235,0.875480400005,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,extended,20,LSTM,F1,2013,valid,1.37071845337,604,232,2.6184055,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",13
+Brent,extended,20,LSTM,F1,2014,valid,1.11703474723,856,233,4.000986,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,extended,20,LSTM,F1,2015,valid,3.16157050641,1109,235,6.5829069,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,extended,20,LSTM,F1,2013,valid,1.31353653895,604,232,0.7748173,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",12
+Brent,extended,20,LSTM,F1,2014,valid,1.16042321833,856,233,1.32985370001,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+Brent,extended,20,LSTM,F1,2015,valid,3.10699024005,1109,235,1.87460180001,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+Brent,extended,5,XGBoost,F1,2013,valid,1.28532820456,619,247,1.0093351,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,5,XGBoost,F1,2014,valid,1.1749816377,871,248,0.0908483000094,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,5,XGBoost,F1,2015,valid,3.14478598943,1124,250,0.0944481000042,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,extended,5,XGBoost,F1,2013,valid,1.3167540211,619,247,0.146637400001,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,5,XGBoost,F1,2014,valid,1.1916990756,871,248,0.160822499995,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,5,XGBoost,F1,2015,valid,3.15529938211,1124,250,0.167176799994,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,extended,5,XGBoost,F1,2013,valid,1.27879292346,619,247,0.0522076999914,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,5,XGBoost,F1,2014,valid,1.16403520591,871,248,0.0480422999972,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,5,XGBoost,F1,2015,valid,3.30094772567,1124,250,0.0561275000073,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,extended,5,XGBoost,F1,2013,valid,1.26865822783,619,247,0.0745265999867,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,5,XGBoost,F1,2014,valid,1.15579328596,871,248,0.0682897999941,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,5,XGBoost,F1,2015,valid,3.10817924949,1124,250,0.107138699997,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,extended,5,RNN,F1,2013,valid,1.25286461091,619,247,0.160252100002,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+Brent,extended,5,RNN,F1,2014,valid,1.11479710255,871,248,0.359093899999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",13
+Brent,extended,5,RNN,F1,2015,valid,2.94913172312,1124,250,0.227175499997,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+Brent,extended,5,RNN,F1,2013,valid,1.24379857503,619,247,0.2758206,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",5
+Brent,extended,5,RNN,F1,2014,valid,1.11413875738,871,248,0.301466799996,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+Brent,extended,5,RNN,F1,2015,valid,2.95760145982,1124,250,0.390491500002,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+Brent,extended,5,RNN,F1,2013,valid,1.25778295645,619,247,0.542818000002,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+Brent,extended,5,RNN,F1,2014,valid,1.11662252669,871,248,1.68441469999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",17
+Brent,extended,5,RNN,F1,2015,valid,2.9505351973,1124,250,2.09505630001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",16
+Brent,extended,5,RNN,F1,2013,valid,1.26028578036,619,247,0.311324199996,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",6
+Brent,extended,5,RNN,F1,2014,valid,1.11791543467,871,248,0.8217401,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",19
+Brent,extended,5,RNN,F1,2015,valid,2.97326495831,1124,250,0.494755000007,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",5
+Brent,extended,5,LSTM,F1,2013,valid,1.28203172862,619,247,0.519152499997,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",21
+Brent,extended,5,LSTM,F1,2014,valid,1.12010357053,871,248,0.668908100008,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,extended,5,LSTM,F1,2015,valid,3.04493401286,1124,250,0.856616499994,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,extended,5,LSTM,F1,2013,valid,1.27336550241,619,247,0.546171399998,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,extended,5,LSTM,F1,2014,valid,1.14864705945,871,248,0.742862200001,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,extended,5,LSTM,F1,2015,valid,3.01289780343,1124,250,0.980080400012,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,extended,5,LSTM,F1,2013,valid,1.29641247443,619,247,3.18376109999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",19
+Brent,extended,5,LSTM,F1,2014,valid,1.12951548856,871,248,5.0000626,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,extended,5,LSTM,F1,2015,valid,3.0765768475,1124,250,6.29109269999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,extended,5,LSTM,F1,2013,valid,1.25291563403,619,247,1.0101541,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",18
+Brent,extended,5,LSTM,F1,2014,valid,1.15349251615,871,248,1.34221280001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+Brent,extended,5,LSTM,F1,2015,valid,3.0394340007,1124,250,1.7484978,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+Brent,history,1,XGBoost,F0,2009,valid,3.06307775196,1870,251,0.984398800007,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,1,XGBoost,F0,2012,valid,1.76094847318,2622,248,0.111761199994,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,1,XGBoost,F0,2015,valid,2.89852766015,3376,254,0.112916300001,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,1,XGBoost,F0,2009,valid,3.08677853612,1870,251,0.164711199992,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,1,XGBoost,F0,2012,valid,1.75301765227,2622,248,0.184251300001,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,1,XGBoost,F0,2015,valid,2.91667918859,3376,254,0.181205700006,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,1,XGBoost,F0,2009,valid,3.05843762257,1870,251,0.0518871999957,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,1,XGBoost,F0,2012,valid,1.74092111754,2622,248,0.0652588999947,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,1,XGBoost,F0,2015,valid,2.89532833714,3376,254,0.0639661000023,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,1,XGBoost,F0,2009,valid,3.04863816507,1870,251,0.108199999988,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,1,XGBoost,F0,2012,valid,1.78155966262,2622,248,0.1037583,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,1,XGBoost,F0,2015,valid,2.88551674767,3376,254,0.121920999998,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,1,RNN,F0,2009,valid,3.05121164369,1870,251,0.840016900009,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",22
+Brent,history,1,RNN,F0,2012,valid,1.72240732922,2622,248,1.0445162,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",15
+Brent,history,1,RNN,F0,2015,valid,2.89134074787,3376,254,0.362656400001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",1
+Brent,history,1,RNN,F0,2009,valid,3.03720807402,1870,251,1.5613662,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",21
+Brent,history,1,RNN,F0,2012,valid,1.71921206613,2622,248,1.21597819999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",8
+Brent,history,1,RNN,F0,2015,valid,2.89635087889,3376,254,0.7105629,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",1
+Brent,history,1,RNN,F0,2009,valid,3.0545956682,1870,251,3.2824047,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",22
+Brent,history,1,RNN,F0,2012,valid,1.72716990258,2622,248,4.6113764,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",18
+Brent,history,1,RNN,F0,2015,valid,2.89508384631,3376,254,1.5717571,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",1
+Brent,history,1,RNN,F0,2009,valid,3.04757201122,1870,251,1.1478548,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",12
+Brent,history,1,RNN,F0,2012,valid,1.72105266793,2622,248,1.4013097,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",9
+Brent,history,1,RNN,F0,2015,valid,2.90634493771,3376,254,0.775488599989,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",1
+Brent,history,1,LSTM,F0,2009,valid,3.04591691722,1870,251,1.3475842,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,history,1,LSTM,F0,2012,valid,1.77623614751,2622,248,1.58071569999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,history,1,LSTM,F0,2015,valid,2.88522168947,3376,254,0.602465899996,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",1
+Brent,history,1,LSTM,F0,2009,valid,3.02098569616,1870,251,1.51241740001,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",20
+Brent,history,1,LSTM,F0,2012,valid,1.80133989803,2622,248,2.05688259999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,history,1,LSTM,F0,2015,valid,2.88232688781,3376,254,0.74317870001,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",1
+Brent,history,1,LSTM,F0,2009,valid,3.04859363694,1870,251,9.935474,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,history,1,LSTM,F0,2012,valid,1.78642555625,2622,248,14.1959834,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,history,1,LSTM,F0,2015,valid,2.88688957872,3376,254,5.77496169999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",2
+Brent,history,1,LSTM,F0,2009,valid,3.04529705442,1870,251,2.58494479999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+Brent,history,1,LSTM,F0,2012,valid,1.81225848919,2622,248,1.63147159999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",5
+Brent,history,1,LSTM,F0,2015,valid,2.89042368715,3376,254,1.4322158,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",1
+Brent,history,20,XGBoost,F0,2009,valid,3.09540430513,1851,232,0.9340619,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,20,XGBoost,F0,2012,valid,1.81414583333,2603,229,0.112041100001,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,20,XGBoost,F0,2015,valid,2.89273508367,3357,235,0.119058600001,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,20,XGBoost,F0,2009,valid,3.11010906552,1851,232,0.164244800006,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,20,XGBoost,F0,2012,valid,1.81446053144,2603,229,0.179512799994,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,20,XGBoost,F0,2015,valid,2.89712846836,3357,235,0.190302100003,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,20,XGBoost,F0,2009,valid,3.08494980325,1851,232,0.0557287999982,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,20,XGBoost,F0,2012,valid,1.81626804541,2603,229,0.0523788999999,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,20,XGBoost,F0,2015,valid,2.88616104686,3357,235,0.0665079000028,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,20,XGBoost,F0,2009,valid,3.05790391843,1851,232,0.0994675999973,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,20,XGBoost,F0,2012,valid,1.82502503022,2603,229,0.106991799999,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,20,XGBoost,F0,2015,valid,2.88651996293,3357,235,0.118702899999,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,20,RNN,F0,2009,valid,3.05555466464,1851,232,0.828433699993,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",22
+Brent,history,20,RNN,F0,2012,valid,1.80176315242,2603,229,1.12607110001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",18
+Brent,history,20,RNN,F0,2015,valid,2.86528519895,3357,235,0.370918299988,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",1
+Brent,history,20,RNN,F0,2009,valid,3.03869045748,1851,232,1.4694665,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",21
+Brent,history,20,RNN,F0,2012,valid,1.79385142025,2603,229,1.23354069999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",9
+Brent,history,20,RNN,F0,2015,valid,2.86961936568,3357,235,0.714865999995,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",1
+Brent,history,20,RNN,F0,2009,valid,3.06151559608,1851,232,3.183493,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",22
+Brent,history,20,RNN,F0,2012,valid,1.80130475228,2603,229,4.4493147,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",18
+Brent,history,20,RNN,F0,2015,valid,2.86727081132,3357,235,1.5009708,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",1
+Brent,history,20,RNN,F0,2009,valid,3.06289346464,1851,232,0.589378999997,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",3
+Brent,history,20,RNN,F0,2012,valid,1.79171437632,2603,229,1.32501259999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",8
+Brent,history,20,RNN,F0,2015,valid,2.86720770887,3357,235,0.7744733,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",1
+Brent,history,20,LSTM,F0,2009,valid,3.05203302549,1851,232,1.2191839,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,history,20,LSTM,F0,2012,valid,1.82221644934,2603,229,1.55608760001,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,history,20,LSTM,F0,2015,valid,2.8591578028,3357,235,0.585465800003,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",1
+Brent,history,20,LSTM,F0,2009,valid,3.04280487156,1851,232,1.41440600001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,history,20,LSTM,F0,2012,valid,1.89516550299,2603,229,2.06476780001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,history,20,LSTM,F0,2015,valid,2.85773578364,3357,235,0.703267500008,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",1
+Brent,history,20,LSTM,F0,2009,valid,3.0536306716,1851,232,9.53200780001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,history,20,LSTM,F0,2012,valid,1.83581374364,2603,229,13.6502559,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,history,20,LSTM,F0,2015,valid,2.8609729283,3357,235,4.84467630001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",1
+Brent,history,20,LSTM,F0,2009,valid,3.0492526376,1851,232,2.76070899999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",16
+Brent,history,20,LSTM,F0,2012,valid,1.8826162222,2603,229,1.8364573,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",6
+Brent,history,20,LSTM,F0,2015,valid,2.86167115984,3357,235,1.40462669999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",1
+Brent,history,5,XGBoost,F0,2009,valid,3.09445852588,1866,247,0.809402900006,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,5,XGBoost,F0,2012,valid,1.77987845768,2618,244,0.100633300011,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,5,XGBoost,F0,2015,valid,2.87249929251,3372,250,0.11853990001,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+Brent,history,5,XGBoost,F0,2009,valid,3.08848980934,1866,247,0.171487500003,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,5,XGBoost,F0,2012,valid,1.77950191322,2618,244,0.1941678,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,5,XGBoost,F0,2015,valid,2.88282088882,3372,250,0.205631399993,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+Brent,history,5,XGBoost,F0,2009,valid,3.08703265342,1866,247,0.0627861999965,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,5,XGBoost,F0,2012,valid,1.77632531403,2618,244,0.0670756000036,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,5,XGBoost,F0,2015,valid,2.87130423177,3372,250,0.066731999992,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+Brent,history,5,XGBoost,F0,2009,valid,3.05343567508,1866,247,0.101934999999,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,5,XGBoost,F0,2012,valid,1.79179474495,2618,244,0.115124799995,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,5,XGBoost,F0,2015,valid,2.86973047555,3372,250,0.115352500012,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+Brent,history,5,RNN,F0,2009,valid,3.07093577374,1866,247,0.825476900005,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",21
+Brent,history,5,RNN,F0,2012,valid,1.77066554891,2618,244,1.09705520001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",21
+Brent,history,5,RNN,F0,2015,valid,2.8594865537,3372,250,0.400419700003,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",1
+Brent,history,5,RNN,F0,2009,valid,3.03837127354,1866,247,1.48634619999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",22
+Brent,history,5,RNN,F0,2012,valid,1.75893690839,2618,244,1.14067359999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",7
+Brent,history,5,RNN,F0,2015,valid,2.86602676112,3372,250,0.695199099995,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",1
+Brent,history,5,RNN,F0,2009,valid,3.06824398954,1866,247,3.4387211,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",21
+Brent,history,5,RNN,F0,2012,valid,1.7771325302,2618,244,3.97801039999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",14
+Brent,history,5,RNN,F0,2015,valid,2.86150232721,3372,250,1.8172239,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",2
+Brent,history,5,RNN,F0,2009,valid,3.05747650568,1866,247,1.6450411,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",17
+Brent,history,5,RNN,F0,2012,valid,1.75511524799,2618,244,1.7116181,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",12
+Brent,history,5,RNN,F0,2015,valid,2.86002105628,3372,250,0.755220299994,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",1
+Brent,history,5,LSTM,F0,2009,valid,3.07084932028,1866,247,1.0178569,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",13
+Brent,history,5,LSTM,F0,2012,valid,1.81427316324,2618,244,1.7994957,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+Brent,history,5,LSTM,F0,2015,valid,2.85454824379,3372,250,0.555168199993,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",1
+Brent,history,5,LSTM,F0,2009,valid,3.05766331685,1866,247,1.56363179999,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",18
+Brent,history,5,LSTM,F0,2012,valid,1.85140582834,2618,244,1.9402498,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+Brent,history,5,LSTM,F0,2015,valid,2.85508953487,3372,250,0.738558700003,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",1
+Brent,history,5,LSTM,F0,2009,valid,3.0698725952,1866,247,8.77004269999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,history,5,LSTM,F0,2012,valid,1.83932311509,2618,244,14.0517644,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+Brent,history,5,LSTM,F0,2015,valid,2.85616339679,3372,250,5.64263399999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",2
+Brent,history,5,LSTM,F0,2009,valid,3.06396985401,1866,247,2.3234501,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",13
+Brent,history,5,LSTM,F0,2012,valid,1.8411019194,2618,244,1.97326280001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",6
+Brent,history,5,LSTM,F0,2015,valid,2.86085067549,3372,250,1.29703849999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",1
+WTI,combined,5,XGBoost,F5,2013,valid,1.47545024711,562,245,0.3946421,F5,False,,
+WTI,combined,5,XGBoost,F6-prod,2013,valid,1.47386568485,562,245,0.0632501999935,F6-prod,False,,
+WTI,combined,5,XGBoost,F6-tci,2013,valid,1.47761348999,562,245,0.0611531000031,F6-tci,False,,
+WTI,combined,5,XGBoost,F5,2014,valid,1.92725622135,812,243,0.0681394999992,F5,False,,
+WTI,combined,5,XGBoost,F6-prod,2014,valid,2.05393451699,812,243,0.0596551999915,F6-prod,False,,
+WTI,combined,5,XGBoost,F6-tci,2014,valid,1.95676407945,812,243,0.0588679999928,F6-tci,False,,
+WTI,combined,5,XGBoost,F5,2015,valid,3.41393069808,1060,175,0.0502347000001,F5,False,,
+WTI,combined,5,XGBoost,F6-prod,2015,valid,3.39022976573,1060,175,0.0678105999978,F6-prod,False,,
+WTI,combined,5,XGBoost,F6-tci,2015,valid,3.54227917833,1060,175,0.0738027999905,F6-tci,False,,
+WTI,extended,1,XGBoost,F1,2013,valid,1.33461513184,570,249,1.00057670001,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,1,XGBoost,F1,2014,valid,1.99802510625,820,247,0.0848095999972,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,1,XGBoost,F1,2015,valid,3.43248698143,1068,243,0.0839456999965,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,1,XGBoost,F1,2013,valid,1.32920238323,570,249,0.135403599998,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,1,XGBoost,F1,2014,valid,2.15481130681,820,247,0.160027299993,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,1,XGBoost,F1,2015,valid,3.55705671654,1068,243,0.150840800008,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,1,XGBoost,F1,2013,valid,1.32087018656,570,249,0.0541774000012,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,1,XGBoost,F1,2014,valid,2.09020751962,820,247,0.0525469999993,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,1,XGBoost,F1,2015,valid,3.46677196843,1068,243,0.0555783000018,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,1,XGBoost,F1,2013,valid,1.37103175679,570,249,0.100460500005,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,1,XGBoost,F1,2014,valid,1.90791620474,820,247,0.099358499996,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,1,XGBoost,F1,2015,valid,3.40387883593,1068,243,0.0913460000011,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,1,RNN,F1,2013,valid,1.27101237391,570,249,0.362570600002,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",18
+WTI,extended,1,RNN,F1,2014,valid,1.87376380447,820,247,0.147981799993,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",2
+WTI,extended,1,RNN,F1,2015,valid,3.27985075748,1068,243,0.254379399994,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",5
+WTI,extended,1,RNN,F1,2013,valid,1.26207302519,570,249,0.558348499995,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",22
+WTI,extended,1,RNN,F1,2014,valid,1.83717339468,820,247,0.235843500006,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",2
+WTI,extended,1,RNN,F1,2015,valid,3.33075289184,1068,243,0.386907299995,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+WTI,extended,1,RNN,F1,2013,valid,1.27557905097,570,249,1.1722152,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",19
+WTI,extended,1,RNN,F1,2014,valid,1.87607894847,820,247,0.621740000002,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",3
+WTI,extended,1,RNN,F1,2015,valid,3.28133725579,1068,243,1.0341888,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",6
+WTI,extended,1,RNN,F1,2013,valid,1.28425844175,570,249,0.684424300009,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",22
+WTI,extended,1,RNN,F1,2014,valid,1.85312296702,820,247,0.3267318,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",4
+WTI,extended,1,RNN,F1,2015,valid,3.30605295002,1068,243,0.509471199999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",6
+WTI,extended,1,LSTM,F1,2013,valid,1.35489342567,570,249,0.526529499999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",15
+WTI,extended,1,LSTM,F1,2014,valid,1.87624527368,820,247,0.443956899995,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",10
+WTI,extended,1,LSTM,F1,2015,valid,3.38516499302,1068,243,0.663550799989,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",12
+WTI,extended,1,LSTM,F1,2013,valid,1.35195158241,570,249,0.52384319999,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+WTI,extended,1,LSTM,F1,2014,valid,1.86818551107,820,247,0.684508299993,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",18
+WTI,extended,1,LSTM,F1,2015,valid,3.33794762599,1068,243,0.921053100014,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",21
+WTI,extended,1,LSTM,F1,2013,valid,1.34706203161,570,249,3.62568700001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",21
+WTI,extended,1,LSTM,F1,2014,valid,1.8670403267,820,247,3.92662489999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",13
+WTI,extended,1,LSTM,F1,2015,valid,3.34148763584,1068,243,4.82429379999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+WTI,extended,1,LSTM,F1,2013,valid,1.3214161067,570,249,1.0493995,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+WTI,extended,1,LSTM,F1,2014,valid,1.87219887527,820,247,0.810877800002,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",8
+WTI,extended,1,LSTM,F1,2015,valid,3.31075454842,1068,243,1.59480010001,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+WTI,extended,20,XGBoost,F1,2013,valid,1.44191818014,551,230,0.879512399988,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,20,XGBoost,F1,2014,valid,1.92688696172,801,228,0.0809765000013,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,20,XGBoost,F1,2015,valid,3.71595405763,1049,224,0.098347799998,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,20,XGBoost,F1,2013,valid,1.41687634245,551,230,0.139887800004,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,20,XGBoost,F1,2014,valid,1.92790043635,801,228,0.167432599992,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,20,XGBoost,F1,2015,valid,3.76471138109,1049,224,0.163042700005,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,20,XGBoost,F1,2013,valid,1.44343466513,551,230,0.0378899000061,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,20,XGBoost,F1,2014,valid,1.9014226615,801,228,0.0413244999945,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,20,XGBoost,F1,2015,valid,3.75648616421,1049,224,0.0489585000032,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,20,XGBoost,F1,2013,valid,1.47753137958,551,230,0.0951733999973,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,20,XGBoost,F1,2014,valid,1.8531688814,801,228,0.0977169999969,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,20,XGBoost,F1,2015,valid,3.6245277641,1049,224,0.100005600005,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,20,RNN,F1,2013,valid,1.51396886867,551,230,0.247130800009,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",8
+WTI,extended,20,RNN,F1,2014,valid,1.81722871865,801,228,0.137986900008,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",3
+WTI,extended,20,RNN,F1,2015,valid,3.17505074438,1049,224,0.299854600002,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",6
+WTI,extended,20,RNN,F1,2013,valid,1.48003757709,551,230,0.219473300007,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+WTI,extended,20,RNN,F1,2014,valid,1.79494644885,801,228,0.281816499992,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",3
+WTI,extended,20,RNN,F1,2015,valid,3.18252172905,1049,224,0.359938499998,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",4
+WTI,extended,20,RNN,F1,2013,valid,1.52092833294,551,230,0.610424899991,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",7
+WTI,extended,20,RNN,F1,2014,valid,1.82131055109,801,228,0.660201399995,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",4
+WTI,extended,20,RNN,F1,2015,valid,3.17853261538,1049,224,1.22065839999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",8
+WTI,extended,20,RNN,F1,2013,valid,1.45620572712,551,230,0.615673799999,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",18
+WTI,extended,20,RNN,F1,2014,valid,1.79416533658,801,228,0.362665699999,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",4
+WTI,extended,20,RNN,F1,2015,valid,3.18358372131,1049,224,0.542230300009,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",6
+WTI,extended,20,LSTM,F1,2013,valid,1.49286754625,551,230,0.530427200007,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+WTI,extended,20,LSTM,F1,2014,valid,1.79809396196,801,228,0.547376300005,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",11
+WTI,extended,20,LSTM,F1,2015,valid,3.23828289927,1049,224,0.724971100004,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",13
+WTI,extended,20,LSTM,F1,2013,valid,1.50252097765,551,230,0.531113799996,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+WTI,extended,20,LSTM,F1,2014,valid,1.80939307045,801,228,0.740414300002,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",18
+WTI,extended,20,LSTM,F1,2015,valid,3.19384507192,1049,224,0.940915300002,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+WTI,extended,20,LSTM,F1,2013,valid,1.50213859767,551,230,3.21532789999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+WTI,extended,20,LSTM,F1,2014,valid,1.80098262721,801,228,3.99859019999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",13
+WTI,extended,20,LSTM,F1,2015,valid,3.25294549025,1049,224,5.2600482,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",15
+WTI,extended,20,LSTM,F1,2013,valid,1.41146086389,551,230,0.938674899997,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+WTI,extended,20,LSTM,F1,2014,valid,1.83185603827,801,228,0.894449199986,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",7
+WTI,extended,20,LSTM,F1,2015,valid,3.21416585693,1049,224,1.5512003,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",15
+WTI,extended,5,XGBoost,F1,2013,valid,1.48239867706,566,245,0.928359400001,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,5,XGBoost,F1,2014,valid,2.05034057426,816,243,0.0943657999887,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,5,XGBoost,F1,2015,valid,3.46077815127,1064,239,0.0937738000066,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,extended,5,XGBoost,F1,2013,valid,1.43620185368,566,245,0.13828449999,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,5,XGBoost,F1,2014,valid,2.09779455369,816,243,0.156064900002,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,5,XGBoost,F1,2015,valid,3.4036617499,1064,239,0.153098199997,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,extended,5,XGBoost,F1,2013,valid,1.497969991,566,245,0.045111600004,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,5,XGBoost,F1,2014,valid,2.08794914602,816,243,0.049957700001,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,5,XGBoost,F1,2015,valid,3.45019710621,1064,239,0.0514802999969,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,extended,5,XGBoost,F1,2013,valid,1.47834189498,566,245,0.0876743000117,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,5,XGBoost,F1,2014,valid,1.94961484373,816,243,0.0952003000129,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,5,XGBoost,F1,2015,valid,3.43038847388,1064,239,0.0962652999879,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,extended,5,RNN,F1,2013,valid,1.38051103754,566,245,0.37306659999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",22
+WTI,extended,5,RNN,F1,2014,valid,1.84461260714,816,243,0.133720600003,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",3
+WTI,extended,5,RNN,F1,2015,valid,3.24467778165,1064,239,0.224215900002,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",5
+WTI,extended,5,RNN,F1,2013,valid,1.37204028989,566,245,0.264018299989,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",6
+WTI,extended,5,RNN,F1,2014,valid,1.81506162027,816,243,0.304514100004,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",3
+WTI,extended,5,RNN,F1,2015,valid,3.2682341056,1064,239,0.478311700004,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",7
+WTI,extended,5,RNN,F1,2013,valid,1.41754220831,566,245,0.671728300003,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",7
+WTI,extended,5,RNN,F1,2014,valid,1.84744259318,816,243,0.930281099994,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",7
+WTI,extended,5,RNN,F1,2015,valid,3.249391258,1064,239,1.1275708,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",7
+WTI,extended,5,RNN,F1,2013,valid,1.35042945231,566,245,0.6268098,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",16
+WTI,extended,5,RNN,F1,2014,valid,1.80818109205,816,243,0.379132300004,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",5
+WTI,extended,5,RNN,F1,2015,valid,3.24880292629,1064,239,0.532637299999,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",6
+WTI,extended,5,LSTM,F1,2013,valid,1.37979276129,566,245,0.510936399995,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",21
+WTI,extended,5,LSTM,F1,2014,valid,1.8568711949,816,243,0.451528200007,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",10
+WTI,extended,5,LSTM,F1,2015,valid,3.31533891944,1064,239,0.851025600001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",21
+WTI,extended,5,LSTM,F1,2013,valid,1.42770941924,566,245,0.593081199986,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+WTI,extended,5,LSTM,F1,2014,valid,1.82503212357,816,243,0.739247299993,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",19
+WTI,extended,5,LSTM,F1,2015,valid,3.29918702865,1064,239,0.956049900007,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+WTI,extended,5,LSTM,F1,2013,valid,1.35217691115,566,245,3.84226030001,2,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+WTI,extended,5,LSTM,F1,2014,valid,1.852005607,816,243,3.4302306,2,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",13
+WTI,extended,5,LSTM,F1,2015,valid,3.30068629072,1064,239,5.49410340001,2,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+WTI,extended,5,LSTM,F1,2013,valid,1.35507738448,566,245,0.948284400001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+WTI,extended,5,LSTM,F1,2014,valid,1.88181681538,816,243,0.818564400004,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",8
+WTI,extended,5,LSTM,F1,2015,valid,3.31181415494,1064,239,1.64540940001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",17
+WTI,history,1,XGBoost,F0,2009,valid,3.14743287482,1813,249,0.923108000003,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,1,XGBoost,F0,2012,valid,1.9744651717,2527,251,0.10121220001,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,1,XGBoost,F0,2015,valid,3.1236762758,3277,243,0.10612560001,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,1,XGBoost,F0,2009,valid,3.14571053091,1813,249,0.174372299996,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,1,XGBoost,F0,2012,valid,1.96403039717,2527,251,0.179962200011,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,1,XGBoost,F0,2015,valid,3.14029810935,3277,243,0.191669399996,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,1,XGBoost,F0,2009,valid,3.13021218301,1813,249,0.0524254000047,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,1,XGBoost,F0,2012,valid,1.96398970459,2527,251,0.0650180999946,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,1,XGBoost,F0,2015,valid,3.12893819144,3277,243,0.0686641000066,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,1,XGBoost,F0,2009,valid,3.13745366876,1813,249,0.107810699992,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,1,XGBoost,F0,2012,valid,2.02115987552,2527,251,0.105297999995,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,1,XGBoost,F0,2015,valid,3.12755945829,3277,243,0.123164899996,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,1,RNN,F0,2009,valid,3.13442642579,1813,249,0.784368699999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",22
+WTI,history,1,RNN,F0,2012,valid,1.94664413838,2527,251,0.629217099995,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",8
+WTI,history,1,RNN,F0,2015,valid,3.13136559341,3277,243,0.437337700001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",2
+WTI,history,1,RNN,F0,2009,valid,3.1411798733,1813,249,1.47014039999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",19
+WTI,history,1,RNN,F0,2012,valid,1.94944683354,2527,251,0.919431600007,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",5
+WTI,history,1,RNN,F0,2015,valid,3.1112941478,3277,243,0.7051622,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",1
+WTI,history,1,RNN,F0,2009,valid,3.15541190495,1813,249,3.2122701,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",22
+WTI,history,1,RNN,F0,2012,valid,1.94877334317,2527,251,4.2643177,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",19
+WTI,history,1,RNN,F0,2015,valid,3.14754729639,3277,243,1.8124291,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",2
+WTI,history,1,RNN,F0,2009,valid,3.15792765919,1813,249,1.2244548,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",12
+WTI,history,1,RNN,F0,2012,valid,1.94985724271,2527,251,1.2809038,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",8
+WTI,history,1,RNN,F0,2015,valid,3.12036030245,3277,243,0.7246418,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",1
+WTI,history,1,LSTM,F0,2009,valid,3.13470270865,1813,249,1.14650269999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+WTI,history,1,LSTM,F0,2012,valid,1.97316998594,2527,251,1.30596899999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",12
+WTI,history,1,LSTM,F0,2015,valid,3.14040891425,3277,243,0.819166000001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",5
+WTI,history,1,LSTM,F0,2009,valid,3.13538333053,1813,249,1.4223165,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",19
+WTI,history,1,LSTM,F0,2012,valid,1.98257511279,2527,251,1.9228481,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",18
+WTI,history,1,LSTM,F0,2015,valid,3.1209556012,3277,243,0.980645799995,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",3
+WTI,history,1,LSTM,F0,2009,valid,3.1404019638,1813,249,8.85028310001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+WTI,history,1,LSTM,F0,2012,valid,1.97756511079,2527,251,12.3101737,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",17
+WTI,history,1,LSTM,F0,2015,valid,3.13544859088,3277,243,9.75707789999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",8
+WTI,history,1,LSTM,F0,2009,valid,3.13033807144,1813,249,2.550005,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",21
+WTI,history,1,LSTM,F0,2012,valid,1.9829037186,2527,251,3.2601444,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",15
+WTI,history,1,LSTM,F0,2015,valid,3.12700831681,3277,243,2.8515973,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",8
+WTI,history,20,XGBoost,F0,2009,valid,3.17207768305,1794,230,0.0894886000024,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,20,XGBoost,F0,2012,valid,2.06024576497,2508,232,0.0924295000004,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,20,XGBoost,F0,2015,valid,3.20375926994,3258,224,0.118762500002,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,20,XGBoost,F0,2009,valid,3.17824128441,1794,230,0.167928299998,1,True,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,20,XGBoost,F0,2012,valid,2.04618262076,2508,232,0.182384200001,1,True,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,20,XGBoost,F0,2015,valid,3.20687087869,3258,224,0.184026399991,1,True,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,20,XGBoost,F0,2009,valid,3.17338009341,1794,230,0.0601343999879,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,20,XGBoost,F0,2012,valid,2.05793087589,2508,232,0.0476643000002,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,20,XGBoost,F0,2015,valid,3.20034652027,3258,224,0.0650532,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,20,XGBoost,F0,2009,valid,3.16313894355,1794,230,0.0791959000053,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,20,XGBoost,F0,2012,valid,2.07676622304,2508,232,0.113606500003,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,20,XGBoost,F0,2015,valid,3.20374616526,3258,224,0.0995236999879,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,20,RNN,F0,2009,valid,3.18283687434,1794,230,0.834090899996,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",22
+WTI,history,20,RNN,F0,2012,valid,2.05799122072,2508,232,0.752603100002,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",11
+WTI,history,20,RNN,F0,2015,valid,3.12939947778,3258,224,0.379964899999,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",1
+WTI,history,20,RNN,F0,2009,valid,3.19789927237,1794,230,0.532022200001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",3
+WTI,history,20,RNN,F0,2012,valid,2.04775104315,2508,232,0.616240200005,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",2
+WTI,history,20,RNN,F0,2015,valid,3.13098800727,3258,224,0.587633300005,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",1
+WTI,history,20,RNN,F0,2009,valid,3.18657090447,1794,230,3.2352421,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",22
+WTI,history,20,RNN,F0,2012,valid,2.05989630149,2508,232,4.36208770001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",17
+WTI,history,20,RNN,F0,2015,valid,3.13058915313,3258,224,1.76386970001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",2
+WTI,history,20,RNN,F0,2009,valid,3.19097762229,1794,230,0.731991799999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",3
+WTI,history,20,RNN,F0,2012,valid,2.04996292229,2508,232,0.738614000002,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",2
+WTI,history,20,RNN,F0,2015,valid,3.13778724529,3258,224,0.804488900001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",1
+WTI,history,20,LSTM,F0,2009,valid,3.17549591116,1794,230,1.86973609999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+WTI,history,20,LSTM,F0,2012,valid,2.07338985938,2508,232,2.5108548,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+WTI,history,20,LSTM,F0,2015,valid,3.11645065847,3258,224,0.9337256,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",2
+WTI,history,20,LSTM,F0,2009,valid,3.17141331139,1794,230,1.3096025,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",14
+WTI,history,20,LSTM,F0,2012,valid,2.08076071897,2508,232,1.92459930001,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",20
+WTI,history,20,LSTM,F0,2015,valid,3.10727837752,3258,224,0.809398600002,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",2
+WTI,history,20,LSTM,F0,2009,valid,3.1743797467,1794,230,10.5375533,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",21
+WTI,history,20,LSTM,F0,2012,valid,2.07589704894,2508,232,9.14972250001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",11
+WTI,history,20,LSTM,F0,2015,valid,3.11832594666,3258,224,4.94004080001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",2
+WTI,history,20,LSTM,F0,2009,valid,3.19179750252,1794,230,2.84308400001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",10
+WTI,history,20,LSTM,F0,2012,valid,2.06486427842,2508,232,3.3549145,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",9
+WTI,history,20,LSTM,F0,2015,valid,3.11428191881,3258,224,2.1147427,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",2
+WTI,history,5,XGBoost,F0,2009,valid,3.15264293156,1809,245,0.0935771000077,0,True,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,5,XGBoost,F0,2012,valid,2.0077725346,2523,247,0.112645800007,0,True,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,5,XGBoost,F0,2015,valid,3.1583464187,3273,239,0.125192399995,0,True,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+WTI,history,5,XGBoost,F0,2009,valid,3.15581996135,1809,245,0.173578000002,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,5,XGBoost,F0,2012,valid,2.00553554754,2523,247,0.171762900005,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,5,XGBoost,F0,2015,valid,3.16347635534,3273,239,0.177244099992,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+WTI,history,5,XGBoost,F0,2009,valid,3.15884625441,1809,245,0.0632416000008,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,5,XGBoost,F0,2012,valid,2.00383443993,2523,247,0.0673129000061,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,5,XGBoost,F0,2015,valid,3.16097855436,3273,239,0.0652032000071,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+WTI,history,5,XGBoost,F0,2009,valid,3.15168430944,1809,245,0.104926800006,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,5,XGBoost,F0,2012,valid,2.03388630124,2523,247,0.102487199998,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,5,XGBoost,F0,2015,valid,3.16362681832,3273,239,0.0904640999943,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+WTI,history,5,RNN,F0,2009,valid,3.16370721615,1809,245,0.810602199999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",22
+WTI,history,5,RNN,F0,2012,valid,2.01093704376,2523,247,0.862847700002,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",12
+WTI,history,5,RNN,F0,2015,valid,3.13731067075,3273,239,0.412288899999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",2
+WTI,history,5,RNN,F0,2009,valid,3.1686764916,1809,245,1.30157169999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",14
+WTI,history,5,RNN,F0,2012,valid,1.99077553672,2523,247,0.648310699995,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",2
+WTI,history,5,RNN,F0,2015,valid,3.12654388556,3273,239,0.667965000001,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",1
+WTI,history,5,RNN,F0,2009,valid,3.17783061242,1809,245,3.1912763,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",22
+WTI,history,5,RNN,F0,2012,valid,1.99905555192,2523,247,4.4413121,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",21
+WTI,history,5,RNN,F0,2015,valid,3.14319415011,3273,239,2.02503450001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",2
+WTI,history,5,RNN,F0,2009,valid,3.1778194,1809,245,1.2159808,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",9
+WTI,history,5,RNN,F0,2012,valid,1.99983186823,2523,247,0.718352300013,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",2
+WTI,history,5,RNN,F0,2015,valid,3.14188959373,3273,239,0.829833399999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",1
+WTI,history,5,LSTM,F0,2009,valid,3.16194388729,1809,245,1.61309649999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+WTI,history,5,LSTM,F0,2012,valid,2.01831967786,2523,247,1.8377823,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",20
+WTI,history,5,LSTM,F0,2015,valid,3.14512426125,3273,239,0.748149599996,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",2
+WTI,history,5,LSTM,F0,2009,valid,3.16104079694,1809,245,1.6310791,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",18
+WTI,history,5,LSTM,F0,2012,valid,1.99887196451,2523,247,2.0867438,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",20
+WTI,history,5,LSTM,F0,2015,valid,3.12529692646,3273,239,0.978928300014,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",3
+WTI,history,5,LSTM,F0,2009,valid,3.14852859692,1809,245,11.0108007,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+WTI,history,5,LSTM,F0,2012,valid,2.01328719934,2523,247,14.3778667,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",17
+WTI,history,5,LSTM,F0,2015,valid,3.14284882503,3273,239,11.7458556,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",8
+WTI,history,5,LSTM,F0,2009,valid,3.15068907863,1809,245,4.87754630001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",21
+WTI,history,5,LSTM,F0,2012,valid,2.02080292162,2523,247,3.91945979999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",10
+WTI,history,5,LSTM,F0,2015,valid,3.13362225058,3273,239,4.76649730001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",9
+XLE,combined,5,XGBoost,F5,2013,valid,0.834982014629,565,247,0.267807000011,F5,False,,
+XLE,combined,5,XGBoost,F6-prod,2013,valid,0.836170583821,565,247,0.0650300999987,F6-prod,False,,
+XLE,combined,5,XGBoost,F6-tci,2013,valid,0.822606395325,565,247,0.0647708000033,F6-tci,False,,
+XLE,combined,5,XGBoost,F5,2014,valid,1.20248629963,817,247,0.0581407000136,F5,False,,
+XLE,combined,5,XGBoost,F6-prod,2014,valid,1.21128743517,817,247,0.0665873999969,F6-prod,False,,
+XLE,combined,5,XGBoost,F6-tci,2014,valid,1.39349421114,817,247,0.0685858999932,F6-tci,False,,
+XLE,combined,5,XGBoost,F5,2015,valid,1.96881912018,1069,181,0.0674089000095,F5,False,,
+XLE,combined,5,XGBoost,F6-prod,2015,valid,1.97550320843,1069,181,0.062279299993,F6-prod,False,,
+XLE,combined,5,XGBoost,F6-tci,2015,valid,2.00029781805,1069,181,0.0672209999902,F6-tci,False,,
+XLE,extended,1,XGBoost,F1,2013,valid,0.773985607361,576,251,0.100204999995,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,1,XGBoost,F1,2014,valid,1.20989562964,828,251,0.101850599996,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,1,XGBoost,F1,2015,valid,1.8598138208,1080,251,0.105760000006,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,1,XGBoost,F1,2013,valid,0.812271629676,576,251,0.147079000002,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,1,XGBoost,F1,2014,valid,1.24062551468,828,251,0.166368300008,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,1,XGBoost,F1,2015,valid,1.85564904919,1080,251,0.164739199987,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,1,XGBoost,F1,2013,valid,0.75736646111,576,251,0.0422937999974,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,1,XGBoost,F1,2014,valid,1.18869151365,828,251,0.0536313000048,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,1,XGBoost,F1,2015,valid,1.85744933739,1080,251,0.0524226999987,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,1,XGBoost,F1,2013,valid,0.806847832782,576,251,0.10571589999,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,1,XGBoost,F1,2014,valid,1.15205077553,828,251,0.0825437000021,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,1,XGBoost,F1,2015,valid,1.81114817381,1080,251,0.104676400006,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,1,RNN,F1,2013,valid,0.766715275174,576,251,0.161887599999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE,extended,1,RNN,F1,2014,valid,1.10269030575,828,251,0.210395400005,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",6
+XLE,extended,1,RNN,F1,2015,valid,1.78328466516,1080,251,0.236751400007,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE,extended,1,RNN,F1,2013,valid,0.758234842486,576,251,0.410936,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",11
+XLE,extended,1,RNN,F1,2014,valid,1.04316802689,828,251,0.595033599995,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",9
+XLE,extended,1,RNN,F1,2015,valid,1.80881406765,1080,251,0.468168299994,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",5
+XLE,extended,1,RNN,F1,2013,valid,0.769607745133,576,251,0.718205900004,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",6
+XLE,extended,1,RNN,F1,2014,valid,1.10431482336,828,251,0.909264200003,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",7
+XLE,extended,1,RNN,F1,2015,valid,1.78470494886,1080,251,1.0253159,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+XLE,extended,1,RNN,F1,2013,valid,0.756032566067,576,251,0.357745500005,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",7
+XLE,extended,1,RNN,F1,2014,valid,1.06645747681,828,251,0.887165100008,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",13
+XLE,extended,1,RNN,F1,2015,valid,1.80566185176,1080,251,0.492250499999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",5
+XLE,extended,1,LSTM,F1,2013,valid,0.840984817523,576,251,0.500881600005,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",17
+XLE,extended,1,LSTM,F1,2014,valid,1.06756721496,828,251,0.77179720001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+XLE,extended,1,LSTM,F1,2015,valid,1.7923075505,1080,251,0.530414199995,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",10
+XLE,extended,1,LSTM,F1,2013,valid,0.821188987777,576,251,0.460691300003,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",13
+XLE,extended,1,LSTM,F1,2014,valid,1.06593604568,828,251,0.801816299994,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+XLE,extended,1,LSTM,F1,2015,valid,1.78323396407,1080,251,0.83314870001,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",12
+XLE,extended,1,LSTM,F1,2013,valid,0.842468217278,576,251,3.38104929999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE,extended,1,LSTM,F1,2014,valid,1.08290687056,828,251,5.1563783,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE,extended,1,LSTM,F1,2015,valid,1.79627257813,1080,251,4.8808475,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",13
+XLE,extended,1,LSTM,F1,2013,valid,0.801394120776,576,251,1.08763179999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",15
+XLE,extended,1,LSTM,F1,2014,valid,1.07304574881,828,251,1.2110429,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+XLE,extended,1,LSTM,F1,2015,valid,1.80058989481,1080,251,1.5616824,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",13
+XLE,extended,20,XGBoost,F1,2013,valid,0.95108228725,557,232,0.0968390000053,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,20,XGBoost,F1,2014,valid,1.21861117182,809,232,0.0998483000003,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,20,XGBoost,F1,2015,valid,1.85500898315,1061,232,0.0907298000093,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,20,XGBoost,F1,2013,valid,0.939750265838,557,232,0.143948600002,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,20,XGBoost,F1,2014,valid,1.21673791897,809,232,0.175615800006,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,20,XGBoost,F1,2015,valid,1.88336771131,1061,232,0.205059700005,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,20,XGBoost,F1,2013,valid,0.948633967247,557,232,0.0601993000018,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,20,XGBoost,F1,2014,valid,1.20997262976,809,232,0.0790377000085,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,20,XGBoost,F1,2015,valid,1.85367352121,1061,232,0.0660400999914,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,20,XGBoost,F1,2013,valid,0.957713421784,557,232,0.0934702999948,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,20,XGBoost,F1,2014,valid,1.19379859551,809,232,0.127163800003,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,20,XGBoost,F1,2015,valid,1.81960546702,1061,232,0.0890156000096,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,20,RNN,F1,2013,valid,0.846138924081,557,232,0.171477600001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE,extended,20,RNN,F1,2014,valid,1.15836619713,809,232,0.147853899995,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",2
+XLE,extended,20,RNN,F1,2015,valid,1.79439663168,1061,232,0.394787800004,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",10
+XLE,extended,20,RNN,F1,2013,valid,0.844816262778,557,232,0.255192199998,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",5
+XLE,extended,20,RNN,F1,2014,valid,1.13446446045,809,232,0.495844400008,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",7
+XLE,extended,20,RNN,F1,2015,valid,1.80276320079,1061,232,0.639753799987,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",8
+XLE,extended,20,RNN,F1,2013,valid,0.850516441264,557,232,0.582569699996,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+XLE,extended,20,RNN,F1,2014,valid,1.16066365013,809,232,0.67026449999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",3
+XLE,extended,20,RNN,F1,2015,valid,1.79406285917,1061,232,1.4904406,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",12
+XLE,extended,20,RNN,F1,2013,valid,0.858481710138,557,232,0.317287400001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",6
+XLE,extended,20,RNN,F1,2014,valid,1.15024740602,809,232,0.527643900001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",8
+XLE,extended,20,RNN,F1,2015,valid,1.79117606254,1061,232,0.5224456,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",5
+XLE,extended,20,LSTM,F1,2013,valid,0.930644016189,557,232,0.478473199997,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",17
+XLE,extended,20,LSTM,F1,2014,valid,1.16334753075,809,232,0.617339899996,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",21
+XLE,extended,20,LSTM,F1,2015,valid,1.76996505605,1061,232,0.6034277,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",11
+XLE,extended,20,LSTM,F1,2013,valid,0.93606383936,557,232,0.568655700001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",14
+XLE,extended,20,LSTM,F1,2014,valid,1.15798446523,809,232,0.880821300001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",17
+XLE,extended,20,LSTM,F1,2015,valid,1.7835349924,1061,232,0.952547299996,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",14
+XLE,extended,20,LSTM,F1,2013,valid,0.929362842477,557,232,4.0475975,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",20
+XLE,extended,20,LSTM,F1,2014,valid,1.15984334787,809,232,4.9681214,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",21
+XLE,extended,20,LSTM,F1,2015,valid,1.74081164242,1061,232,7.20318539999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE,extended,20,LSTM,F1,2013,valid,0.875126167215,557,232,0.853186799999,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",14
+XLE,extended,20,LSTM,F1,2014,valid,1.16282532924,809,232,0.886032200011,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",7
+XLE,extended,20,LSTM,F1,2015,valid,1.78312469695,1061,232,1.8171893,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+XLE,extended,5,XGBoost,F1,2013,valid,0.849420517779,572,247,0.0993103999936,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,5,XGBoost,F1,2014,valid,1.28852117413,824,247,0.113437199994,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,5,XGBoost,F1,2015,valid,1.77194067693,1076,247,0.114256800007,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,extended,5,XGBoost,F1,2013,valid,0.887162146555,572,247,0.205875500003,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,5,XGBoost,F1,2014,valid,1.29593010811,824,247,0.190666199996,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,5,XGBoost,F1,2015,valid,1.77942552606,1076,247,0.198374500003,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,extended,5,XGBoost,F1,2013,valid,0.849301087171,572,247,0.0609854000068,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,5,XGBoost,F1,2014,valid,1.28615124181,824,247,0.0556123999995,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,5,XGBoost,F1,2015,valid,1.77231311146,1076,247,0.0795327999949,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,extended,5,XGBoost,F1,2013,valid,0.833078404258,572,247,0.135241199998,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,5,XGBoost,F1,2014,valid,1.19057747546,824,247,0.111634400004,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,5,XGBoost,F1,2015,valid,1.7893316311,1076,247,0.0984698999964,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,extended,5,RNN,F1,2013,valid,0.790069557638,572,247,0.158260600001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE,extended,5,RNN,F1,2014,valid,1.13975135922,824,247,0.158806500011,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",2
+XLE,extended,5,RNN,F1,2015,valid,1.79127082126,1076,247,0.428444000005,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",12
+XLE,extended,5,RNN,F1,2013,valid,0.794008690309,572,247,0.533608400001,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",12
+XLE,extended,5,RNN,F1,2014,valid,1.11130800853,824,247,0.426082999998,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",7
+XLE,extended,5,RNN,F1,2015,valid,1.79463406712,1076,247,0.583408899998,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",8
+XLE,extended,5,RNN,F1,2013,valid,0.791595358358,572,247,0.5959057,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+XLE,extended,5,RNN,F1,2014,valid,1.13867963733,824,247,0.737436099997,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",3
+XLE,extended,5,RNN,F1,2015,valid,1.79053498573,1076,247,2.0732379,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",16
+XLE,extended,5,RNN,F1,2013,valid,0.793245889859,572,247,0.335534800004,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",6
+XLE,extended,5,RNN,F1,2014,valid,1.1247262758,824,247,0.432258999994,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",8
+XLE,extended,5,RNN,F1,2015,valid,1.7938118676,1076,247,0.755583699996,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",10
+XLE,extended,5,LSTM,F1,2013,valid,0.843692815822,572,247,0.625542599999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",19
+XLE,extended,5,LSTM,F1,2014,valid,1.15144621258,824,247,0.614345199996,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",20
+XLE,extended,5,LSTM,F1,2015,valid,1.77714563417,1076,247,0.712066799999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",12
+XLE,extended,5,LSTM,F1,2013,valid,0.84254264379,572,247,0.601490199988,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",14
+XLE,extended,5,LSTM,F1,2014,valid,1.15180683708,824,247,0.851436299999,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",17
+XLE,extended,5,LSTM,F1,2015,valid,1.77164504931,1076,247,1.0953987,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+XLE,extended,5,LSTM,F1,2013,valid,0.84708384525,572,247,3.3628747,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE,extended,5,LSTM,F1,2014,valid,1.14655952237,824,247,4.469021,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE,extended,5,LSTM,F1,2015,valid,1.76785999327,1076,247,6.1725039,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE,extended,5,LSTM,F1,2013,valid,0.806834652398,572,247,0.885281299998,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",15
+XLE,extended,5,LSTM,F1,2014,valid,1.14260337558,824,247,1.30953860001,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",15
+XLE,extended,5,LSTM,F1,2015,valid,1.78744426052,1076,247,1.8394792,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+XLE,history,1,XGBoost,F0,2009,valid,2.4370590781,2143,251,0.120702400003,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,1,XGBoost,F0,2012,valid,1.2947972763,2899,249,0.1083602,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,1,XGBoost,F0,2015,valid,1.80732466783,3653,251,0.138607800007,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,1,XGBoost,F0,2009,valid,2.4362936805,2143,251,0.176272099998,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,1,XGBoost,F0,2012,valid,1.29931928414,2899,249,0.191059699995,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,1,XGBoost,F0,2015,valid,1.80474303989,3653,251,0.234576699993,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,1,XGBoost,F0,2009,valid,2.41771280691,2143,251,0.0765619999875,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,1,XGBoost,F0,2012,valid,1.28863102174,2899,249,0.0692812999914,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,1,XGBoost,F0,2015,valid,1.79398701186,3653,251,0.0750491999934,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,1,XGBoost,F0,2009,valid,2.43217165161,2143,251,0.122455200006,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,1,XGBoost,F0,2012,valid,1.30120407926,2899,249,0.110310199991,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,1,XGBoost,F0,2015,valid,1.8066215673,3653,251,0.127968600005,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,1,RNN,F0,2009,valid,2.37726393691,2143,251,0.699740800002,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",10
+XLE,history,1,RNN,F0,2012,valid,1.25173548363,2899,249,0.449804400007,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",3
+XLE,history,1,RNN,F0,2015,valid,1.78126530342,3653,251,1.55509730001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",22
+XLE,history,1,RNN,F0,2009,valid,2.38012053737,2143,251,1.18557439999,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",10
+XLE,history,1,RNN,F0,2012,valid,1.26260170084,2899,249,0.814318000004,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",2
+XLE,history,1,RNN,F0,2015,valid,1.76653664907,3653,251,3.4578266,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",22
+XLE,history,1,RNN,F0,2009,valid,2.37648618173,2143,251,4.0129245,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",14
+XLE,history,1,RNN,F0,2012,valid,1.25976484891,2899,249,2.20117829999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",4
+XLE,history,1,RNN,F0,2015,valid,1.77574015455,3653,251,6.71797530001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",22
+XLE,history,1,RNN,F0,2009,valid,2.37753251347,2143,251,1.36012329999,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",9
+XLE,history,1,RNN,F0,2012,valid,1.25006527834,2899,249,0.848657299997,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",2
+XLE,history,1,RNN,F0,2015,valid,1.77493933451,3653,251,2.3296427,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",10
+XLE,history,1,LSTM,F0,2009,valid,2.37995601198,2143,251,1.1675004,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",14
+XLE,history,1,LSTM,F0,2012,valid,1.2731426054,2899,249,1.0623467,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",7
+XLE,history,1,LSTM,F0,2015,valid,1.78170319503,3653,251,1.37688689999,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",5
+XLE,history,1,LSTM,F0,2009,valid,2.40423389312,2143,251,1.62723090001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",16
+XLE,history,1,LSTM,F0,2012,valid,1.27152782324,2899,249,1.98390390001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",12
+XLE,history,1,LSTM,F0,2015,valid,1.76803626937,3653,251,2.7756044,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+XLE,history,1,LSTM,F0,2009,valid,2.38002298927,2143,251,10.2803728,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE,history,1,LSTM,F0,2012,valid,1.28105808903,2899,249,9.5973319,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",9
+XLE,history,1,LSTM,F0,2015,valid,1.77516323044,3653,251,10.6269024,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",8
+XLE,history,1,LSTM,F0,2009,valid,2.38400837647,2143,251,2.9363533,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",16
+XLE,history,1,LSTM,F0,2012,valid,1.27603458636,2899,249,2.28551060001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",8
+XLE,history,1,LSTM,F0,2015,valid,1.77957510574,3653,251,4.30749419999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",12
+XLE,history,20,XGBoost,F0,2009,valid,2.59059661861,2124,232,0.115775700004,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,20,XGBoost,F0,2012,valid,1.37950836846,2880,230,0.119977199996,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,20,XGBoost,F0,2015,valid,1.8732975459,3634,232,0.119407899998,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,20,XGBoost,F0,2009,valid,2.57757846718,2124,232,0.1931224,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,20,XGBoost,F0,2012,valid,1.38226556334,2880,230,0.218572900005,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,20,XGBoost,F0,2015,valid,1.85977903749,3634,232,0.195127199986,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,20,XGBoost,F0,2009,valid,2.53528348327,2124,232,0.0701900999993,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,20,XGBoost,F0,2012,valid,1.3608165543,2880,230,0.0733211000043,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,20,XGBoost,F0,2015,valid,1.8448458124,3634,232,0.0708282999985,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,20,XGBoost,F0,2009,valid,2.49802130566,2124,232,0.106406100007,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,20,XGBoost,F0,2012,valid,1.37836734929,2880,230,0.123847899988,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,20,XGBoost,F0,2015,valid,1.8722633271,3634,232,0.11491460001,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,20,RNN,F0,2009,valid,2.4260753041,2124,232,0.421109400006,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE,history,20,RNN,F0,2012,valid,1.3044574473,2880,230,0.419532900007,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",3
+XLE,history,20,RNN,F0,2015,valid,1.80290648303,3634,232,0.494189899997,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",2
+XLE,history,20,RNN,F0,2009,valid,2.42556963943,2124,232,0.681357299996,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",3
+XLE,history,20,RNN,F0,2012,valid,1.32118147108,2880,230,0.884469099998,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",2
+XLE,history,20,RNN,F0,2015,valid,1.8059131317,3634,232,1.2094065,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",3
+XLE,history,20,RNN,F0,2009,valid,2.42521267301,2124,232,2.1603952,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+XLE,history,20,RNN,F0,2012,valid,1.31239387922,2880,230,2.4408343,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",4
+XLE,history,20,RNN,F0,2015,valid,1.80498913699,3634,232,2.8294724,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",4
+XLE,history,20,RNN,F0,2009,valid,2.4286819675,2124,232,0.653771700003,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",3
+XLE,history,20,RNN,F0,2012,valid,1.30929458625,2880,230,0.899592500005,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",2
+XLE,history,20,RNN,F0,2015,valid,1.79814302983,3634,232,1.04038399999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",1
+XLE,history,20,LSTM,F0,2009,valid,2.4222694234,2124,232,1.3867423,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",12
+XLE,history,20,LSTM,F0,2012,valid,1.33231507114,2880,230,0.89766789999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",5
+XLE,history,20,LSTM,F0,2015,valid,1.79061843514,3634,232,1.17535990001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",4
+XLE,history,20,LSTM,F0,2009,valid,2.41124239665,2124,232,1.46203369999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",14
+XLE,history,20,LSTM,F0,2012,valid,1.33285695134,2880,230,2.50573060001,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",20
+XLE,history,20,LSTM,F0,2015,valid,1.76514579899,3634,232,1.7581444,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",8
+XLE,history,20,LSTM,F0,2009,valid,2.4214998143,2124,232,11.1023217,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",15
+XLE,history,20,LSTM,F0,2012,valid,1.34654906185,2880,230,8.74353170001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",6
+XLE,history,20,LSTM,F0,2015,valid,1.78280801318,3634,232,9.1970824,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",5
+XLE,history,20,LSTM,F0,2009,valid,2.41619028668,2124,232,2.5150062,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",12
+XLE,history,20,LSTM,F0,2012,valid,1.34186737346,2880,230,1.9916331,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",5
+XLE,history,20,LSTM,F0,2015,valid,1.77809785613,3634,232,2.9816112,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",4
+XLE,history,5,XGBoost,F0,2009,valid,2.45247981619,2139,247,0.109595200003,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,5,XGBoost,F0,2012,valid,1.30932916005,2895,245,0.111352100008,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,5,XGBoost,F0,2015,valid,1.81357801413,3649,247,0.120811200002,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE,history,5,XGBoost,F0,2009,valid,2.44530005643,2139,247,0.200466199996,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,5,XGBoost,F0,2012,valid,1.3187102664,2895,245,0.195817400003,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,5,XGBoost,F0,2015,valid,1.81185105409,3649,247,0.199651999996,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE,history,5,XGBoost,F0,2009,valid,2.44447148993,2139,247,0.0539201000065,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,5,XGBoost,F0,2012,valid,1.30442155527,2895,245,0.0728305000084,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,5,XGBoost,F0,2015,valid,1.80755323475,3649,247,0.0752495999914,2,True,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE,history,5,XGBoost,F0,2009,valid,2.44388238456,2139,247,0.126246900007,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,5,XGBoost,F0,2012,valid,1.30305884522,2895,245,0.110107300003,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,5,XGBoost,F0,2015,valid,1.81332924189,3649,247,0.119124100005,3,False,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE,history,5,RNN,F0,2009,valid,2.39307750404,2139,247,0.866165700005,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",13
+XLE,history,5,RNN,F0,2012,valid,1.25224994729,2895,245,0.459781800004,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",3
+XLE,history,5,RNN,F0,2015,valid,1.76963478298,3649,247,0.9294219,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",7
+XLE,history,5,RNN,F0,2009,valid,2.39091333151,2139,247,1.235482,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",9
+XLE,history,5,RNN,F0,2012,valid,1.25910881268,2895,245,0.787911800013,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",2
+XLE,history,5,RNN,F0,2015,valid,1.77862569157,3649,247,1.6008433,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",6
+XLE,history,5,RNN,F0,2009,valid,2.39238116129,2139,247,4.50546479999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",16
+XLE,history,5,RNN,F0,2012,valid,1.26098742592,2895,245,2.17651230001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",4
+XLE,history,5,RNN,F0,2015,valid,1.77308832742,3649,247,4.7135403,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",10
+XLE,history,5,RNN,F0,2009,valid,2.39112238447,2139,247,1.4214964,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",11
+XLE,history,5,RNN,F0,2012,valid,1.25007160728,2895,245,0.837380900004,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",2
+XLE,history,5,RNN,F0,2015,valid,1.7789248948,3649,247,1.53154910001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",5
+XLE,history,5,LSTM,F0,2009,valid,2.39388412279,2139,247,1.7677009,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",15
+XLE,history,5,LSTM,F0,2012,valid,1.27474695753,2895,245,0.853758500001,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",5
+XLE,history,5,LSTM,F0,2015,valid,1.76366883719,3649,247,1.74679020001,0,True,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",11
+XLE,history,5,LSTM,F0,2009,valid,2.40669710341,2139,247,1.7978632,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+XLE,history,5,LSTM,F0,2012,valid,1.27565869184,2895,245,1.7370046,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",12
+XLE,history,5,LSTM,F0,2015,valid,1.76513702657,3649,247,1.60420460001,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",7
+XLE,history,5,LSTM,F0,2009,valid,2.39401089951,2139,247,11.6883422,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",19
+XLE,history,5,LSTM,F0,2012,valid,1.28833256931,2895,245,10.4374673,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",9
+XLE,history,5,LSTM,F0,2015,valid,1.76319932373,3649,247,12.7693922,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",9
+XLE,history,5,LSTM,F0,2009,valid,2.39375017115,2139,247,2.7709687,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",14
+XLE,history,5,LSTM,F0,2012,valid,1.28331085919,2895,245,3.5299681,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",12
+XLE,history,5,LSTM,F0,2015,valid,1.77305031911,3649,247,4.48020939999,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",12
+XLE NAV,extended,1,XGBoost,F1,2013,valid,0.804266433123,578,251,0.0953204999969,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE NAV,extended,1,XGBoost,F1,2014,valid,1.21062978816,830,252,0.0915084000007,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE NAV,extended,1,XGBoost,F1,2015,valid,1.82426303616,1083,251,0.105476600002,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE NAV,extended,1,XGBoost,F1,2013,valid,0.846815125067,578,251,0.14487460001,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE NAV,extended,1,XGBoost,F1,2014,valid,1.23920001619,830,252,0.172525499991,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE NAV,extended,1,XGBoost,F1,2015,valid,1.87391641038,1083,251,0.172517999992,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE NAV,extended,1,XGBoost,F1,2013,valid,0.804420055485,578,251,0.0557712000009,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE NAV,extended,1,XGBoost,F1,2014,valid,1.1958481661,830,252,0.0612154999981,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE NAV,extended,1,XGBoost,F1,2015,valid,1.82927819992,1083,251,0.0587859999941,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE NAV,extended,1,XGBoost,F1,2013,valid,0.840030088402,578,251,0.0997113000049,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE NAV,extended,1,XGBoost,F1,2014,valid,1.15247449701,830,252,0.0659422000026,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE NAV,extended,1,XGBoost,F1,2015,valid,1.8243187436,1083,251,0.097694600001,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE NAV,extended,1,RNN,F1,2013,valid,0.784313986518,578,251,0.134703399992,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE NAV,extended,1,RNN,F1,2014,valid,1.11246297427,830,252,0.221273000003,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",6
+XLE NAV,extended,1,RNN,F1,2015,valid,1.79179481582,1083,251,0.234934200009,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE NAV,extended,1,RNN,F1,2013,valid,0.77681641031,578,251,0.307091900002,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",7
+XLE NAV,extended,1,RNN,F1,2014,valid,1.05002074795,830,252,0.511622999999,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",8
+XLE NAV,extended,1,RNN,F1,2015,valid,1.81876333238,1083,251,0.480664300005,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",5
+XLE NAV,extended,1,RNN,F1,2013,valid,0.786926724837,578,251,0.576497900009,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+XLE NAV,extended,1,RNN,F1,2014,valid,1.11173822587,830,252,0.87215380001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",8
+XLE NAV,extended,1,RNN,F1,2015,valid,1.79465198813,1083,251,1.16817480001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+XLE NAV,extended,1,RNN,F1,2013,valid,0.774740466257,578,251,0.331437000001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",7
+XLE NAV,extended,1,RNN,F1,2014,valid,1.07282628205,830,252,0.586732900003,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",9
+XLE NAV,extended,1,RNN,F1,2015,valid,1.81785139232,1083,251,0.508099400002,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",5
+XLE NAV,extended,1,LSTM,F1,2013,valid,0.864386597226,578,251,0.448267100001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",17
+XLE NAV,extended,1,LSTM,F1,2014,valid,1.07654341199,830,252,0.623510100006,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+XLE NAV,extended,1,LSTM,F1,2015,valid,1.80351684145,1083,251,0.668778399995,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",11
+XLE NAV,extended,1,LSTM,F1,2013,valid,0.843883218231,578,251,0.510455099997,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",14
+XLE NAV,extended,1,LSTM,F1,2014,valid,1.07559026044,830,252,0.796971600008,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+XLE NAV,extended,1,LSTM,F1,2015,valid,1.79229617801,1083,251,0.6580923,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",12
+XLE NAV,extended,1,LSTM,F1,2013,valid,0.85977995142,578,251,3.999639,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE NAV,extended,1,LSTM,F1,2014,valid,1.09052340148,830,252,4.92413499999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE NAV,extended,1,LSTM,F1,2015,valid,1.80540296259,1083,251,5.3600827,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",14
+XLE NAV,extended,1,LSTM,F1,2013,valid,0.823961788541,578,251,0.833908300003,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",13
+XLE NAV,extended,1,LSTM,F1,2014,valid,1.0838941393,830,252,1.63146970001,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",22
+XLE NAV,extended,1,LSTM,F1,2015,valid,1.8145817669,1083,251,1.4959751,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",12
+XLE NAV,extended,5,XGBoost,F1,2013,valid,0.875204814978,574,247,0.0784821999987,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE NAV,extended,5,XGBoost,F1,2014,valid,1.27430213154,826,248,0.0922033999959,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE NAV,extended,5,XGBoost,F1,2015,valid,1.78257930093,1079,247,0.118852799991,0,False,"{""child"": 8, ""columns"": 1.0, ""depth"": 2, ""eta"": 0.045, ""penalty"": 4.0, ""subsample"": 0.95, ""trees"": 100}",100
+XLE NAV,extended,5,XGBoost,F1,2013,valid,0.893365973146,574,247,0.151466700001,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE NAV,extended,5,XGBoost,F1,2014,valid,1.29988800725,826,248,0.185595400006,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE NAV,extended,5,XGBoost,F1,2015,valid,1.78974965656,1079,247,0.171771600013,1,False,"{""child"": 12, ""columns"": 0.85, ""depth"": 3, ""eta"": 0.035, ""penalty"": 8.0, ""subsample"": 0.8, ""trees"": 150}",150
+XLE NAV,extended,5,XGBoost,F1,2013,valid,0.874718706075,574,247,0.041865799998,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE NAV,extended,5,XGBoost,F1,2014,valid,1.27423998107,826,248,0.0554580999888,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE NAV,extended,5,XGBoost,F1,2015,valid,1.7800224806,1079,247,0.0689319999947,2,False,"{""child"": 4, ""columns"": 0.75, ""depth"": 2, ""eta"": 0.09, ""penalty"": 2.0, ""subsample"": 0.85, ""trees"": 55}",55
+XLE NAV,extended,5,XGBoost,F1,2013,valid,0.856342368545,574,247,0.106574000005,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE NAV,extended,5,XGBoost,F1,2014,valid,1.20324107519,826,248,0.101028100005,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE NAV,extended,5,XGBoost,F1,2015,valid,1.8009233313,1079,247,0.108604900001,3,True,"{""child"": 12, ""columns"": 0.95, ""depth"": 1, ""eta"": 0.04, ""penalty"": 10.0, ""subsample"": 1.0, ""trees"": 125}",125
+XLE NAV,extended,5,RNN,F1,2013,valid,0.808702515105,574,247,0.143001500008,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE NAV,extended,5,RNN,F1,2014,valid,1.14746058005,826,248,0.1504479,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",2
+XLE NAV,extended,5,RNN,F1,2015,valid,1.80015774373,1079,247,0.241155700001,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 12}",4
+XLE NAV,extended,5,RNN,F1,2013,valid,0.811126819377,574,247,0.250555499995,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",5
+XLE NAV,extended,5,RNN,F1,2014,valid,1.11852513519,826,248,0.267590899995,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",3
+XLE NAV,extended,5,RNN,F1,2015,valid,1.80494743588,1079,247,0.565676900005,1,True,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 16}",8
+XLE NAV,extended,5,RNN,F1,2013,valid,0.810018464119,574,247,0.590325099998,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",5
+XLE NAV,extended,5,RNN,F1,2014,valid,1.14565756701,826,248,0.536430700013,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",3
+XLE NAV,extended,5,RNN,F1,2015,valid,1.79993803932,1079,247,1.55825280001,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 12}",11
+XLE NAV,extended,5,RNN,F1,2013,valid,0.814252254083,574,247,0.370364900009,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",7
+XLE NAV,extended,5,RNN,F1,2014,valid,1.12847258711,826,248,0.457497800002,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",7
+XLE NAV,extended,5,RNN,F1,2015,valid,1.80213744208,1079,247,0.725795899998,3,False,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 24}",10
+XLE NAV,extended,5,LSTM,F1,2013,valid,0.865010356278,574,247,0.485124600003,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",20
+XLE NAV,extended,5,LSTM,F1,2014,valid,1.15895517709,826,248,0.680319799998,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",22
+XLE NAV,extended,5,LSTM,F1,2015,valid,1.78784538438,1079,247,0.686372299999,0,False,"{""dropout"": 0.05, ""eta"": 0.004, ""length"": 5, ""penalty"": 0.001, ""width"": 6}",13
+XLE NAV,extended,5,LSTM,F1,2013,valid,0.865967903447,574,247,0.572365400003,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",14
+XLE NAV,extended,5,LSTM,F1,2014,valid,1.16061414842,826,248,0.816329699999,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",18
+XLE NAV,extended,5,LSTM,F1,2015,valid,1.78206405679,1079,247,0.996022100007,1,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 20, ""penalty"": 0.003, ""width"": 8}",22
+XLE NAV,extended,5,LSTM,F1,2013,valid,0.865506355071,574,247,4.02695399999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE NAV,extended,5,LSTM,F1,2014,valid,1.15451893786,826,248,7.01665809999,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",22
+XLE NAV,extended,5,LSTM,F1,2015,valid,1.78063351877,1079,247,6.5279573,2,False,"{""dropout"": 0.1, ""eta"": 0.003, ""length"": 60, ""penalty"": 0.005, ""width"": 6}",21
+XLE NAV,extended,5,LSTM,F1,2013,valid,0.827104026499,574,247,0.904240400007,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",15
+XLE NAV,extended,5,LSTM,F1,2014,valid,1.15400393252,826,248,1.39860839999,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",17
+XLE NAV,extended,5,LSTM,F1,2015,valid,1.79640653034,1079,247,1.7626613,3,True,"{""dropout"": 0.18, ""eta"": 0.002, ""length"": 20, ""penalty"": 0.006, ""width"": 12}",21

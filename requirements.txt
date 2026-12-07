@@ -69,3 +69,5 @@ wcwidth==0.9.5
 webencodings==0.6.1
 wrapt==2.5.2
 xlrd==2.0.2
+torch==2.10.0
+xgboost==3.2.0

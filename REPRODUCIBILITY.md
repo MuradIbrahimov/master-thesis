@@ -153,3 +153,22 @@ python code/stage21/verify_applications.py
 ```
 
 The applications read the native Stage 17 observation ledger, the dedicated linked contract table and Stage 20 forecast and connectedness ledgers. In the ignored `data/stage21/` directory, `chronological_oil_features.csv` registers the oil model, origin, availability and parameter cutoff for reuse. `application_paths.csv` distinguishes historical fitted rows from sequential evaluation, and stores the squared-return horizon and its end date. `application_inputs.json` records authority hashes. [Application report](results/stage21/REPORT.md)
+
+## Stage 22 Machine learning and econometric forecasts
+
+Use the already verified Stage 17, 20 and 21 inputs. The pinned Windows replay uses the CPU PyTorch wheel, XGBoost and one CPU thread per model. The learning jobs are independent across market, sample profile and horizon. They record reproducible fingerprints and write fitted weights and native-date forecasts under the ignored `data/stage22/` directory. Input feature matrices and recurrent sequences are assembled in memory.
+
+```text
+python -m pip install torch==2.10.0+cpu --extra-index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+python code/stage22/receipt22.py
+python code/stage21/verify_applications.py
+python code/stage22/design22.py
+python code/stage22/experiment.py main --workers 10
+python code/stage22/experiment.py secondary --workers 10
+python code/stage22/score22.py
+python code/stage22/figures22.py
+python code/stage22/verify22.py
+```
+
+Stage 22 uses the Stage 21 audit preservation workflow. The receipt command captures prior Git and local research bytes if no receipt exists. The local receipt identifies the baseline commit, working-tree status and retained file hashes. The committed [input provenance](results/stage22/input_provenance.csv) records the analysis input hashes. The [report](results/stage22/REPORT.md) documents the common sequence warm-up, purged folds, matched benchmarks, exact multistep moment recursion and paired forecast comparisons.
