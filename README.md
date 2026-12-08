@@ -18,6 +18,8 @@ Historical GPR publication vintages remain unverified. Weak identification, para
 
 The expanded stages cover economic fundamentals, cross-market spillovers, XLE and petroleum products, matched learning benchmarks, and economic announcements and geopolitical news. Stage 24 consolidates the comparable scores and records fresh and archived reproduction evidence. [Final computational audit](results/stage24/REPORT.md) · [Evidence register](results/stage24/evidence_register.csv)
 
+Stage 25 integrates the expanded evidence into the thesis supervisor review copy. The review record documents manuscript changes, source checks, layout verification and remaining sign-off items. [Thesis manuscript](thesis/25_thesis_supervisor_review.docx) · [Review record](thesis/25_manuscript_review.md)
+
 ## Reproduction
 
 Use Python 3.12. Archived verification requires Git LFS and an authorized VIX snapshot. Fresh estimation also uses R with MSGARCH. [Setup and full commands](REPRODUCIBILITY.md) · [Verification record](docs/VERIFICATION.md)

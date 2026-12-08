@@ -1,4 +1,4 @@
-# Research hypotheses and evidence through Stage 24
+# Research hypotheses and evidence for the Stage 25 manuscript
 
 The five hypotheses use the wording supplied by the author. The available record does not independently date the research plan before estimation. Stage 05's original test and all later exploratory reuse of 2020–26 are identified in the linked results. Paired forecast intervals refer to matched target dates. Intervals below are 95%.
 
@@ -18,7 +18,7 @@ The [supplementary research index](../docs/SUPPLEMENTARY.md) connects the oil-sp
 
 ## Exploratory extensions
 
-H6–H10 use previously examined historical periods. The H8 labels below organize the Stage 21 practical questions for this evidence matrix. Stage 11A's original H6/H7 labels refer to OVX and GPR additions in that study.
+H6–H10 use previously examined historical periods. The Stage 21 practical questions are grouped as H8a for XLE forecasts, including oil volatility versus regime probabilities, H8b for futures and petroleum-product forecasts, and H8c for XLE tracking and illustrative allocation. Stage 11A's separate H6 asks about adding OVX to VIX, and its H7 asks about adding GPR to VIX and OVX. The manuscript retains those comparisons in Appendix C. [Stage 21 applications](../results/stage21/REPORT.md) · [Stage 11A conditional tests](../results/stage11a_ovx/11a_brent_H6_lr_bootstrap_summary.csv)
 
 | Hypothesis or research question | Supporting and conflicting evidence | Assessment |
 |---|---|---|
@@ -44,4 +44,4 @@ H6–H10 use previously examined historical periods. The H8 labels below organiz
 | H10c. Geopolitical news features provide additional forecasting information beyond GPR, VIX and OVX. | WTI H5 Ridge validation ΔQLIKE −0.0179 [−0.0313, −0.0070], Holm p = 0.033. Later +0.0002 [−0.0324, 0.0332]. Brent log-link fits fail badly on 2020 extrapolation. [Stage 23](../results/stage23/REPORT.md) · [Extrapolation audit](../results/stage24/brent_ridge_extrapolation.csv) | Supported in one selected WTI validation specification. |
 | H10d. Economic announcement and news features improve selected short-term volatility forecasts. | Later EIA pulse and GDELT gains in selected XGBoost cases are small and often reverse across periods or assets. Forecastable first prints are sparse after 2020. [Forecast comparisons](../results/stage23/paired_forecasts.csv) | Selected point gains with weak generalization. |
 
-The companion audit ledger records fresh fits, fresh simulations and bootstraps, and verified archived evidence separately. The numerical register supplies exact source rows for thesis figures and claims. [Audit ledger](../results/stage21/audit_ledger.csv) · [Stage 24 verification](../results/stage24/verification.csv) · [Evidence register](../results/stage24/evidence_register.csv)
+The original Monte Carlo pilot and the MS-GARCH bootstrap now have complete matched replays. The expanded Gaussian LR, OVX bootstraps and Stage 14B outer and nested simulations retain partial fresh coverage. Hypothesis assessments use the archived full replication counts where the fresh replay is incomplete. The later historical forecast comparisons retain their exploratory status. [Audit ledger](../results/stage21/audit_ledger.csv) · [Verification](../results/stage24/verification.csv) · [Evidence register](../results/stage24/evidence_register.csv)

@@ -213,6 +213,7 @@ def stage10():
     assert original.valid.sum() == original_summary.valid == 2000
     assert original.exceeds_observed.sum() == original_summary.exceedances == 45
     maximum = (joined.lr_fresh - joined.lr_old).abs().max()
+    assert maximum < 1e-5
     # Report paired optimization differences separately from simulation design.
     summary = data(
         work / "results/10_statistical_strengthening/10_lr_bootstrap_summary.csv"
@@ -225,6 +226,9 @@ def stage10():
         summary.add_one_p, (1 + summary.exceedances) / (1 + summary.valid)
     )
     valid = int(summary.valid)
+    if valid == 2000:
+        assert len(joined) == len(original)
+        assert int(summary.exceedances) == int(original_summary.exceedances)
     text = (
         f"{valid:,}/2,000 valid from {len(result):,} attempts; "
         f"{int(summary.exceedances)} exceedances and running p={summary.add_one_p:.6f}; "
@@ -271,6 +275,7 @@ def ovx():
                     np.testing.assert_allclose(a[c], b[c], atol=5e-4, rtol=1e-5)
                     parts.append(f"{len(a)} scored {file} cells")
     boot = RUNS / "ovx_bootstrap"
+    matched_complete = []
     for oil, key in (("brent", "H6"), ("brent", "H7"), ("wti", "H6"), ("wti", "H7")):
         name = f"{base}11a_{oil}_{key}_lr_bootstrap_replications.csv"
         previous = data(ROOT / name)
@@ -280,39 +285,31 @@ def ovx():
         np.testing.assert_allclose(
             (1 + expected.exceedances) / (1 + expected.valid), expected.add_one_p
         )
+        n = 0
         if (boot / name).exists():
             n, error = compared(
                 boot,
                 name,
                 ["oil", "pair", "replication"],
-                ["valid", "lr", "seed_components"],
+                ["valid", "lr", "seed_components", "exceeded"],
                 partial=True,
                 atol=2e-6,
             )
             parts.append(
                 f"{oil} {key} {n:,}/{len(previous):,} fresh bootstrap draws, max LR change {error:.3g}"
             )
+        matched_complete.append(n == len(previous) and (boot / f"{oil}-{key}.complete").exists())
+    boot_done = all(matched_complete)
     row(
         "OVX conditional bootstrap archive",
         "Four original seed and add-one-p ledgers checked; full fresh draws tracked by fit pair",
-        "pass"
-        if all(
-            (boot / f"{oil}-{key}.complete").exists()
-            for oil in ("brent", "wti")
-            for key in ("H6", "H7")
-        )
-        else "incomplete",
+        "pass" if boot_done else "incomplete",
     )
     result = "; ".join(parts)
     row(
         "OVX pinned samples and econometric fits",
         result,
         "pass" if full else "incomplete",
-    )
-    boot_done = all(
-        (boot / f"{oil}-{key}.complete").exists()
-        for oil in ("brent", "wti")
-        for key in ("H6", "H7")
     )
     return result, full, boot_done
 
@@ -350,15 +347,29 @@ def simulation():
     archived = data(ROOT / source / "outer_replications_400.csv").set_index(
         ["dgp", "replication"]
     )
-    greatest = 0.0
+    numeric = ["lr", "estimate_pp", "se_pp", "ci95_low", "ci95_high"]
+    greatest = dict.fromkeys(numeric, 0.0)
     for file in r:
         result = json.loads(file.read_bytes())["row"]
         old = archived.loc[result["dgp"], result["replication"]]
-        assert (
-            result["valid"] == old.valid
-            and result["interval_valid"] == old.interval_valid
-        )
-        greatest = max(greatest, abs(result["lr"] - old.lr))
+        for field in (
+            "return_seed_stream",
+            "optimizer_seed_stream",
+            "valid",
+            "interval_valid",
+            "covers",
+        ):
+            if pd.isna(result[field]):
+                assert pd.isna(old[field]), (file.name, field)
+            else:
+                assert result[field] == old[field], (file.name, field)
+        for field in numeric:
+            if pd.isna(result[field]):
+                assert pd.isna(old[field]), (file.name, field)
+                continue
+            error = abs(result[field] - old[field])
+            assert error < 1e-5, (file.name, field, error)
+            greatest[field] = max(greatest[field], error)
     cover = data(ROOT / source / "coverage_400.csv")
     np.testing.assert_allclose(cover.coverage, cover.covers / cover.interval_valid)
     counted = (
@@ -366,8 +377,9 @@ def simulation():
         if (nested / "bootstrap_test_results.csv").exists()
         else 0
     )
+    original_inner_error = 0.0
     if counted:
-        compared(
+        _, original_inner_error = compared(
             RUNS / "nested",
             f"{source}/bootstrap_test_results.csv",
             ["dgp", "replication", "inner"],
@@ -375,13 +387,58 @@ def simulation():
             partial=True,
             atol=1e-5,
         )
-    extension = len(list((nested / "bootstrap_extension_checkpoints").glob("B_*.json")))
+    checkpoints = sorted((nested / "bootstrap_extension_checkpoints").glob("B_*.json"))
+    max_inner_error = 0.0
+    with zipfile.ZipFile(ROOT / "archives/stage14-bootstrap.zip") as archive:
+        for path in checkpoints:
+            saved = json.loads(
+                archive.read(f"{source}/bootstrap_extension_checkpoints/{path.name}")
+            )
+            fresh = json.loads(path.read_bytes())
+            for key in (
+                "dgp",
+                "replication",
+                "inner",
+                "return_seed_stream",
+                "optimizer_seed_stream",
+                "valid",
+            ):
+                assert fresh[key] == saved[key], (path.name, key)
+            if fresh["valid"]:
+                error = abs(saved["lr"] - fresh["lr"])
+                assert error < 1e-5, (path.name, error)
+                max_inner_error = max(max_inner_error, error)
+    extension = len(checkpoints)
+    extension_done = len(r) == 1850 and (RUNS / "extension" / "summary.complete").exists()
+    if extension_done:
+        for name in ("bias_rmse_400", "coverage_400"):
+            compared(RUNS / "extension", f"{source}/{name}.csv", ["dgp"], atol=1e-5)
+    b_results = "results/14c_heavy_tail/b_bootstrap_30_tests.csv"
+    b_done = extension == 1421 and (RUNS / "nested" / "B-finish.complete").exists()
+    if b_done:
+        compared(RUNS / "nested", b_results, ["dgp", "replication"], atol=1e-5)
+    original_done = counted == 1715 and (RUNS / "nested" / "A-pilot.complete").exists()
+    if original_done:
+        compared(
+            RUNS / "nested",
+            f"{source}/bootstrap_decisions.csv",
+            ["dgp", "replication"],
+            atol=1e-5,
+        )
+    complete = extension_done and b_done and original_done
     first = (
         f"{n}/180 outer fits and {ci}/120 interval attempts, maximum pilot LR/contrast change {err:.3g}, "
         f"maximum interval-ledger change {interval_error:.3g}"
     )
-    second = f"{len(r):,}/1,850 additional outer checkpoints, maximum paired LR delta {greatest:.3g}"
-    third = f"{counted:,}/1,715 original nested attempts and {extension:,}/1,421 Stage 14B/14C B continuation attempts"
+    effect_error = max(greatest[field] for field in numeric[1:])
+    second = (
+        f"{len(r):,}/1,850 additional outer checkpoints, maximum paired LR delta "
+        f"{greatest['lr']:.3g}, maximum effect and interval delta {effect_error:.3g} pp"
+    )
+    third = (
+        f"{counted:,}/1,715 original nested attempts and {extension:,}/1,421 Stage 14B/14C "
+        f"B continuation attempts with maximum LR change {max(original_inner_error, max_inner_error):.3g}"
+    )
     row(
         "Stage 14 simulator and outer pilot",
         first,
@@ -390,9 +447,9 @@ def simulation():
     row(
         "Stage 14B expanded simulation and original nested tests",
         second + "; " + third,
-        "pass" if (len(r), counted, extension) == (1850, 1715, 1421) else "incomplete",
+        "pass" if complete else "incomplete",
     )
-    return first, second, third, (n, ci, len(r), counted, extension)
+    return first, second, third, (n, ci), complete
 
 
 def haas_bootstrap():
@@ -423,8 +480,9 @@ def haas_bootstrap():
                     if old.get(field) is not None:
                         differences.append(abs(old[field] - fresh[field]))
                 assert old.get("boundary") == fresh.get("boundary"), key
+    assert max(differences, default=0) < 1e-5
     take = "/".join(str(v) for v in count)
-    complete = all(
+    complete = count == [16, 832, 832] and all(
         (RUNS / "haas" / f"{name}.complete").exists()
         for name in ("pilot", "main", "effects")
     )
@@ -436,6 +494,23 @@ def haas_bootstrap():
                 ["market", "family"]
                 if name == "main"
                 else ["market", "family", "predictor", "direction"],
+                columns=(
+                    [
+                        "attempted",
+                        "valid",
+                        "failures",
+                        "observed_lr",
+                        "status",
+                        "n_used",
+                        "exceedances",
+                        "add_one_p",
+                        "empirical_mcse",
+                        "simulation95_low",
+                        "simulation95_high",
+                    ]
+                    if name == "main"
+                    else None
+                ),
                 atol=1e-5,
             )
     row(
@@ -704,17 +779,6 @@ def fixed_evidence():
         verify22.verify_figures()
         + f"; {verify23.verify_figures()} Stage 23 figure files validated",
     )
-    pd.testing.assert_frame_equal(
-        register(),
-        data(OUT / "evidence_register.csv"),
-        check_dtype=False,
-        check_exact=False,
-        rtol=2e-10,
-    )
-    row(
-        "Evidence register and claim mappings",
-        f"{len(register())} exact source-row selections",
-    )
     return {
         "E17": (
             "REPRODUCED",
@@ -743,8 +807,7 @@ def fixed_evidence():
 def active_evidence():
     valid, note = stage10()
     ovx_note, ovx_full, ovx_conditional_done = ovx()
-    first, second, third, counts = simulation()
-    outer, intervals, extended, inner, continued = counts
+    first, second, third, pilot_counts, extension_complete = simulation()
     full, count = haas_bootstrap()
     return {
         "E14": (
@@ -758,14 +821,12 @@ def active_evidence():
             "Stage 24 reconstruction, estimation and conditional bootstrap",
         ),
         "E21": (
-            "REPRODUCED" if (outer, intervals) == (180, 120) else "PARTIALLY VERIFIED",
+            "REPRODUCED" if pilot_counts == (180, 120) else "PARTIALLY VERIFIED",
             first + ". " + third,
             "Stage 24 fresh simulator and interval/outer replay",
         ),
         "E22": (
-            "REPRODUCED"
-            if (extended, inner, continued) == (1850, 1715, 1421)
-            else "PARTIALLY VERIFIED",
+            "REPRODUCED" if extension_complete else "PARTIALLY VERIFIED",
             second + ". " + third,
             "Stage 24 fresh simulation and bootstrap with archived design",
         ),
@@ -795,6 +856,18 @@ def main():
     )
     evidence = {} if args.refresh else fixed_evidence()
     evidence.update(active_evidence())
+    registered = register()
+    pd.testing.assert_frame_equal(
+        registered,
+        data(OUT / "evidence_register.csv"),
+        check_dtype=False,
+        check_exact=False,
+        rtol=2e-10,
+    )
+    row(
+        "Evidence register and claim mappings",
+        f"{len(registered)} exact source-row selections",
+    )
     counts = ledger(evidence)
     row("Experiment ledger updated", str(counts))
     prior.update({item["check"]: item for item in CHECKS})
