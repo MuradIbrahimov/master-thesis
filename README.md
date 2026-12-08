@@ -16,6 +16,8 @@ Daily percentage log returns span 4 January 2000 to 26 October 2026. Training en
 
 Historical GPR publication vintages remain unverified. Weak identification, parameter boundaries and sample-sensitive regimes constrain interpretation. The later evaluation reuses explored dates. The exact Wang et al. specification and results could not be independently replicated. [Evidence matrix](thesis/08_research_evidence_matrix.md)
 
+The expanded stages cover economic fundamentals, cross-market spillovers, XLE and petroleum products, matched learning benchmarks, and economic announcements and geopolitical news. Stage 24 consolidates the comparable scores and records fresh and archived reproduction evidence. [Final computational audit](results/stage24/REPORT.md) · [Evidence register](results/stage24/evidence_register.csv)
+
 ## Reproduction
 
 Use Python 3.12. Archived verification requires Git LFS and an authorized VIX snapshot. Fresh estimation also uses R with MSGARCH. [Setup and full commands](REPRODUCIBILITY.md) · [Verification record](docs/VERIFICATION.md)

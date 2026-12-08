@@ -1,0 +1,24 @@
+check,detail,status
+Research baseline and authorized inputs,"fdeed2a2ce3449e8c25dff40872be4e8ed45b548; 4,725 prior hashes recorded, 4,719 preserved files, seven authorized snapshots",pass
+GDELT secondary forecasting and measurement,"12,948 one-observation probabilities, 28 conditional rows, 12 legacy comparisons and 120 representative-month dates",pass
+Stage 14C empirical heavy-tail comparison,"8 likelihood/occupancy rows and 7,996 matched daily predictions, including the Brent GPR contrast",pass
+Stage 14C Student-t recovery and null bootstrap,"5 paired summary rows, 198 fresh null draws, maximum LR change 0; Gaussian comparator reused",pass
+External MSGARCH and Haas mathematics,"R 4.6.2 and MSGARCH 2.51 reproduced six external likelihood/transition/state checks. Two state-specific variance paths per family matched to 1.19e-13. 63 fixture checks, 6 recovery fits and 4 boundary fits",pass
+Stage 10 expanded Gaussian LR,"320/2,000 valid from 320 attempts; 8 exceedances and running p=0.028037; maximum matched LR change 0",incomplete
+OVX conditional bootstrap archive,Four original seed and add-one-p ledgers checked; full fresh draws tracked by fit pair,incomplete
+OVX pinned samples and econometric fits,"brent 4919 rebuilt rows, 6 likelihood comparisons, max LR change 0.00012; wti 4826 rebuilt rows, 6 likelihood comparisons, max LR change 8.44e-05; 12 scored 11a_brent_performance.csv cells; 12 scored 11a_wti_performance.csv cells; 24 scored 11a_robustness_validation_performance.csv cells; brent H6 20/2,000 fresh bootstrap draws, max LR change 0",pass
+Stage 14 simulator and outer pilot,"177/180 outer fits and 0/120 interval attempts, maximum pilot LR/contrast change 0",incomplete
+Stage 14B expanded simulation and original nested tests,"211/1,850 additional outer checkpoints, maximum paired LR delta 4.98e-11; 186/1,715 original nested attempts and 0/1,421 Stage 14B/14C B continuation attempts",incomplete
+Stage 16 bootstrap retained and rejected attempts,"Fresh pilot/main/effects checkpoints 16/597/0, archived total 1,680. Matched seeds and statuses; maximum point difference 0",incomplete
+Joint multistep state/variance forecasts and mean contribution,"400,000 Student-t paths; exact 1.54097766, simulated 1.54126894, MC SE 0.0013; analytical zero-dynamics H20 gives 2.683703594",pass
+"Authoritative native prices, futures, inventory and event HAC",12 Stage 21 reconciliation rows replayed; independently reproduced the Brent H5 35-day HAC standard error,pass
+"Rolling VAR, generalized FEVD, origin timing and direction","35,125 window ledgers and 168 independent OLS/GFEVD checks; maximum arithmetic error 5e-11; All archived variants replayed and both five-market VARs independently recovered on matched windows; Both quote endpoints checked for every return in every VAR window; Past matrices identical, later full-system matrices change, five-market matrices invariant to target-only shocks; 102,712 predictor-origin cells independently rejoined; oil return histories independently recovered",pass
+Archive and retained artifact authentication,753 retained artifacts verified; 5294 archived artifacts verified,pass
+Canonical targets and origin cutoffs,"75,709 independently recovered targets on native price histories; model and release cutoffs checked for all features",pass
+"Chronological mode, model refit and preprocessing","Three fresh XLE H5 ML fits reproduced to stored precision; 8,562 earlier forecasts invariant to perturbed future features and targets",pass
+Stored forecasts and independently recomputed QLIKE and other losses,"4,766,591 stored predictions matched independently; all fit cutoffs, positive moments, metrics and MAPE denominators checked",pass
+"Bootstrap, Holm and original numeric evidence","Explicit 4,000-draw XLE H5 bootstrap reproduced; all 54 Holm p-values independently checked",pass
+"Economic releases, native intervals and crisis forecasts","5,088 event rows, 625,772 Stage 23 paths, 5,278 earlier origins unaffected",pass
+Prior PNG/SVG checks and resolved forecast extrapolation,14 figure hashes and regime-chart source values independently verified; 14 Stage 23 figure files validated,pass
+Evidence register and claim mappings,29 exact source-row selections,pass
+Experiment ledger updated,"{'REPRODUCED': 23, 'INTENTIONAL VARIATION': 1, 'PARTIALLY VERIFIED': 5, 'VERIFIED': 12}",pass

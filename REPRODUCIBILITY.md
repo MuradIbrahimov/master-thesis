@@ -192,3 +192,27 @@ python code/stage23/verify23.py
 ```
 
 The GDELT replay uses temporary files from existing sampled archives. Detailed new forecast paths and the preservation receipt stay local. The aggregate research tables, figures, design and verification are in [Stage 23 results](results/stage23/REPORT.md).
+
+## Stage 24 Final computational audit
+
+Stage 24 preserves the Stage 23 baseline and reuses the locally retained archives, the Stage 17–23 analysis inputs and the seven pinned snapshots documented under Data Availability. Capture the local baseline receipt from commit fdeed2a2ce3449e8c25dff40872be4e8ed45b548 before edits. The receipt is kept in data/stage24/baseline.json.
+
+The offline replay runner uses an isolated directory next to the repository. Set THESIS_REPLAY_WORKSPACE to another external directory if needed. THESIS_REPLAY_PYTHON identifies the documented Python 3.12.14 executable. THESIS_MSGARCH_R_HOME identifies the local Windows Conda R 4.6.2 runtime with MSGARCH 2.51. THESIS_STAGE14C_NUMPY may point to the separately installed Stage 14C NumPy 2.5.4 package directory. The default names match this checkout's recorded environments. Authorized snapshots stay in the sibling master_thesis_authorized_evidence directory.
+
+```powershell
+python code/stage24/baseline24.py
+python code/stage24/replay24.py gdelt
+python code/stage24/replay24.py heavy_tail --workers 4
+python code/stage24/replay24.py ovx
+python code/stage24/replay24.py ovx_bootstrap --workers 2
+python code/stage24/replay24.py expanded --workers 7
+python code/stage24/replay24.py pilot --workers 4
+python code/stage24/replay24.py extension --workers 5
+python code/stage24/replay24.py nested --workers 4
+python code/stage24/replay24.py haas --workers 4
+python code/stage24/scorecards24.py
+python code/stage24/evidence24.py
+python code/stage24/verification24.py
+```
+
+The runner writes stage-local attempt logs and checkpoints. Repeating the same command resumes the original estimators' checkpoints. Keep the work directory while runs are incomplete. Long independent families can execute in parallel with worker counts sized to the machine. The verification command checks stored and fresh results and updates the existing experiment ledger. After one full verification, pass --refresh to verification24.py to record fresh checkpoint counts without replaying the completed numerical checks. See the [final audit](results/stage24/REPORT.md) for reproduction coverage and [results sources](results/stage24/evidence_register.csv) for the numerical references. Public checkout smoke checks cover the synthetic fixtures and archived headline calculations. Full data replay uses authorized and Stage 17–23 local artifacts.

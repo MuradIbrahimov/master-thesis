@@ -64,3 +64,6 @@ data/stage13/OPECshocks_shared_Jun25.xlsx
 
 # Stage 23 preservation receipt and detailed forecasts on controlled quote calendars.
 /data/stage23/
+
+# Stage 24 local baseline receipt. Isolated reproduction runs are outside the repository.
+/data/stage24/
