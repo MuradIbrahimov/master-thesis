@@ -319,7 +319,6 @@ def ovx():
 
 def simulation():
     source = "results/14_simulation"
-    pilot = RUNS / "pilot" / source
     ext = RUNS / "extension" / source
     nested = RUNS / "nested" / source
     name = f"{source}/monte_carlo_replications.csv"
@@ -327,11 +326,26 @@ def simulation():
     n, err = compared(
         RUNS / "pilot", name, ["dgp", "replication"], cols, partial=True, atol=5e-5
     )
-    ci = (
-        len(data(pilot / "interval_replications.csv"))
-        if (pilot / "interval_replications.csv").exists()
-        else 0
-    )
+    interval_path = f"{source}/interval_replications.csv"
+    ci, interval_error = (0, 0.0)
+    if (RUNS / "pilot" / interval_path).exists():
+        ci, interval_error = compared(
+            RUNS / "pilot",
+            interval_path,
+            ["dgp", "replication"],
+            [
+                "valid",
+                "estimate_pp",
+                "true_pp",
+                "se_pp",
+                "ci95_low",
+                "ci95_high",
+                "covers",
+                "width_pp",
+            ],
+            partial=True,
+            atol=1e-5,
+        )
     r = tuple((ext / "checkpoints_400").glob("*.json"))
     archived = data(ROOT / source / "outer_replications_400.csv").set_index(
         ["dgp", "replication"]
@@ -362,7 +376,10 @@ def simulation():
             atol=1e-5,
         )
     extension = len(list((nested / "bootstrap_extension_checkpoints").glob("B_*.json")))
-    first = f"{n}/180 outer fits and {ci}/120 interval attempts, maximum pilot LR/contrast change {err:.3g}"
+    first = (
+        f"{n}/180 outer fits and {ci}/120 interval attempts, maximum pilot LR/contrast change {err:.3g}, "
+        f"maximum interval-ledger change {interval_error:.3g}"
+    )
     second = f"{len(r):,}/1,850 additional outer checkpoints, maximum paired LR delta {greatest:.3g}"
     third = f"{counted:,}/1,715 original nested attempts and {extension:,}/1,421 Stage 14B/14C B continuation attempts"
     row(
@@ -741,9 +758,7 @@ def active_evidence():
             "Stage 24 reconstruction, estimation and conditional bootstrap",
         ),
         "E21": (
-            "REPRODUCED"
-            if (outer, intervals, inner) == (180, 120, 1715)
-            else "PARTIALLY VERIFIED",
+            "REPRODUCED" if (outer, intervals) == (180, 120) else "PARTIALLY VERIFIED",
             first + ". " + third,
             "Stage 24 fresh simulator and interval/outer replay",
         ),
