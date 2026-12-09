@@ -18,3 +18,29 @@ This selection references the existing figures and evidence. Use the numerical r
 | Scientific conclusions | [Hypothesis evidence](../../thesis/08_research_evidence_matrix.md), [numerical evidence register](evidence_register.csv) |
 
 Retain optimizer starts, invalid bootstrap draws, Hessian and boundary details, model-label overlap, point-in-time timing assumptions, the separate OVX and GDELT studies, the OPEC instrument sensitivities, release coverage, and overlapping-event controls as appendices. Place disaggregated horizon and crisis grids, spread and petroleum-product scorecards, NAV and tracking details, and the trading-cost illustration alongside those appendices. Existing figures for these analyses remain indexed under each stage.
+
+## Consolidated matched and simulation figures
+
+Use the matched validation QLIKE grid, the paired loss intervals, the simulation performance and differences panels, the historical fit versus forecast scatter, and the XLE row of the H5 forecast panel for the defense. The April 2020 Ridge panel documents the forecast failure. Axes and denominators are retained in the figure source index. The earlier market, event, correlation and regime panels remain linked in the selection above.
+
+| Figure | PNG | SVG |
+| --- | --- | --- |
+| brent ridge april 2020 | [PNG](signoff_figures/brent_ridge_april_2020.png) | [SVG](signoff_figures/brent_ridge_april_2020.svg) |
+| h5 forecast and loss | [PNG](signoff_figures/h5_forecast_and_loss.png) | [SVG](signoff_figures/h5_forecast_and_loss.svg) |
+| historical fit vs forecast | [PNG](signoff_figures/historical_fit_vs_forecast.png) | [SVG](signoff_figures/historical_fit_vs_forecast.svg) |
+| mae later | [PNG](signoff_figures/mae_later.png) | [SVG](signoff_figures/mae_later.svg) |
+| mae validation | [PNG](signoff_figures/mae_validation.png) | [SVG](signoff_figures/mae_validation.svg) |
+| paired qlike later | [PNG](signoff_figures/paired_qlike_later.png) | [SVG](signoff_figures/paired_qlike_later.svg) |
+| paired qlike validation | [PNG](signoff_figures/paired_qlike_validation.png) | [SVG](signoff_figures/paired_qlike_validation.svg) |
+| paired simulation differences | [PNG](signoff_figures/paired_simulation_differences.png) | [SVG](signoff_figures/paired_simulation_differences.svg) |
+| paired simulation distributions | [PNG](signoff_figures/paired_simulation_distributions.png) | [SVG](signoff_figures/paired_simulation_distributions.svg) |
+| paired simulation history and calibration | [PNG](signoff_figures/paired_simulation_history_and_calibration.png) | [SVG](signoff_figures/paired_simulation_history_and_calibration.svg) |
+| paired simulation performance | [PNG](signoff_figures/paired_simulation_performance.png) | [SVG](signoff_figures/paired_simulation_performance.svg) |
+| qlike later | [PNG](signoff_figures/qlike_later.png) | [SVG](signoff_figures/qlike_later.svg) |
+| qlike validation | [PNG](signoff_figures/qlike_validation.png) | [SVG](signoff_figures/qlike_validation.svg) |
+| rmse later | [PNG](signoff_figures/rmse_later.png) | [SVG](signoff_figures/rmse_later.svg) |
+| rmse validation | [PNG](signoff_figures/rmse_validation.png) | [SVG](signoff_figures/rmse_validation.svg) |
+| switching qlike later | [PNG](signoff_figures/switching_qlike_later.png) | [SVG](signoff_figures/switching_qlike_later.svg) |
+| switching qlike validation | [PNG](signoff_figures/switching_qlike_validation.png) | [SVG](signoff_figures/switching_qlike_validation.svg) |
+
+[Forecast figure sources](signoff_figures/figure_index.csv) · [Simulation figure sources](signoff_figures/simulation_figure_index.csv)

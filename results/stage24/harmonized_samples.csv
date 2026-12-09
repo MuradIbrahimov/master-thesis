@@ -1,0 +1,35 @@
+asset,profile,horizon,training_n,training_start,training_end,validation_n,later_n,origins_n,first_origin,last_target,primary_models,source_path
+Brent,combined,5,1256,2010-04-01,2015-12-31,1015,1660,3931,2010-03-31,2026-10-26,1,data/stage22/jobs/Brent_combined_5/paths.csv
+Brent,extended,1,1383,2010-04-01,2015-12-31,1019,1724,4126,2010-03-31,2026-10-26,31,data/stage22/jobs/Brent_extended_1/paths.csv
+Brent,extended,20,1364,2010-04-01,2015-12-31,1000,1705,4069,2010-03-31,2026-10-26,31,data/stage22/jobs/Brent_extended_20/paths.csv
+Brent,extended,5,1379,2010-04-01,2015-12-31,1015,1720,4114,2010-03-31,2026-10-26,31,data/stage22/jobs/Brent_extended_5/paths.csv
+Brent,F2-inventory,1,946,2012-04-04,2015-12-31,1019,216,2181,2012-04-02,2020-11-06,2,data/stage22/jobs/Brent_F2-inventory_1/paths.csv
+Brent,F2-production,5,2110,2007-08-08,2015-12-31,1015,1720,4845,2007-08-07,2026-10-26,2,data/stage22/jobs/Brent_F2-production_5/paths.csv
+Brent,F2-spread,1,2114,2007-08-08,2015-12-31,1019,1078,4211,2007-08-07,2024-04-08,2,data/stage22/jobs/Brent_F2-spread_1/paths.csv
+Brent,F3,5,1712,2008-06-10,2015-12-31,1015,1581,4308,2008-06-09,2026-10-26,2,data/stage22/jobs/Brent_F3_5/paths.csv
+Brent,history,1,3631,2000-07-20,2015-12-31,1019,1724,6374,2000-07-19,2026-10-26,12,data/stage22/jobs/Brent_history_1/paths.csv
+Brent,history,20,3612,2000-07-20,2015-12-31,1000,1705,6317,2000-07-19,2026-10-26,12,data/stage22/jobs/Brent_history_20/paths.csv
+Brent,history,5,3627,2000-07-20,2015-12-31,1015,1720,6362,2000-07-19,2026-10-26,12,data/stage22/jobs/Brent_history_5/paths.csv
+WTI,combined,5,1240,2010-04-01,2015-12-31,996,1515,3751,2010-03-31,2026-10-26,1,data/stage22/jobs/WTI_combined_5/paths.csv
+WTI,extended,1,1312,2010-04-01,2015-12-31,1000,1583,3895,2010-03-31,2026-10-26,31,data/stage22/jobs/WTI_extended_1/paths.csv
+WTI,extended,20,1293,2010-04-01,2015-12-31,981,1545,3819,2010-03-31,2026-10-26,31,data/stage22/jobs/WTI_extended_20/paths.csv
+WTI,extended,5,1308,2010-04-01,2015-12-31,996,1575,3879,2010-03-31,2026-10-26,31,data/stage22/jobs/WTI_extended_5/paths.csv
+WTI,F2-inventory,1,931,2012-04-03,2015-12-31,1000,94,2025,2012-04-02,2020-11-06,2,data/stage22/jobs/WTI_F2-inventory_1/paths.csv
+WTI,F2-production,5,2058,2007-08-08,2015-12-31,996,1575,4629,2007-08-07,2026-10-26,2,data/stage22/jobs/WTI_F2-production_5/paths.csv
+WTI,F2-spread,1,2062,2007-08-08,2015-12-31,1000,947,4009,2007-08-07,2024-04-08,2,data/stage22/jobs/WTI_F2-spread_1/paths.csv
+WTI,F3,5,1694,2008-06-10,2015-12-31,996,1515,4205,2008-06-09,2026-10-26,2,data/stage22/jobs/WTI_F3_5/paths.csv
+WTI,history,1,3521,2000-07-13,2015-12-31,1000,1583,6104,2000-07-12,2026-10-26,12,data/stage22/jobs/WTI_history_1/paths.csv
+WTI,history,20,3502,2000-07-13,2015-12-31,981,1545,6028,2000-07-12,2026-10-26,12,data/stage22/jobs/WTI_history_20/paths.csv
+WTI,history,5,3517,2000-07-13,2015-12-31,996,1575,6088,2000-07-12,2026-10-26,12,data/stage22/jobs/WTI_history_5/paths.csv
+XLE,combined,5,1255,2010-04-01,2015-12-31,1001,1648,3904,2010-03-31,2026-10-26,1,data/stage22/jobs/XLE_combined_5/paths.csv
+XLE,extended,1,1332,2010-04-01,2015-12-31,1005,1712,4049,2010-03-31,2026-10-26,39,data/stage22/jobs/XLE_extended_1/paths.csv
+XLE,extended,20,1313,2010-04-01,2015-12-31,986,1693,3992,2010-03-31,2026-10-26,39,data/stage22/jobs/XLE_extended_20/paths.csv
+XLE,extended,5,1328,2010-04-01,2015-12-31,1001,1708,4037,2010-03-31,2026-10-26,40,data/stage22/jobs/XLE_extended_5/paths.csv
+XLE,F2-production,5,2112,2007-08-08,2015-12-31,1001,1708,4821,2007-08-07,2026-10-26,2,data/stage22/jobs/XLE_F2-production_5/paths.csv
+XLE,F3,5,1711,2008-06-10,2015-12-31,1001,1568,4280,2008-06-09,2026-10-26,2,data/stage22/jobs/XLE_F3_5/paths.csv
+XLE,history,1,3905,2000-06-23,2015-12-31,1005,1712,6622,2000-06-22,2026-10-26,12,data/stage22/jobs/XLE_history_1/paths.csv
+XLE,history,20,3886,2000-06-23,2015-12-31,986,1693,6565,2000-06-22,2026-10-26,12,data/stage22/jobs/XLE_history_20/paths.csv
+XLE,history,5,3901,2000-06-23,2015-12-31,1001,1708,6610,2000-06-22,2026-10-26,12,data/stage22/jobs/XLE_history_5/paths.csv
+XLE NAV,extended,1,1335,2010-04-01,2015-12-31,1005,1712,4052,2010-03-31,2026-10-26,37,data/stage22/jobs/XLE_NAV_extended_1/paths.csv
+XLE NAV,extended,5,1331,2010-04-01,2015-12-31,1001,1708,4040,2010-03-31,2026-10-26,37,data/stage22/jobs/XLE_NAV_extended_5/paths.csv
+XLE,recent,5,1002,2012-01-03,2015-12-31,1001,1708,3711,2011-12-30,2026-10-26,2,data/stage22/jobs/XLE_recent_5/paths.csv

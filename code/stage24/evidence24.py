@@ -475,6 +475,25 @@ def register():
             "n_train",
             limitation="215 training observations in 2015",
         )
+    # Stage 26 matched evidence is an extension of the existing register.
+    if (ROOT / "results/stage24/paired_estimator_differences.csv").is_file():
+        for scenario in ("A", "B", "B8", "D", "E"):
+            add(
+                "R26-" + scenario, "26", "stage24/paired_estimator_differences.csv",
+                f"dgp == '{scenario}' and estimator == 'Student-t estimated df'",
+                "Estimated Student-t minus Gaussian", "Simulated Brent",
+                f"Stage 14B {scenario}, 400 reused paths", "rmse_difference", "percentage points",
+                "Independent path-identity and estimator-denominator audit",
+                "Paired transition-effect RMSE difference", "paired_estimates", ("rmse_low", "rmse_high"),
+                limitation="Conditional on the archived simulation design and the usable fitted pairs.",
+            )
+        add(
+            "R26-XLE20", "26", "stage24/matched_rankings.csv",
+            "asset == 'XLE' and horizon == 20 and period == 'validation' and category == 'harmonized overall'",
+            "Gaussian MS-GARCH", "XLE", "2016–2019 common sample", "qlike", "QLIKE",
+            "Matched frozen fit and score recalculation", "Numerical H20 validation winner", "n",
+            limitation="The adjusted comparison does not establish a validation improvement.",
+        )
     return pd.DataFrame(records)
 
 

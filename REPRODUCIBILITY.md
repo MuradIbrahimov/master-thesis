@@ -216,3 +216,20 @@ python code/stage24/verification24.py
 ```
 
 The runner writes stage-local attempt logs and checkpoints. Repeating the same command resumes the original estimators' checkpoints. Keep the work directory while runs are incomplete. Long independent families can execute in parallel with worker counts sized to the machine. The verification command checks stored and fresh results and updates the existing experiment ledger. After one full verification, pass --refresh to verification24.py to record fresh checkpoint counts without replaying the completed numerical checks. See the [final audit](results/stage24/REPORT.md) for reproduction coverage and [results sources](results/stage24/evidence_register.csv) for the numerical references. Public checkout smoke checks cover the synthetic fixtures and archived headline calculations. Full data replay uses authorized and Stage 17–23 local artifacts.
+
+## Harmonized forecast and paired simulation checks
+
+Run the forecast commands in the existing Stage 22 Python environment and use the Stage 14C pinned NumPy runtime for the paired simulation. These commands reuse the original data and saved forecasts. Use writable paths outside the tracked data and results. Model checkpoints are resumable. Each new paired fit is keyed by scenario, replication and regenerated path hash. Keep the existing Stage 24 replay directory for the recovered Gaussian state probabilities.
+
+```powershell
+python code/stage24/matched_switching26.py --out data/stage24/signoff/switching --workers 3
+python code/stage24/forecast26.py --out data/stage24/signoff/forecast-final --additions data/stage24/signoff/switching
+python code/stage24/figures26.py --scores data/stage24/signoff/forecast-final --out data/stage24/signoff/figures-final
+$env:PYTHONPATH = (Resolve-Path .venv-reproduction/stage14c-numpy).Path
+& ../master_thesis_python31214/python.exe code/stage24/paired26.py --work data/stage24/signoff/paired-checkpoints --workers 8
+& ../master_thesis_python31214/python.exe code/stage24/verify26.py --work data/stage24/signoff
+Remove-Item Env:PYTHONPATH
+python code/stage24/simulation_fig26.py --results data/stage24/signoff/paired-checkpoints --out data/stage24/signoff/figures-final
+```
+
+Set the numerical-library thread counts to one per replay worker. The forecast and simulation figure source indexes identify the generated and pinned CSV sources. Keep locally generated detailed forecasts and Monte Carlo checkpoints outside Git, as with the existing Stage 22 paths.

@@ -4,11 +4,11 @@ GDELT secondary forecasting and measurement,"12,948 one-observation probabilitie
 Stage 14C empirical heavy-tail comparison,"8 likelihood/occupancy rows and 7,996 matched daily predictions, including the Brent GPR contrast",pass
 Stage 14C Student-t recovery and null bootstrap,"5 paired summary rows, 198 fresh null draws, maximum LR change 0; Gaussian comparator reused",pass
 External MSGARCH and Haas mathematics,"R 4.6.2 and MSGARCH 2.51 reproduced six external likelihood/transition/state checks. Two state-specific variance paths per family matched to 1.19e-13. 63 fixture checks, 6 recovery fits and 4 boundary fits",pass
-Stage 10 expanded Gaussian LR,"1,000/2,000 valid from 1,000 attempts; 29 exceedances and running p=0.029970; maximum matched LR change 0",incomplete
+Stage 10 expanded Gaussian LR,"2,000/2,000 valid from 2,000 attempts; 45 exceedances and running p=0.022989; maximum matched LR change 0",pass
 OVX conditional bootstrap archive,Four original seed and add-one-p ledgers checked; full fresh draws tracked by fit pair,incomplete
-OVX pinned samples and econometric fits,"brent 4919 rebuilt rows, 6 likelihood comparisons, max LR change 0.00012; wti 4826 rebuilt rows, 6 likelihood comparisons, max LR change 8.44e-05; 12 scored 11a_brent_performance.csv cells; 12 scored 11a_wti_performance.csv cells; 24 scored 11a_robustness_validation_performance.csv cells; brent H6 560/2,000 fresh bootstrap draws, max LR change 0",pass
+OVX pinned samples and econometric fits,"brent 4919 rebuilt rows, 6 likelihood comparisons, max LR change 0.00012; wti 4826 rebuilt rows, 6 likelihood comparisons, max LR change 8.44e-05; 12 scored 11a_brent_performance.csv cells; 12 scored 11a_wti_performance.csv cells; 24 scored 11a_robustness_validation_performance.csv cells; brent H6 2,000/2,000 fresh bootstrap draws, max LR change 0; brent H7 324/2,052 fresh bootstrap draws, max LR change 0",pass
 Stage 14 simulator and outer pilot,"180/180 outer fits and 120/120 interval attempts, maximum pilot LR/contrast change 0, maximum interval-ledger change 0",pass
-Stage 14B expanded simulation and original nested tests,"748/1,850 additional outer checkpoints, maximum paired LR delta 4.98e-11, maximum effect and interval delta 4.87e-11 pp; 245/1,715 original nested attempts and 601/1,421 Stage 14B/14C B continuation attempts with maximum LR change 0",incomplete
+Stage 14B expanded simulation and original nested tests,"1,850/1,850 additional outer checkpoints, maximum paired LR delta 4.98e-11, maximum effect and interval delta 4.97e-11 pp; 955/1,715 original nested attempts and 1,421/1,421 Stage 14B/14C B continuation attempts with maximum LR change 0",incomplete
 Stage 16 bootstrap retained and rejected attempts,"Fresh pilot/main/effects checkpoints 16/832/832, archived total 1,680. Matched seeds and statuses; maximum point difference 0",pass
 Joint multistep state/variance forecasts and mean contribution,"400,000 Student-t paths; exact 1.54097766, simulated 1.54126894, MC SE 0.0013; analytical zero-dynamics H20 gives 2.683703594",pass
 "Authoritative native prices, futures, inventory and event HAC",12 Stage 21 reconciliation rows replayed; independently reproduced the Brent H5 35-day HAC standard error,pass
@@ -20,5 +20,7 @@ Stored forecasts and independently recomputed QLIKE and other losses,"4,766,591 
 "Bootstrap, Holm and original numeric evidence","Explicit 4,000-draw XLE H5 bootstrap reproduced; all 54 Holm p-values independently checked",pass
 "Economic releases, native intervals and crisis forecasts","5,088 event rows, 625,772 Stage 23 paths, 5,278 earlier origins unaffected",pass
 Prior PNG/SVG checks and resolved forecast extrapolation,14 figure hashes and regime-chart source values independently verified; 14 Stage 23 figure files validated,pass
-Evidence register and claim mappings,42 exact source-row selections,pass
-Experiment ledger updated,"{'REPRODUCED': 25, 'INTENTIONAL VARIATION': 1, 'PARTIALLY VERIFIED': 3, 'VERIFIED': 12}",pass
+Evidence register and claim mappings,48 exact source-row selections,pass
+Experiment ledger updated,"{'REPRODUCED': 26, 'INTENTIONAL VARIATION': 1, 'PARTIALLY VERIFIED': 2, 'VERIFIED': 12}",pass
+Harmonized fixed-2015 forecast comparison,"1,347 archived score rows across 34 cohorts checked. Verified 42 new Gaussian switching fits and aligned targets and dates.",pass
+Expanded paired estimator comparison,"2,000 regenerated paths and 4,800 estimator rows checked. Verified 300 archived B rows and all 30 recovered B8 intervals.",pass

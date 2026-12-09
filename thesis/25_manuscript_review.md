@@ -28,4 +28,10 @@ Microsoft Word rendered all 90 pages. The pre-appendix volume is 79 pages, and t
 
 - Complete the reviewer, project-task and signature fields through the university process. The review copy preserves their placeholders.
 - Confirm final Lithuanian wording and the faculty’s required citation convention. The review copy retains the original author-date style. Confirm the assisted-research disclosure with the supervisor before submission.
-- The revised manuscript is available for supervisor review. Full computational sign-off awaits the remaining E14, E15 and E22 replay and reconciliation. The Google Docs original was preserved and the revised version is the repository Word copy. [Latest verified checkpoint](../results/stage24/verification.csv)
+- The revised manuscript is available for supervisor review. Full computational sign-off awaits the remaining E15 and E22 replay and reconciliation. The Google Docs original was preserved and the revised version is the repository Word copy. [Latest verified checkpoint](../results/stage24/verification.csv)
+
+## Final matched-comparison revisions
+
+The bilingual summaries identify the original 100-path study. The simulation discussion and conclusion now report the 400-path B comparison. Table 13 reflects the new XLE H20 validation ranking, and Appendix F describes the signed-off parts of the computational audit. The original source tables, university fields, equations and references are preserved.
+
+Word rendered 90 pages before and after the edit. Page rasters were identical on 82 pages. The eight changed pages were checked in the rendered copy, including both summaries, the simulation discussion, Table 13, the conclusion and Appendix F. The contents and exhibit-list pages were unchanged. The final research graphs are linked from the repository figure selection. [Current results](../results/stage24/REPORT.md) · [Graphical evidence](../results/stage24/FIGURE_SELECTION.md)

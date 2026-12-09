@@ -1,0 +1,10 @@
+figure,description,source_role,source,source_sha256
+paired_simulation_performance,Bands show simulation uncertainty. D is the power scenario. Oracle uses known df only in B and B8.,data,paired_path_fits.csv,ce23b30d8a066d53bd4cedb521354718d3f3f3c130dbc9d483bebfb7676ebf05
+paired_simulation_performance,Bands show simulation uncertainty. D is the power scenario. Oracle uses known df only in B and B8.,data,paired_estimator_summary.csv,f4ed4595222c59a0fb9473d8441869fe1b0f5bf11875b056c0b9afc96ecc37a5
+paired_simulation_distributions,"Fitted effects, paired errors and estimated df by scenario",data,paired_path_fits.csv,ce23b30d8a066d53bd4cedb521354718d3f3f3c130dbc9d483bebfb7676ebf05
+paired_simulation_differences,Paired 95% resampling intervals and fit diagnostics,data,paired_estimator_summary.csv,f4ed4595222c59a0fb9473d8441869fe1b0f5bf11875b056c0b9afc96ecc37a5
+paired_simulation_differences,Paired 95% resampling intervals and fit diagnostics,data,paired_estimator_differences.csv,8b983f1b99565ae5dbf01f926787b10ee76fad421ace4af62ebf6e1a62b75704
+paired_simulation_differences,Paired 95% resampling intervals and fit diagnostics,data,paired_path_fits.csv,ce23b30d8a066d53bd4cedb521354718d3f3f3c130dbc9d483bebfb7676ebf05
+paired_simulation_history_and_calibration,Original 100 B paths are a subset of the 400. The separate nested calibration resamples 49 times per test.,data,paired_estimator_summary.csv,f4ed4595222c59a0fb9473d8441869fe1b0f5bf11875b056c0b9afc96ecc37a5
+paired_simulation_history_and_calibration,Original 100 B paths are a subset of the 400. The separate nested calibration resamples 49 times per test.,historical,results/14c_heavy_tail/simulation_estimator_comparison.csv,8fb0238a0cfe6b1c4dd4977dbcaa14a875324dcfe92ef35ac02a64fefc3716de
+paired_simulation_history_and_calibration,Original 100 B paths are a subset of the 400. The separate nested calibration resamples 49 times per test.,calibration,results/14c_heavy_tail/bootstrap_calibration.csv,f3404f0adc253b7fa61a46035177bbb7e98fdc2bcd114b501496c9c1ed147f90
