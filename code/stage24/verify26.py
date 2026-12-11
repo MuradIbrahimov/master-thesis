@@ -59,21 +59,62 @@ def verify(repo, work):
     np.testing.assert_allclose(pair.effect_pp, pair.estimate_pp, atol=1e-7, equal_nan=True)
     recovered = state.loc[state.interval_origin.str.startswith("Recovered Stage 09", na=False)]
     assert len(recovered) == 30 and recovered.dgp.eq("B8").all()
+    assert set(recovered.replication) == set(range(30))
+    assert recovered.estimator.eq("Gaussian").all()
+    assert recovered[["low_pp", "high_pp"]].notna().all().all()
+    assert (recovered.low_pp <= recovered.estimate_pp).all()
+    assert (recovered.high_pp >= recovered.estimate_pp).all()
+    assert recovered.covered.sum() == 27
+    old_b8 = pd.read_csv(repo / "results/14_simulation/outer_replications_400.csv").query(
+        "dgp == 'B8' and replication < 30"
+    )
+    recovered = recovered.merge(old_b8, on="replication", validate="one_to_one")
+    np.testing.assert_allclose(recovered.estimate_pp_x, recovered.estimate_pp_y, atol=1e-8, rtol=0)
+
+    published = repo / "results/stage24"
+    compared = (
+        (folders, "paired_estimator_summary.csv"),
+        (folders, "paired_estimator_differences.csv"),
+        (forecasts, "harmonized_scores.csv"),
+        (forecasts, "harmonized_samples.csv"),
+        (forecasts, "harmonized_paired_losses.csv"),
+    )
+    for directory, name in compared:
+        pd.testing.assert_frame_equal(
+            pd.read_csv(directory / name), pd.read_csv(published / name),
+            check_exact=False, atol=1e-8, rtol=2e-8,
+        )
     verification = json.loads((forecasts / "forecast_verification.json").read_bytes())
     for name, old_hash in verification["sources"].items():
         path = work / name if name.startswith("switching/") else repo / name
         assert sha(path) == old_hash, name
     loss = pd.read_csv(forecasts / "harmonized_paired_losses.csv")
-    for _, family in loss.loc[loss.primary].groupby("split"):
+    primary = loss.loc[loss.primary]
+    assert primary.groupby("split").size().to_dict() == {"later": 156, "validation": 156}
+    for _, family in primary.groupby("split"):
         p = family.p_centered.to_numpy()
         # Standard Holm step-down adjustment, checked against the library's implementation.
         order = np.argsort(p)
         adjusted = np.minimum(1, np.maximum.accumulate((len(p) - np.arange(len(p))) * p[order]))
         np.testing.assert_allclose(adjusted, family.holm_p.to_numpy()[order], atol=1e-10)
         np.testing.assert_allclose(adjusted, multipletests(p, method="holm")[1][order], atol=1e-10)
+    scores = pd.read_csv(forecasts / "harmonized_scores.csv").query(
+        "profile == 'extended' and asset in ['Brent','WTI','XLE'] and split in ['validation','later']"
+    )
+    keys = ["asset", "horizon", "split"]
+    winners = scores.loc[scores.groupby(keys).qlike.idxmin()].set_index(keys).sort_index()
+    rankings = pd.read_csv(published / "matched_rankings.csv").query(
+        "category == 'harmonized overall'"
+    ).rename(columns={"period": "split"}).set_index(keys).sort_index()
+    assert len(winners) == len(rankings) == 18
+    pd.testing.assert_frame_equal(
+        winners[["model", "group", "n", "qlike"]], rankings[["model", "group", "n", "qlike"]],
+        check_dtype=False, check_exact=False, atol=1e-8, rtol=2e-8,
+    )
     proof = dict(authorized_checksums=len(inputs), identical_regenerated_paths=2000, paired_fit_rows=len(state),
-                 archived_b_rows=len(pair), recovered_b8_intervals=len(recovered),
-                 checked_forecast_source_hashes=len(verification["sources"]))
+                 archived_b_rows=len(pair), recovered_b8_intervals=len(recovered), recovered_b8_covering=27,
+                 checked_forecast_source_hashes=len(verification["sources"]), published_tables_matched=len(compared),
+                 matched_rankings=len(rankings), holm_tests=len(primary))
     (work / "independent_verification.json").write_text(json.dumps(proof, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(proof), flush=True)
 

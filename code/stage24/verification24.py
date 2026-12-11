@@ -295,10 +295,29 @@ def ovx():
                 partial=True,
                 atol=2e-6,
             )
+            fresh = data(boot / name)
+            actual = data(boot / name.replace("replications", "summary")).iloc[0]
+            assert len(fresh) == actual.attempted
+            assert fresh.valid.sum() == actual.valid
+            assert actual.failed == actual.attempted - actual.valid
+            np.testing.assert_array_equal(
+                fresh.exceeded, fresh.valid & fresh.lr.ge(actual.observed_lr)
+            )
+            assert fresh.exceeded.sum() == actual.exceedances
+            np.testing.assert_allclose(
+                actual.add_one_p, (1 + actual.exceedances) / (1 + actual.valid)
+            )
             parts.append(
                 f"{oil} {key} {n:,}/{len(previous):,} fresh bootstrap draws, max LR change {error:.3g}"
             )
         matched_complete.append(n == len(previous) and (boot / f"{oil}-{key}.complete").exists())
+        if matched_complete[-1]:
+            np.testing.assert_allclose(
+                actual[["observed_lr", "add_one_p"]].to_numpy(float),
+                expected[["observed_lr", "add_one_p"]].to_numpy(float),
+                atol=2e-6,
+                rtol=0,
+            )
     boot_done = all(matched_complete)
     row(
         "OVX conditional bootstrap archive",
@@ -379,6 +398,7 @@ def simulation():
     )
     original_inner_error = 0.0
     if counted:
+        fresh_inner = data(nested / "bootstrap_test_results.csv")
         _, original_inner_error = compared(
             RUNS / "nested",
             f"{source}/bootstrap_test_results.csv",
@@ -411,20 +431,30 @@ def simulation():
     extension = len(checkpoints)
     extension_done = len(r) == 1850 and (RUNS / "extension" / "summary.complete").exists()
     if extension_done:
-        for name in ("bias_rmse_400", "coverage_400"):
-            compared(RUNS / "extension", f"{source}/{name}.csv", ["dgp"], atol=1e-5)
+        for summary in ("bias_rmse_400", "coverage_400"):
+            compared(RUNS / "extension", f"{source}/{summary}.csv", ["dgp"], atol=1e-5)
     b_results = "results/14c_heavy_tail/b_bootstrap_30_tests.csv"
     b_done = extension == 1421 and (RUNS / "nested" / "B-finish.complete").exists()
     if b_done:
         compared(RUNS / "nested", b_results, ["dgp", "replication"], atol=1e-5)
     original_done = counted == 1715 and (RUNS / "nested" / "A-pilot.complete").exists()
     if original_done:
-        compared(
-            RUNS / "nested",
-            f"{source}/bootstrap_decisions.csv",
-            ["dgp", "replication"],
-            atol=1e-5,
-        )
+        decisions = data(ROOT / source / "bootstrap_decisions.csv")
+        outer_fit = data(RUNS / "nested" / name).set_index(["dgp", "replication"])
+        for case in decisions.itertuples():
+            idx = (case.dgp, case.replication)
+            draws = fresh_inner.loc[
+                fresh_inner.dgp.eq(case.dgp) & fresh_inner.replication.eq(case.replication)
+            ]
+            valid = draws.loc[draws.valid].sort_values("inner").head(49)
+            observed = outer_fit.loc[idx, "lr"]
+            np.testing.assert_allclose(observed, case.outer_lr, atol=1e-5, rtol=0)
+            exceedances = valid.lr.ge(observed).sum()
+            p_value = (1 + exceedances) / (1 + len(valid))
+            assert len(draws) == case.inner_attempted and len(valid) == case.inner_valid
+            assert len(draws) - len(valid) == case.inner_invalid
+            assert exceedances == case.exceedances and (p_value <= 0.05) == case.reject_bootstrap
+            np.testing.assert_allclose(p_value, case.bootstrap_p, atol=1e-12, rtol=0)
     complete = extension_done and b_done and original_done
     first = (
         f"{n}/180 outer fits and {ci}/120 interval attempts, maximum pilot LR/contrast change {err:.3g}, "

@@ -21,7 +21,7 @@ Retain optimizer starts, invalid bootstrap draws, Hessian and boundary details, 
 
 ## Consolidated matched and simulation figures
 
-Use the matched validation QLIKE grid, the paired loss intervals, the simulation performance and differences panels, the historical fit versus forecast scatter, and the XLE row of the H5 forecast panel for the defense. The April 2020 Ridge panel documents the forecast failure. Axes and denominators are retained in the figure source index. The earlier market, event, correlation and regime panels remain linked in the selection above.
+The paired validation QLIKE chart displays the selected Student-t GARCH comparisons and their intervals. The switching-only QLIKE grid displays the additional Gaussian switching models, including the XLE H20 validation winner. The broader forecast grids show selected specifications such as Ridge F1. The full numerical ranking is in the score table. For the manuscript, the paired simulation differences and paired forecast intervals complement Tables 8 and 13. The historical fit versus forecast scatter and April 2020 Ridge panel document distinct forecast limitations. [Complete rankings](matched_rankings.csv) · [Paired loss intervals](harmonized_paired_losses.csv)
 
 | Figure | PNG | SVG |
 | --- | --- | --- |

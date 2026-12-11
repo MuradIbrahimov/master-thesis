@@ -179,7 +179,7 @@ def register():
         "326 intervals cover in the 370 usable-interval cases",
         "interval_valid",
         ("wilson95_low", "wilson95_high"),
-        limitation="Thirty pilot intervals were never computed",
+        limitation="Archived denominator omits 30 pilot intervals recovered in the paired comparison",
     )
     for market, code, model in (("Brent", "B", "MG0-T"), ("WTI", "W", "MG4-T")):
         add(
@@ -207,7 +207,7 @@ def register():
         "Matched OVX training through 2015",
         "observed_lr",
         "LR statistic",
-        "Fresh empirical fits and partial bootstrap replay",
+        "Fresh empirical fits and all 2,000 conditional draws matched",
         "Incremental OVX conditional fit",
         "valid",
         p="add_one_p",
@@ -477,13 +477,22 @@ def register():
         )
     # Stage 26 matched evidence is an extension of the existing register.
     if (ROOT / "results/stage24/paired_estimator_differences.csv").is_file():
+        add(
+            "R26-B8G", "26", "stage24/paired_estimator_summary.csv",
+            "dgp == 'B8' and estimator == 'Gaussian' and sample == 'estimator-specific'",
+            "Gaussian M5", "Simulated Brent", "Stage 14B B8, 400 reused paths",
+            "coverage", "fraction", "Fresh paired replay and recovered interval checks",
+            "353 of 400 intervals cover, including 27 of the 30 recovered pilot intervals",
+            "valid_ci", ("coverage_low", "coverage_high"),
+            limitation="Conditional on the B8 simulation design",
+        )
         for scenario in ("A", "B", "B8", "D", "E"):
             add(
                 "R26-" + scenario, "26", "stage24/paired_estimator_differences.csv",
                 f"dgp == '{scenario}' and estimator == 'Student-t estimated df'",
                 "Estimated Student-t minus Gaussian", "Simulated Brent",
                 f"Stage 14B {scenario}, 400 reused paths", "rmse_difference", "percentage points",
-                "Independent path-identity and estimator-denominator audit",
+                "Fresh paired replay and independent path-identity audit",
                 "Paired transition-effect RMSE difference", "paired_estimates", ("rmse_low", "rmse_high"),
                 limitation="Conditional on the archived simulation design and the usable fitted pairs.",
             )
@@ -491,7 +500,7 @@ def register():
             "R26-XLE20", "26", "stage24/matched_rankings.csv",
             "asset == 'XLE' and horizon == 20 and period == 'validation' and category == 'harmonized overall'",
             "Gaussian MS-GARCH", "XLE", "2016–2019 common sample", "qlike", "QLIKE",
-            "Matched frozen fit and score recalculation", "Numerical H20 validation winner", "n",
+            "Fresh matched frozen fit and score recalculation", "Numerical H20 validation winner", "n",
             limitation="The adjusted comparison does not establish a validation improvement.",
         )
     return pd.DataFrame(records)

@@ -12,7 +12,7 @@ Use observation indices on each market's native quote calendar. An index step ca
 | μⱼ, hⱼₜ | State-specific conditional mean and variance in return percentage points and squared return percentage points. State standard deviation is the square root of hⱼₜ. |
 | mₜ, vₜ, Mₜ | Mixture mean, variance and second moment. The mean is the q-weighted state mean. The second moment is the q-weighted sum of state variances and squared means. Subtract the squared mixture mean from Mₜ for vₜ. |
 | ωⱼ, αⱼ, βⱼ | Parallel Haas GARCH intercept, lagged squared state-centered return coefficient and lagged state variance coefficient. The reference variance is ωⱼ/(1−αⱼ−βⱼ) when the denominator is positive. |
-| ν | Student-t degrees of freedom. Multiply a standard Student-t draw by the square root of (ν−2)/ν to obtain unit variance. The fixed-ν synthetic comparison uses the true DGP df of five. |
+| ν | Student-t degrees of freedom. Multiply a standard Student-t draw by the square root of (ν−2)/ν to obtain unit variance. The fixed-ν synthetic comparison uses the true df of five for B and eight for B8 in the expanded comparison. |
 | H, Yₜₕ, Ŷₜₕ | Horizon, outcome and origin forecast. Yₜₕ averages the next H squared returns, with a native-calendar split embargo. |
 | L(y,ŷ) | QLIKE equals log(ŷ) + y/ŷ, with positive ŷ. Preserve absolute paired loss differences. Density models additionally report negative log predictive density. |
 
